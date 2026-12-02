@@ -1,6 +1,6 @@
 ---
 name: "cockatiel-series"
-description: "Use when making a new picture for the \"Tiny bird\" series about the grey-and-white (whiteface) cockatiel, her girl and the girl's family, in the series' flat illustration style."
+description: "Use for any work on the \"Tiny bird\" series about the grey-and-white (whiteface) cockatiel, her girl and the girl's family: new pictures and animations in the series' flat illustration style, and the series' files, GitHub repo and conversation history."
 ---
 
 # "Tiny bird": series character and style guide
@@ -315,12 +315,15 @@ The flat style described here is the series' only style.
 
 ## Conversation history
 
-The project keeps a record of every prompt and reply in `tiny-bird-project/tiny-bird-conversation-history.md` in the project files. Each thread adds its own conversation when its work is final (an image or animation made canonical, or any other task finished and approved):
+The project keeps a record of every prompt and reply in `tiny-bird-project/tiny-bird-conversation-history.md` in the project files. **Every thread** adds its own conversation when its work is final, before it opens its pull request and resolves. That includes threads with no image in them, such as README edits, repo or logo tasks, skill changes and ideas (threads like these were missed before, so don't skip them):
 
 1. Read the whole thread in order (oldest first). Keep the person's messages verbatim and Claude's replies verbatim, trimming only internal status cards, routing notices and the full text of skill proposals (note a proposal in one italic line, for example "*[2026-12-02 20:15 UTC] Claude proposed a skill update (cockatiel-series).*"). Leave out thinking and tool calls.
 2. Format it like the existing sections: a `## <Title> (<date>)` header (for example "## Image #11: <headline> (Dec 3)"), then each message as `**Aaron** · YYYY-MM-DD HH:MM UTC` or `**Claude** · YYYY-MM-DD HH:MM UTC`, a blank line and the text. Under the first prompt, list the files the thread delivered in one italic line, "_Files delivered in this thread: `a.png`, `b.svg`_".
-3. Read the file again just before changing it, since other threads write to it too. Insert the section in date order, before "## Project chat", and add its header to the Contents list. If the thread's section is already there (the thread was reopened), replace it rather than adding a second one.
-4. Save, re-read it about ten seconds later to check the write, add it to the thread's GitHub branch, and remind the person to add the updated file to the project.
+3. Read the file again just before changing it, since other threads write to it too. Insert the section in date order, before "## Project chat", and add its header to the Contents list. If the thread's section is already there (the thread was reopened, or an earlier section was marked "in progress"), replace it rather than adding a second one.
+4. Bring the "## Project chat" section at the end of the file up to date too: read the project chat (`read_project_chat`) and append every message after its last entry, in the same format, leaving out messages that only announce a new thread and status cards.
+5. Save, re-read it about ten seconds later to check the write, add it to the thread's GitHub branch, and remind the person to add the updated file to the project.
+
+Chats held outside the project (like the first one, "Tiny Bird: Images 1–6") can't be read from a thread; they need the person's Claude data export (`conversations.json`).
 
 ## GitHub repo
 
@@ -330,10 +333,8 @@ Each thread works on its own branch, and its files reach `main` only through a p
 
 1. **When the thread starts work:** clone the repo shallowly (attach it with `add_repo` first if the thread doesn't have it) and create a branch from the latest `main`, named `thread/<short-slug>` after the thread's goal (for example `thread/image-11-clearing-the-table`). Push the empty branch right away so it exists on GitHub.
 2. **During the thread:** keep working in the project files as usual. Nothing needs committing until the end.
-3. **When the thread is about to be resolved** (its work is final and approved): copy every new and changed bundle file into the clone at the same paths, keeping the bundle layout (`images/<title>/`, `animation/`, `scripts/<folder>/`, `canvas/`, `skill/reference/`, README, restore.sh, the conversation history). Commit to the thread's branch with a short message naming the work (for example "Add canonical image #11: Tiny bird. <Headline>."), push, and open a pull request into `main`. Title it after the work, and list the files it adds or changes in the body.
+3. **When the thread is about to be resolved** (its work is final and approved): first add this thread's conversation to the history file (see "Conversation history" above); every thread does this, so every thread has at least that file to commit. Then copy every new and changed bundle file into the clone at the same paths, keeping the bundle layout (`images/<title>/`, `animation/`, `scripts/<folder>/`, `canvas/`, `skill/reference/`, README, restore.sh, the conversation history). Commit to the thread's branch with a short message naming the work (for example "Add canonical image #11: Tiny bird. <Headline>."), push, and open a pull request into `main`. Title it after the work, and list the files it adds or changes in the body.
 4. Send the person the pull request link in the thread, then resolve the thread. The person reviews and merges it.
-5. If the thread finished without changing any bundle file, delete its empty branch instead of opening a pull request, and say so.
+5. Because the conversation history always changes, every thread ends with a pull request; never delete a thread's branch without one.
 
 The repo is the backup and history; the project files stay the working copy, so still remind the person to add the files to the project.
-
-Chats held outside the project (like the first one, "Tiny Bird: Images 1–6") can't be read from a thread; they need the person's Claude data export (`conversations.json`).
