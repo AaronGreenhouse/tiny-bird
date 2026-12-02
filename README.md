@@ -4,6 +4,14 @@
 
 **Tiny bird** is a series of flat, captioned illustrations and short animations about a small grey-and-white (whiteface) cockatiel with very big opinions, her girl, and the girl's family. Every scene comes from the real bird's habits: stealing snacks, shredding paper at the desk, guarding her box like a dinosaur, going off like a kitchen timer.
 
+### Why this project exists
+
+I started Tiny bird as a fun way to explore Claude's artistic abilities. It immediately became a case study in guiding Claude, and a showcase for why it pays to take the time to get the specifications right.
+
+The method is simple. When I create a new character or setting, I iterate with Claude until it looks right. Then I fix that character's or setting's description in the `cockatiel-series` skill. The payoff is that new cartoons come quickly, because I never have to describe the same bird, people or rooms again: the skill already holds them.
+
+This parallels writing a program. The skill is the specification and the shared library, each image is built on top of it, and refining the specification once saves rework on every image that follows. I expect this experience to improve how I use Claude Code on other projects.
+
 This repo holds everything behind the series: the `cockatiel-series` skill (style guide and character record), the ten canonical images and their animations, the canvas source, and the Python scripts that draw it all.
 
 <table>
