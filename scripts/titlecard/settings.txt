@@ -1,0 +1,1 @@
+PS=1.45 FY=1570 EX=150 MX=410 WX=665 GX=1815 SX=2055 BX=2285 python3 titlecard/tc.py   # writes titlecard/card.svg

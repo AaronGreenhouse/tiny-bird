@@ -1,0 +1,179 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-11-30T02:20:00Z"
+ },
+ "title": "Tiny Bird Showcase",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 1360,
+   "y": 0,
+   "w": 4800,
+   "h": 1600,
+   "title": "Tiny bird. Whole flock. (title card)"
+  },
+  "MightyDreams.dc.html": {
+   "x": 0,
+   "y": 1960,
+   "w": 1080,
+   "h": 1080,
+   "title": "Tiny bird. Mighty dreams."
+  },
+  "MightyDreamsAnimation.dc.html": {
+   "x": 1160,
+   "y": 1960,
+   "w": 1080,
+   "h": 1080,
+   "title": "Tiny bird. Mighty dreams. (animation, 9 s)",
+   "is_interactive": true
+  },
+  "SeniorReviewer.dc.html": {
+   "x": 2640,
+   "y": 1960,
+   "w": 1080,
+   "h": 1080,
+   "title": "Tiny bird. Senior reviewer."
+  },
+  "SeniorReviewerAnimation.dc.html": {
+   "x": 3800,
+   "y": 1960,
+   "w": 1080,
+   "h": 1080,
+   "title": "Tiny bird. Senior reviewer. (animation, 9 s)",
+   "is_interactive": true
+  },
+  "TotalBliss.dc.html": {
+   "x": 5280,
+   "y": 1960,
+   "w": 1080,
+   "h": 1080,
+   "title": "Tiny bird. Total bliss."
+  },
+  "TotalBlissAnimation.dc.html": {
+   "x": 6440,
+   "y": 1960,
+   "w": 1080,
+   "h": 1080,
+   "title": "Tiny bird. Total bliss. (animation, 9 s)",
+   "is_interactive": true
+  },
+  "BigHeart.dc.html": {
+   "x": 0,
+   "y": 3400,
+   "w": 1080,
+   "h": 1080,
+   "title": "Tiny bird. Big heart."
+  },
+  "BigHeartAnimation.dc.html": {
+   "x": 1160,
+   "y": 3400,
+   "w": 1080,
+   "h": 1080,
+   "title": "Tiny bird. Big heart. (animation, 9.5 s)",
+   "is_interactive": true
+  },
+  "PureDinosaur.dc.html": {
+   "x": 2640,
+   "y": 3400,
+   "w": 1080,
+   "h": 1080,
+   "title": "Tiny bird. Pure dinosaur."
+  },
+  "PureDinosaurAnimation.dc.html": {
+   "x": 3800,
+   "y": 3400,
+   "w": 1080,
+   "h": 1080,
+   "title": "Tiny bird. Pure dinosaur. (animation, 9.5 s)",
+   "is_interactive": true
+  },
+  "SnackBurglar.dc.html": {
+   "x": 5280,
+   "y": 3400,
+   "w": 1080,
+   "h": 1080,
+   "title": "Tiny bird. Snack burglar."
+  },
+  "SnackBurglarAnimation.dc.html": {
+   "x": 6440,
+   "y": 3400,
+   "w": 1080,
+   "h": 1080,
+   "title": "Tiny bird. Snack burglar. (animation, 9 s)",
+   "is_interactive": true
+  },
+  "ChiefInspector.dc.html": {
+   "x": 0,
+   "y": 4840,
+   "w": 1080,
+   "h": 1080,
+   "title": "Tiny bird. Chief inspector."
+  },
+  "ChiefInspectorAnimation.dc.html": {
+   "x": 1160,
+   "y": 4840,
+   "w": 1080,
+   "h": 1080,
+   "title": "Tiny bird. Chief inspector. (animation, 8 s)",
+   "is_interactive": true
+  },
+  "MightyDreamsRevisited.dc.html": {
+   "x": 2640,
+   "y": 4840,
+   "w": 1080,
+   "h": 1080,
+   "title": "Tiny bird. Mighty dreams. (revisited)"
+  },
+  "MightyDreamsRevisitedAnimation.dc.html": {
+   "x": 3800,
+   "y": 4840,
+   "w": 1080,
+   "h": 1080,
+   "title": "Tiny bird. Mighty dreams. (revisited) (animation, 9 s)",
+   "is_interactive": true
+  },
+  "FluffFactory.dc.html": {
+   "x": 5280,
+   "y": 4840,
+   "w": 1080,
+   "h": 1080,
+   "title": "Tiny bird. Fluff factory."
+  },
+  "FluffFactoryAnimation.dc.html": {
+   "x": 6440,
+   "y": 4840,
+   "w": 1080,
+   "h": 1080,
+   "title": "Tiny bird. Fluff factory. (animation, 9.8 s)",
+   "is_interactive": true
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "MightyDreams.dc.html",
+  "MightyDreamsAnimation.dc.html",
+  "SeniorReviewer.dc.html",
+  "SeniorReviewerAnimation.dc.html",
+  "TotalBliss.dc.html",
+  "TotalBlissAnimation.dc.html",
+  "BigHeart.dc.html",
+  "BigHeartAnimation.dc.html",
+  "PureDinosaur.dc.html",
+  "PureDinosaurAnimation.dc.html",
+  "SnackBurglar.dc.html",
+  "SnackBurglarAnimation.dc.html",
+  "ChiefInspector.dc.html",
+  "ChiefInspectorAnimation.dc.html",
+  "MightyDreamsRevisited.dc.html",
+  "MightyDreamsRevisitedAnimation.dc.html",
+  "FluffFactory.dc.html",
+  "FluffFactoryAnimation.dc.html"
+ ],
+ "notes": {},
+ "designSystems": []
+}

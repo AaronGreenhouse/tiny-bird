@@ -1,0 +1,11 @@
+<rect x="0" y="990" width="1080" height="300" fill="#b08a66"></rect>
+<rect x="0" y="1050" width="1080" height="2" fill="#a37e5c"></rect>
+<rect x="0" y="984" width="1080" height="8" fill="#e6dfd2"></rect>
+<g transform="translate(30 0)">
+<path d="M 230 560 C 230 540, 244 528, 262 528 L 276 528 C 292 528, 300 540, 300 556 L 300 850 L 230 850 Z" fill="#3a3f4f"></path>
+<rect x="250" y="842" width="240" height="26" rx="10" fill="#3a3f4f"></rect>
+<rect x="360" y="868" width="20" height="90" fill="#2b2e35"></rect>
+<path d="M 270 960 L 470 960 L 476 972 L 264 972 Z" fill="#2b2e35"></path>
+<circle cx="276" cy="978" r="8" fill="#2b2e35"></circle><circle cx="464" cy="978" r="8" fill="#2b2e35"></circle>
+
+</g>

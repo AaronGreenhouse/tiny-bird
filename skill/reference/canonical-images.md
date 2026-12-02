@@ -1,0 +1,145 @@
+# Tiny bird: canonical image records
+
+Part of the `cockatiel-series` skill ("Tiny bird" series). The full record of each finished image: files, story, caption, exact transforms for each character, and the room. Read the record of any image you are reworking, animating or following up, and skim the others so a new image never contradicts them. SKILL.md has the index.
+
+These finished images define the series. Each image is titled by its large headline text. Match their look, character drawings, layout and caption treatment in new images, and never contradict them. Add each new image here once the person approves it.
+
+## 1. "Tiny bird. Mighty dreams."
+
+- **Files:** `tiny-bird-mighty-dreams.png` / `.svg` / `.md`; artboard `Main.dc.html` on the "Tiny Bird" canvas.
+- **Story:** late at night in the home office, the cockatiel sleeps on the back of a desk chair. In a dream bubble she soars over snowy mountains at sunrise as a bald eagle, and the eagle is clearly her.
+- **Caption:** "Tiny bird. / Mighty dreams.". Subline: "Somewhere between naps, every cockatiel is a bald eagle." (wraps to two lines). Light text (#eef1f7 / #c9d1ea), caption box bottom 80 px.
+- **The cockatiel:** the reference drawing at full size, in the lower left, facing right, asleep (closed-curve eye), with her feet gripping a padded chair back (#3a3f4f / #454b5e with vertical seams) and her tail hanging over it. A "z z Z" rises to her upper left.
+- **The dream:** a bubble of pale circles (#eef1f7) around the ellipse at centre (700, 320) with radii 300 × 220, in the upper right, with three small circles trailing from her head. Inside: a sunrise sky (#8fb3e0, then #f6c99a, then #f3a77a), a pale sun (#fff0c9), two clouds and two mountain ranges (#7d8aa6, #4d5a78) with snowcaps.
+- **The eagle:** a front view with wings spread. It has dark brown wings with fingered tips (#3d2a1e), a white head, a yellow hooked beak and talons (#f2b632) and a white fan tail. It also carries her crest (`translate(700 252) scale(0.72) translate(-310 -645)`), her white wing patches as a shoulder swoosh on each wing, and her two long grey tail feathers trailing below its tail.
+- **Room (night office):**
+  - wall #262b40;
+  - window at the top left with a crescent moon and stars;
+  - desk behind the bird with a laptop, a cream mug and an orange desk lamp casting the one soft glow (#ffd98a);
+  - shelf with books and a plant on the right;
+  - floor #2e2633.
+- **Animated version:** `tiny-bird-mighty-dreams.mp4` (9 s, with sound), `tiny-bird-mighty-dreams-silent.mp4` and its description `tiny-bird-mighty-dreams-animation.md` (scripts in `scripts/anim1/`, built from `Main.dc.html`). The bubble pops open, and the eagle swoops in and beats its wings while her real wing twitches in her sleep. The eagle's mighty cry comes out as her tiny "peep". She wobbles on the chair back, re-grips and settles with a small sleepy smile.
+
+## 2. "Tiny bird. Senior reviewer."
+
+- **Files:** `tiny-bird-senior-reviewer.png` / `.svg` / `.md`; artboard `ReviewerDay.dc.html` on the "Tiny Bird" canvas.
+- **Story:** in the sunny home office, the cockatiel perches on top of the man's desk chair. Wearing tiny reading glasses, she leans far forward over his head, her face turned intently toward his screen, while he types. One highlighted line of code suggests she has already found the bug.
+- **Caption:** "Tiny bird. / Senior reviewer.". Subline: "She has notes. So many notes." Dark text (#262b40 / #3d4463), caption box raised to bottom 106 px to clear the floor line.
+- **The cockatiel:** the reference drawing at 50% scale (`translate(128 76) scale(0.5)`), with her feet on the top of the chair back at about (268, 530), facing right. Her body leans 42° forward (`rotate(42 276 905)`, pivoting on her feet), so she reaches out over the top of his head, and her tail swings back as a counterbalance. Her head (the crest, head circle, eye, brow, glasses and beak) is wrapped in its own group turned back up by 49° (`rotate(-49 310 645)`), so her face points straight at the screen. She is awake and studious: her dot eye (with a white highlight) sits under a gently raised, curved grey brow. She wears tiny round reading glasses: a dark rim (#2b2e35) around the eye, a pale lens (#c9d1ea at 30%) and an arm running back toward the crest.
+- **The man:** the reference drawing, seated in true side profile facing right, with four soft rounded hair spikes, a calm expression and his hand on the keyboard.
+- **Room (day office):**
+  - wall #b9c8d6;
+  - white-framed window with sky, sun, clouds and treetops;
+  - the reference computer on the desk at the right, showing code with one line highlighted;
+  - shelf with books and a plant at the top right;
+  - wood floor #b08a66 with a soft sun patch;
+  - no sunbeam across the room.
+- **Animated version:** `tiny-bird-senior-reviewer.mp4` (9 s, with sound), `tiny-bird-senior-reviewer-silent.mp4` and its description `tiny-bird-senior-reviewer-animation.md` (scripts in `scripts/anim2/`, built from `ReviewerDay.dc.html`). He types three new lines; after each she gives a disapproving "hm" and leans closer. She leans all the way over his head, he glances up ("?", "Huh?"), and her sharp "peep!" lights up the bug line, landing on the still.
+
+## 3. "Tiny bird. Total bliss."
+
+- **Files:** `tiny-bird-total-bliss.png` / `.svg` / `.md`; artboard `Scritches.dc.html` on the "Tiny Bird" canvas. This is the first image of the girl and her room, and it sets their reference look.
+- **Story:** on a sunny day in her bedroom, the girl holds the cockatiel on her forearm and gives her scritches with her other hand. The bird is in total bliss: head bowed, body folded forward, eyes closed, a little smile at the beak, with red hearts floating up from her.
+- **Caption:** "Tiny bird. / Total bliss.". Subline: "Right there. Don't stop. Never stop." Dark text (#262b40 / #3d4463), caption box raised to bottom 106 px.
+- **The cockatiel:** the reference drawing at 50% scale (`translate(422 71.5) scale(0.5)`), feet on the girl's forearm, facing right. Her body leans 20° forward (`rotate(20 276 905)`). Her head is a separate group moved down in front of her chest and bowed 62° (`translate(76 128) rotate(62 310 645)`), so her beak points down and her crest stands up into the girl's fingers. Her face shows a closed happy eye, a pink blush and an upturned crease at the beak corner, all in the head's frame. Three red hearts rise to the upper right.
+- **The girl:** the reference drawing above (standing, side profile, terracotta hoodie and jeans, head tilted 10° toward the bird). She and the bird are shown at 1.12× scale so the scritches are the focus.
+- **Room (girl's room, day):**
+  - wall #b9c8d6;
+  - large white-framed window with a tree view and a small sun, with the roller shade above;
+  - the cage on a stand at the left in front of the window, with dark slate bars, three perches, cups, a ring with a bell, and its door open;
+  - two posters on the right wall;
+  - wood floor with a sun patch and a round purple rug;
+  - no curtains and no decorative lights.
+- **Animated version:** `tiny-bird-total-bliss.mp4` (9 s, with sound), `tiny-bird-total-bliss-silent.mp4` and its description `tiny-bird-total-bliss-animation.md` (scripts in `scripts/anim3/`, built from `gen3/scritch.py`). She melts into the scritches and a first heart floats up. The girl lifts her hand; her head pops up with a questioning chirp, and she bumps her head into the fingers twice until the scritching resumes. She sinks into the still's bow as the three hearts rise into place.
+
+## 4. "Tiny bird. Big heart."
+
+- **Files:** `tiny-bird-big-heart.png` / `.svg` / `.md`; artboard `BigHeart.dc.html` on the "Tiny Bird" canvas. The title came first, and the story was built from it.
+- **Story:** on a grey, rainy day the girl is having a rough time. She sits sunk into a beanbag with her knees pulled up and a tear on her cheek. The cockatiel perches on her knee and presses the top of her head against the girl's forehead, eyes closed, comforting her. One big red heart floats above them.
+- **Caption:** "Tiny bird. / Big heart.". Subline: "Some hugs come with feathers." Dark text (#262b40 / #3d4463), caption box raised to bottom 106 px.
+- **The cockatiel:** the reference drawing at 50% scale, mirrored to face left (`translate(540 670) scale(-0.5 0.5) translate(-276 -905)`), with her feet on the girl's knee. Her body leans 10° toward the girl (`rotate(10 276 905)`), and her head is bowed 40° into the girl's forehead (`translate(-16 -4) rotate(40 310 645)`). Her face shows a closed happy eye, a blush and the beak-corner crease.
+- **The girl:** the reference head bowed 18° onto a sitting body (`translate(-8 245) rotate(18 440 345)`), with her knees pulled up and her near arm around her shins. She looks sad but comforted: a soft lifted brow, a half-lowered blue eye, one light-blue tear (#8fc7ee) and a small softening mouth. She wears a lavender hoodie (#8c6b8f) and jeans. The girl, beanbag and bird share the 1.12× group from canonical image #3.
+- **Room (girl's room, rainy day):**
+  - wall #aebccb;
+  - rain-streaked tree view with a grey sky;
+  - the roller shade above the window;
+  - the cage on the left;
+  - the squishy terracotta beanbag;
+  - the posters and the purple rug;
+  - no sun or sun patch, no curtains and no decorative lights.
+- **Animated version:** `tiny-bird-big-heart.mp4` (9.5 s, with sound), `tiny-bird-big-heart-silent.mp4` and its description `tiny-bird-big-heart-animation.md`; scripts `scripts/anim4/`. She watches the sad girl, leans in and bows her head to the girl's forehead, and the heart floats up and beats. See "Animations" below.
+
+## 5. "Tiny bird. Pure dinosaur."
+
+- **Files:** `tiny-bird-pure-dinosaur.png` / `.svg` / `.md`; artboard `Dinosaur2.dc.html` on the "Tiny Bird" canvas. This is the first head-on image of her.
+- **Story:** on the floor, the cockatiel guards her cardboard box in a territorial display. She faces the viewer with her wings raised in a tall heart shape, her head low and thrust forward, and her beak open in a shriek. Her shadow on the wall is a T. rex wearing her crest, and an Archaeopteryx fossil hangs above her: birds are dinosaurs.
+- **Caption:** "Tiny bird. / Pure dinosaur.". Subline: "Back away from the box. Slowly." Dark text (#262b40 / #3d4463), caption box bottom 106 px, sitting fully on a large cream rug.
+- **The cockatiel:** the head-on drawing above at `translate(332 890)`, scale 1.0, standing in front of the box's opening. Yellow shriek lines radiate from her head, and a "SKREEE!" burst sits in the upper left.
+- **Room (any room, day):**
+  - wall #b9c8d6 with the T. rex shadow on the right and the framed fossil print in the upper middle;
+  - a big cardboard box lying on its side behind her, opening toward her, with flaps spread and confetti spilling out;
+  - a sola ball, a cork and a blue rubber clog chew toy on the wood floor at the lower left;
+  - a sun patch on the floor.
+- **Animated (November 30, 2026):** "Pure dinosaur", 9.5 s with sound, in `animation/` (`scripts/anim5/`). Calm, wings folded and head up, until the girl's hand (back of the hand, thumb up, slate-blue sleeve) reaches for the box. She rears up and shrieks while her small side-view wall shadow swells into the T. rex, and the hand yanks back. The frame at 4.6 s is the still. Then she stands down with a pleased fluff and a happy blink. Full record: `animation/tiny-bird-pure-dinosaur-animation.md`.
+
+## 6. "Tiny bird. Snack burglar."
+
+- **Files:** `tiny-bird-snack-burglar.png` / `.svg` / `.md`; artboard `SnackBurglar.dc.html` on the "Tiny Bird" canvas. This is the first image in the kitchen.
+- **Story:** at lunchtime the man reads his tablet with his fork paused, while the cockatiel, in a tiny burglar's mask, tiptoes away across the table with one saucy spaghetti noodle stretched from her beak back to his plate. A trail of tomato-sauce footprints gives her away.
+- **Caption:** "Tiny bird. / Snack burglar.". Subline: "Your lunch is now her lunch." Dark text (#262b40 / #3d4463), caption box raised to bottom 106 px, on the plain floor under the table.
+- **The cockatiel:** the reference drawing at 50% scale, facing right, with her feet on the tabletop at about (760, 746). Her body leans 42° forward (`rotate(42 276 905)`) and is lifted 60 units so her legs show, mid-tiptoe with one foot planted and one lifted. Her head is counter-rotated by -38° so she looks straight ahead. She has a bright dot eye and wears the burglar mask (in the head group). The noodle (#f0d58a, 5 px) sags from her beak to the plate, with irregular sauce specks and one drip on the table.
+- **The man:** the reference drawing shifted left by 150 px, seated at the left end of the table on a wooden kitchen chair. His head is tilted down to read, with a lowered eye and a calm smile. Only his near arm shows: elbow tucked back, hand at chest height holding an empty fork upright, well below his face.
+- **Table:** a spaghetti plate at 80% scale with visible thickness and no placemat. A tablet stands on its own behind the plate, leaning back away from him on a dark folding triangle stand (#3d4463). A glass of water stands just behind the plate against the lawn. A blue vase of mixed flowers is at the far right end of the table.
+- **Room (kitchen, day):** the sliding glass door with the roller shade (no cord), backyard trees, the picket fence and lawn (no sun); the counter with canisters and a terracotta kettle under the clock, which reads just after noon; the wood floor.
+- **Animated version:** `tiny-bird-snack-burglar.mp4` (9 s, with sound), `tiny-bird-snack-burglar-silent.mp4` and its description `tiny-bird-snack-burglar-animation.md`. See "Animations" below.
+
+## 7. "Tiny bird. Chief inspector."
+
+- **Files:** `tiny-bird-chief-inspector.png` / `.svg` / `.md`; artboard `ChiefInspector.dc.html` on the "Tiny Bird" canvas; script `scripts/gen7/scene.py`. This is the first zoomed-in image: a pan and zoom onto the desk area of the home office.
+- **Story:** the man is editing a printed manuscript with a red pen. His page has red marks on its top half only, and his pen is paused in the air. The cockatiel, in her reading glasses, stands on the next page, which is marked up all over, has a torn-off corner and is bitten along its front edge. She holds the torn corner (with a red mark on it) in her beak, diligent and very pleased with herself, among colourful confetti and a chewed sticky-note pad.
+- **Caption:** "Tiny bird. / Chief inspector.". Subline: "She checked every page. With her beak." Dark text (#262b40 / #3d4463), caption box raised to bottom 126 px, on the plain wall under the desk, above a strip of floor.
+- **Framing:** the day office drawn in normal room coordinates, wrapped in `scale(1.5) translate(-280 -340)` (the view is x 280–1000, y 340–1060). No window or shelf; the chair is moved 30 px toward the man.
+- **The cockatiel:** the reference drawing at 50% scale, mirrored to face the man (`translate(770 726) scale(-0.5 0.5) translate(-276 -905)`), with her feet flat on her page. Her body leans 14° toward him, and her head is at a net -6° so she looks level at him. She has a dot eye under a raised brow, the reading glasses, a blush and the beak-corner crease. The paper scrap (with a strike-through, a circled word and a caret in red) hangs from her beak, drawn in the head group.
+- **The man:** the reference drawing, seated, head tilted 12° down toward her, brow slightly raised. He holds a red pen (#c9473a) in a writing grip: the pen runs through his fist, with the index finger along it and the nib angled down, paused above his stack.
+- **Papers:** they face the man. The top of each page points away from him, so the text lines run across the desk's depth. Red edits (#d0453a) include strike-throughs, circled words, carets, wavy underlines and ticks.
+- **Desk:** drawn slightly from above (top surface y 676–744), with the computer at 60% at the back right and the keyboard pushed back.
+- **Animated version:** `tiny-bird-chief-inspector.mp4` (8 s, with sound), `tiny-bird-chief-inspector-silent.mp4` and its description `tiny-bird-chief-inspector-animation.md` (scripts in `scripts/anim7/`). He writes his edits while she tears off the corner and chews it to shreds. He looks up with a "Huh?" while one small piece is left, and she gulps it down in front of him.
+
+## 8. "Tiny bird. Mighty dreams." (revisited)
+
+- **Files:** `tiny-bird-mighty-dreams-revisited.png` / `.svg` / `.md`; artboard `MightyDreamsOffice.dc.html` on the "Tiny Bird" canvas, titled "Tiny bird. Mighty dreams. (revisited)". Scripts in `scripts/gen8/`.
+- **Why:** image #1 was made before the home office was settled and shows a laptop on a low desk. This redraw puts the same story in the established office. Image #1, its files and its animation stay as they were; both are canonical.
+- **Story and caption:** as image #1. Light text (#eef1f7 / #c9d1ea), caption box raised to bottom 106 px, on the wall under the desk between its legs.
+- **The cockatiel:** the image #1 drawing at 60% (`translate(99.4 -15) scale(0.6)`), asleep and facing right, feet on top of the empty office chair's back at (265, 528).
+- **The dream:** the image #1 bubble and dream, scaled 72% around a new centre (`translate(664 236) scale(0.72) translate(-700 -320)`), with three trail circles rising from her head. The z's rise into the window's lower left pane.
+- **Room (night office, established layout):** the "Senior reviewer" room recoloured for night: wall #262b40; window top left with a crescent moon, stars and dark treetops; shelf top right (mostly behind the bubble); the desk on the right with the reference computer, its screen dimmed by a #1b1f30 overlay at 72% (no highlighted line, no cursor); keyboard, mouse and mug; the orange desk lamp at the desk's left end as the one glow; the empty dark office chair with its 5-star base; floor #2e2633.
+- **Animated version:** `tiny-bird-mighty-dreams-revisited.mp4` (9 s, with sound), `tiny-bird-mighty-dreams-revisited-silent.mp4` and its description `tiny-bird-mighty-dreams-revisited-animation.md` (scripts in `scripts/anim8/`). The image #1 animation, with the same timeline and sound, replayed in the revisited office.
+
+## 9. "Tiny bird. Fluff factory."
+
+- **Files:** `tiny-bird-fluff-factory.png` / `.svg` / `.md`; artboard `FluffStorm.dc.html` on the "Tiny Bird" canvas, titled "Tiny bird. Fluff factory.". Scripts in `scripts/gen9/`. Made from idea "Fluff storm". The rough board "Fluff storm. Body sketches." (`FluffBodySketches.dc.html`) sits beside it.
+- **Story:** she's molting. On the play top of her cage, she gives a big shake that throws a cloud of tiny feathers into the air, and the fluff makes her sneeze. The picture catches the sneeze mid-shake.
+- **Caption:** "Tiny bird. / Fluff factory.". Subline: "Achoo! Somebody bring the vacuum." Dark text (#262b40 / #3d4463), caption box raised to bottom 106 px, on the plain wall right of the cage. SVG baselines 868, 921, 966.
+- **The cockatiel:** feet at (422, 420), scale 0.8, facing right (`translate(422 420) scale(0.8) translate(-276 -905)`).
+  - **Body:** her normal shape, slightly fuller (body rx 96 ry 128, belly rx 62 ry 100, both at −15°), with a few stray feathers sticking out of her back, chest and lower wing, tips only. Her head stays clean: no stray feathers and no pin feather.
+  - **Sneeze:** her head is rotated 16° around (318, 662) and moved (14, 2), with the eye squeezed shut as a dark ">" chevron pointing at the beak, the beak open (dark mouth #4a2f35, lower mandible #8a807c) and a wisp of fluff on the beak tip.
+  - **Shake:** two pale ghost copies of her body, head and crest (#eef1f7 at 38%, ±30 px, ±7°), plus three nested arcs (#3d4463, 60%) on each side.
+- **The fluff:** tiny feathers, each with a vane with one split, a thin darker quill and three fluffy barbs at the base, in her whites and greys: a ring of about 54 around her, 12 drifting lower, and a few settled flat on the cage top, the tray, the rug and the floor. Rejected: round puffs, and puffs with strands, which read as popcorn and bugs. Rejected bodies: a round scalloped ball, an oval with a scalloped edge or with feathers all around, a pear and layered rows.
+- **"ACHOO!" burst:** a jagged yellow burst on the window at (708, 222), with its pointer aimed at her beak.
+- **Room (girl's room, sunny day):**
+  - window with the roller shade, trees, a sun at the top left and a cloud;
+  - the posters, the wood floor with a sun patch and the purple rug;
+  - the cage, floor-standing at the centre-left with dark slate bars, now with a flat slate-blue play top and a wooden perch on two posts. The cage top is redrawn over her tail so the tail hangs behind it.
+- **Animated version:** `tiny-bird-fluff-factory.mp4` (9.8 s, with sound), `tiny-bird-fluff-factory-silent.mp4` and its description `tiny-bird-fluff-factory-animation.md` (scripts in `scripts/anim9/`). She puffs up, shakes off a cloud of tiny feathers, smiles while they drift, then one lands on her beak: "ah... ah... ACHOO!" (the still's moment, at 6.75 s), two sniffs and a contented peep.
+
+
+## 10. "Tiny bird. Kitchen timer."
+
+- **Files:** `tiny-bird-kitchen-timer.png` / `.svg` / `.md`; artboard `WhereDidYouGo.dc.html` on the "Tiny Bird" canvas, titled "Tiny bird. Kitchen timer.". Scripts in `scripts/gen10/`. Made from idea "Where'd you go?!".
+- **Story:** breakfast at 8 o'clock. The girl got up from the table for a moment to fetch her scrambled eggs, and the bird, left alone on the kitchen table beside her own millet, screams a contact call after her. The girl is already walking back in from the left, plate in hand. She was gone four seconds.
+- **Caption:** "Tiny bird. / Kitchen timer.". Subline: "You were gone four whole seconds." Dark text (#262b40 / #3d4463), caption box raised to bottom 106 px, on the floor under the table. SVG baselines 868, 921, 966.
+- **The cockatiel:** feet at (816, 736) on the table, scale 0.5, facing left (`translate(816 736) scale(-0.5 0.5) translate(-276 -905)`). This is the series' **side-view contact-call pose** (`bird()` in `scripts/gen10/birdfn.py`): body, wing and tail rotated 28° forward around the feet; a grey neck bridging to the head; the head group lifted −14°; crest rotated 28° upright and scaled 1.12; beak wide open (upper mandible −14°, lower mandible +20°, dark mouth #4a2f35, pink tongue #c98a8a); awake dot eye under a raised curved brow; seven yellow shriek dashes around the head. A "WHEEEP?!" burst sits on the sliding door glass at (590, 420), pointer at her beak.
+- **The girl:** at the left edge, walking in at scale 1.0 (feet at (−10, 1016)), so only the front of her face, her near arm and her plate show. Default matched outfit. She carries a white plate of scrambled eggs (a lumpy mound of curds #f2c94c with lighter folds #f8e39a and chives), her hand under the plate.
+- **The table:** her empty chair pushed back at the left end; at the chair-side edge her tablet on its stand and her cream logo mug of coffee (72 × 76). The bird's own place: a small matching logo mug of water (38 × 36) and a small white plate of three millet sprays. The "Snack burglar" vase of flowers at the far end.
+- **Room (kitchen, early morning):** the "Snack burglar" kitchen unchanged, with the wall clock at 8 o'clock.
+- **Animated (December 1, 2026):** "Kitchen timer", 9.8 s with sound, in `animation/` (`scripts/anim10/`). The girl walks out; the bird nibbles, notices, and winds up a notch on each tick of the clock (crest rising, leaning further, anxious peeps); on the fourth second she goes off, "WHEEEP?!", as the girl walks back in with her eggs. The frame at 6.1 s is the still. Then she's instantly innocent: one more nibble and a happy blink. Full record: `animation/tiny-bird-kitchen-timer-animation.md`.

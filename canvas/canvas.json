@@ -1,0 +1,227 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "Main.dc.html": {
+      "h": 1080,
+      "title": "Tiny bird. Mighty dreams.",
+      "w": 1080,
+      "x": 0,
+      "y": 0
+    },
+    "ReviewerDay.dc.html": {
+      "h": 1080,
+      "title": "Tiny bird. Senior reviewer.",
+      "w": 1080,
+      "x": 1160,
+      "y": 0
+    },
+    "Scritches.dc.html": {
+      "h": 1080,
+      "title": "Tiny bird. Total bliss.",
+      "w": 1080,
+      "x": 2320,
+      "y": 0
+    },
+    "BigHeart.dc.html": {
+      "h": 1080,
+      "title": "Tiny bird. Big heart.",
+      "w": 1080,
+      "x": 3480,
+      "y": 0
+    },
+    "Dinosaur2.dc.html": {
+      "h": 1080,
+      "title": "Tiny bird. Pure dinosaur.",
+      "w": 1080,
+      "x": 4640,
+      "y": 0
+    },
+    "SnackBurglar.dc.html": {
+      "h": 1080,
+      "title": "Tiny bird. Snack burglar.",
+      "w": 1080,
+      "x": 5800,
+      "y": 0
+    },
+    "ChiefInspector.dc.html": {
+      "h": 1080,
+      "title": "Tiny bird. Chief inspector.",
+      "w": 1080,
+      "x": 6960,
+      "y": 0
+    },
+    "MightyDreamsOffice.dc.html": {
+      "h": 1080,
+      "title": "Tiny bird. Mighty dreams. (revisited)",
+      "w": 1080,
+      "x": 8120,
+      "y": 0
+    },
+    "FamilyLineup.dc.html": {
+      "h": 1080,
+      "title": "Tiny bird. The family. (character lineup)",
+      "w": 1920,
+      "x": 0,
+      "y": 1200
+    },
+    "VariantsMan.dc.html": {
+      "h": 1080,
+      "title": "The man. Four looks. (practice)",
+      "w": 1920,
+      "x": 2000,
+      "y": 1200
+    },
+    "VariantsMother.dc.html": {
+      "h": 1080,
+      "title": "The mother. Four looks. (practice)",
+      "w": 1920,
+      "x": 4000,
+      "y": 1200
+    },
+    "VariantsGirl.dc.html": {
+      "h": 1080,
+      "title": "The girl. Four looks. (practice)",
+      "w": 1920,
+      "x": 6000,
+      "y": 1200
+    },
+    "VariantsSister.dc.html": {
+      "h": 1080,
+      "title": "The sister. Four looks. (practice)",
+      "w": 1920,
+      "x": 8000,
+      "y": 1200
+    },
+    "VariantsBoy.dc.html": {
+      "h": 1080,
+      "title": "The boy. Four looks. (practice)",
+      "w": 1920,
+      "x": 10000,
+      "y": 1200
+    },
+    "VariantsBird.dc.html": {
+      "h": 1080,
+      "title": "The bird. Four moods. (practice)",
+      "w": 1920,
+      "x": 12000,
+      "y": 1200
+    },
+    "LogoSketches.dc.html": {
+      "h": 1080,
+      "title": "Tiny bird. Logo sketches. (rough)",
+      "w": 1920,
+      "x": 0,
+      "y": 2400
+    },
+    "LogoTakeTwo.dc.html": {
+      "h": 1080,
+      "title": "Tiny bird. Logo, take two. (sketches)",
+      "w": 1920,
+      "x": 2000,
+      "y": 2400
+    },
+    "LogoTakeThree.dc.html": {
+      "h": 1080,
+      "title": "Tiny bird. Logo, take three. (perch sketches)",
+      "w": 1920,
+      "x": 4000,
+      "y": 2400
+    },
+    "LogoTakeFour.dc.html": {
+      "h": 1080,
+      "title": "Tiny bird. Logo, take four. (cage and branch)",
+      "w": 1920,
+      "x": 6000,
+      "y": 2400
+    },
+    "LogoTakeFive.dc.html": {
+      "h": 1080,
+      "title": "Tiny bird. Logo, take five. (sand, no cage strip)",
+      "w": 1920,
+      "x": 8000,
+      "y": 2400
+    },
+    "Logo.dc.html": {
+      "h": 1080,
+      "title": "Tiny bird. Logo.",
+      "w": 1920,
+      "x": 10000,
+      "y": 2400
+    },
+    "TitleCard.dc.html": {
+      "h": 800,
+      "title": "Tiny bird. Whole flock. (title card)",
+      "w": 2400,
+      "x": 0,
+      "y": 3600
+    },
+    "VariantsElder.dc.html": {
+      "h": 1080,
+      "title": "The older brother. Four looks. (practice)",
+      "w": 1920,
+      "x": 14000,
+      "y": 1200
+    },
+    "FluffStorm.dc.html": {
+      "h": 1080,
+      "title": "Tiny bird. Fluff factory.",
+      "w": 1080,
+      "x": 9280,
+      "y": 0
+    },
+    "FluffBodySketches.dc.html": {
+      "h": 1080,
+      "title": "Fluff storm. Body sketches. (rough)",
+      "w": 1920,
+      "x": 10440,
+      "y": 0
+    },
+    "WhereDidYouGo.dc.html": {
+      "h": 1080,
+      "title": "Tiny bird. Kitchen timer.",
+      "w": 1080,
+      "x": 12440,
+      "y": 0
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-11-25T12:00:00Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "launch": {
+    "view": "canvas"
+  },
+  "notes": {},
+  "order": [
+    "Main.dc.html",
+    "ReviewerDay.dc.html",
+    "Scritches.dc.html",
+    "BigHeart.dc.html",
+    "Dinosaur2.dc.html",
+    "SnackBurglar.dc.html",
+    "ChiefInspector.dc.html",
+    "MightyDreamsOffice.dc.html",
+    "FluffStorm.dc.html",
+    "FluffBodySketches.dc.html",
+    "WhereDidYouGo.dc.html",
+    "FamilyLineup.dc.html",
+    "VariantsMan.dc.html",
+    "VariantsMother.dc.html",
+    "VariantsGirl.dc.html",
+    "VariantsSister.dc.html",
+    "VariantsBoy.dc.html",
+    "VariantsBird.dc.html",
+    "VariantsElder.dc.html",
+    "LogoSketches.dc.html",
+    "LogoTakeTwo.dc.html",
+    "LogoTakeThree.dc.html",
+    "LogoTakeFour.dc.html",
+    "LogoTakeFive.dc.html",
+    "Logo.dc.html",
+    "TitleCard.dc.html"
+  ],
+  "pages": [],
+  "title": "Tiny Bird"
+}

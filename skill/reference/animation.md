@@ -1,0 +1,163 @@
+# Tiny bird: animation methods
+
+Part of the `cockatiel-series` skill ("Tiny bird" series). How a canonical still becomes a short animated clip: format, storyboard, motion, rendering and sound. Read all of it before planning an animation.
+
+A canonical image can be turned into a short animated clip (so far "Snack burglar", "Chief inspector", "Mighty dreams", "Mighty dreams (revisited)", "Fluff factory", "Senior reviewer", "Big heart", "Pure dinosaur" and "Kitchen timer"). The animation reuses the still's exact drawing, so it looks identical, just moving.
+
+## Format
+
+- An MP4, square 1080 × 1080 at 30 fps, 5–10 seconds long (the first was 9 s). Use H.264 (`-crf 18 -preset veryfast -pix_fmt yuv420p -movflags +faststart`) with AAC sound.
+- Name it like the still: `tiny-bird-<title>.mp4`. Also keep a silent copy, `tiny-bird-<title>-silent.mp4`.
+- When the animation is final, write a description of it, `tiny-bird-<title>-animation.md`, the same way each still gets a `.md`. It should cover:
+  - the files and the still it's based on;
+  - the concept;
+  - the format (size, frame rate, length, frame count);
+  - a timeline table of each beat, with what happens and what sound plays;
+  - how it was made (parameters, key frames checked, render settings);
+  - the sound design (each sound's recipe and the mix levels);
+  - how it was refined from the person's feedback.
+- There is no animation artifact type yet, so deliver the MP4 as a file.
+
+## Storyboard shape
+
+Propose the beats in one short list before rendering. The pattern that worked:
+
+1. **The action (about 0–3 s):** her sneaky or silly behaviour plays out.
+2. **The payoff (about 3–4.5 s):** a small comic peak, such as the tug and slurp of the noodle.
+3. **The reaction (about 4.5–7 s):** she scurries off, and the person finally notices (a "?" pops up over them).
+4. **The caption (last about 2 s):** the headline and subline fade in over 0.8 s while the scene holds. The caption is hidden at the start.
+
+**Scenes with no person** ("Mighty dreams", "Fluff factory"): there's no "Huh?" gag, so the comedy comes from her alone. The pattern that worked: a quiet start, the action building up, a comic deflation (the eagle's mighty cry coming out as her tiny "peep"), a physical consequence (she wobbles on her perch and re-grips), then she settles and the caption fades in. In "Fluff factory" the deflation is a tiny consequence of her own action: after the big shake she's pleased with herself, then one of her own feathers floats down onto her beak and makes her sneeze.
+
+**Affection scenes** ("Total bliss"): when the person is in on it, skip the "Huh?" gag. The pattern that worked: she melts into the attention, it stops, she pops up and demands more (a questioning chirp and head bumps into the hand), it resumes, and she sinks deeper than before, landing on the still as the hearts rise into place.
+
+**Tender scenes** ("Big heart"): when the still is a moment of comfort or affection, leave out the "Huh?" gag even when a person is in the scene, because a joke would cut against it. The payoff is warmth instead. The pattern that worked: a sad, quiet start (rain, a tear rolling away, a sniffle), her noticing (a curious head tilt and chirp), the gesture building slowly (she leans in and bows her head to the person's forehead, eye closing into the happy arch), then the heart floating up and beating "ba-dum" while the person's face softens, and the caption.
+
+**Countdown scenes** ("Kitchen timer"): when the joke is how fast she reacts, count it out loud. The pattern that worked: the person leaves, she notices, then a ticking clock winds her up a notch on every tick (crest rising, leaning further toward where they went, anxious peeps getting higher), and she "goes off" on the last tick. Make the count match the caption (the subline says four seconds, so the person is gone exactly four seconds). Afterwards she's instantly calm and innocent (one more nibble, a happy blink). With a person who is in on it, skip the "Huh?" gag.
+
+**When the still catches a peak moment** (the sneeze in "Fluff factory"), build the clip so that moment lands exactly on the still: start from a clean, calm scene, then let everything reach its place in the still at that instant.
+
+Keep the camera still: no zooms or pans, so it reads like the illustration coming to life.
+
+## Motion
+
+- Move her with the same transforms as the still (feet position, body lean, head counter-rotation), changed per frame.
+- **Walking:** alternate which foot is lifted on each step, with a small 3–4 px bob. Tiptoeing is about 4 steps a second; scurrying is about 7. Ease the start and stop of a scurry (smoothstep).
+- **Effort:** a quick lean back of about 10° and return reads as a tug.
+- **Sleeping:** breathe by scaling her body about 1.2% up and down around her feet (period about 1.7 s). Fade the "z z Z" in one by one, each drifting up and left about 30 px, and hide them when she is disturbed.
+- **Dream bubbles:** pop the three trail circles in one by one, nearest her head first, then scale the bubble open from its centre with a gentle overshoot (back-out 0.9; a stronger overshoot pushes it off the frame). The dream's contents scale with it, clipped to the ellipse.
+- **Dream echo:** what happens in the dream shows in her real body in small ways, such as her folded wing twitching on each of the eagle's wingbeats or her beak parting for the cry.
+- **Puffing up:** scale her body (not her head) about 10% wider and 5% taller around her feet, push her stray feathers outward and lift her crest about 14°.
+- **Shaking:** rock her around her feet about ±7° at 6 shakes a second with a small side-to-side sway, eye shut, with the shaking motif (the two ghost copies and the shake arcs) on only while she shakes.
+- **Loose feathers:** each one leaves from behind her outline toward its place (about half a second, growing from 55% to full size), then drifts slowly down with a gentle sway (about 11–18 px/s) on a path that passes through its place in the still at the key moment. Ones that end up lying somewhere fall there and lie still. Keep them out of the caption area.
+- **Sneezing:** "ah..." (head tips back about 12°, eye squints, beak opens a little, crest lifts), a bigger "...ah..." (about 18°), then the jerk forward and down in about 0.07 s with the chevron eye, the open beak, the burst popping in with a small overshoot, a fading shudder (±4°) and nearby fluff pushed away. Hold about 0.9 s, then recover and blink.
+- **Rain on a window:** slide the still's own rain streaks along their slant (about 560 px/s), wrapping inside the window, and set the offset to zero on the last frame so it matches the still.
+- **Tears:** a drop wells up at the eye (growing from nothing over about 0.35 s), rolls down the cheek and fades as it drops away. A second one rolls only to its place in the still and stays.
+- **A heart appearing:** it starts just above the characters at about 12% size and grows as it floats up to its place (about 1 s), with a small overshoot. It beats in "ba-dum" pairs (about 13% then 9% bigger, 0.25 s apart), each pair softer, settling to its still size.
+- **Faces softening:** move a worried brow (front end lifted) and a small downturned mouth back to the still's expression over about a second, after the comfort lands.
+- **Wobble:** a damped sway around her feet (12° × e^(−3t) × sin(4πt)) with her feet stepping a few pixels and re-gripping.
+- **Looking while leaning:** keep her body lean plus her head turn constant (in "Senior reviewer", `L + H = -7`) so her face stays on the target as she leans in step by step.
+- **Opening a beak:** add a hidden lower beak and a dark mouth; to open it, rotate the lower beak down and the upper beak slightly up.
+- **Leaving a trail:** footprints appear only behind her as she passes, never ahead of her.
+- **Stretchy things:** a noodle, string or ribbon sags while held between her and the object, then zips into her beak along its own curve, straightening as it shortens.
+- **People:** they react late and small, for example a head dipping about 10° toward the scene of the crime and a "?" (Space Grotesk 700, #262b40) fading in above their head.
+- **The "Huh?" gag (recurring):** the person stays busy and unaware while she gets up to mischief, and notices just before she finishes, while the evidence is still visible (in "Chief inspector", while one small piece of paper is still in her beak). After the "Huh?", she finishes the job right in front of them (there, she gulps the last piece). Their head turns toward her, their brow lifts, a "?" pops in above their head and the approved "Huh?" sound plays, all together. Then the caption fades in. Use this as a recurring gag in the series' animations whenever a person is in the scene: it is the punchline of "Snack burglar" and "Chief inspector". Keep the timing late, just before the last beat of her action, and keep the reaction small.
+
+- **Rearing up (head-on, from "Pure dinosaur"):** calm head-on means wings folded (the raised wings flipped down and narrowed about each shoulder so only their edges show at her sides), head raised about 110 px to sit on top of her body, a slightly sleeker body, a lower crest and only the upper beak. To rear up, swing the wings up into the heart, puff the body, drop the head low and part the beak in a hiss, then open it wide for the shriek with the lines and burst popping in (overshoot) and a small head buzz (about ±3 px).
+- **Shadow swell:** her ordinary wall shadow (her side-view drawing as a flat silhouette in the shadow tone, clipped to the wall) grows and crossfades into the T. rex silhouette while she rears, and shrinks back when she stands down.
+- **People walking (from "Kitchen timer"):** swing the legs ±12–13° around the hips on a sine stride (about one stride a second), tilt the forward foot, swing the free arm opposite the near leg, and bob the body about 3 px. Mirror the person (`scale(-1 1)` about their feet) to walk out the other way. When they must hit the still's pose, keep a steady pace through that moment and blend the legs to the still's exact angles within about ±0.25 s.
+- **Eating from a plate:** lean her body about 40° and push the head down and forward with it bowed about 60°, so the beak reaches the food; a dip is about 0.12 s down and 0.2 s up.
+- **A hand from off-frame:** when only part of a person is needed (an intruder), slide their hand and sleeve in from the frame edge, seen from the back of the hand with the thumb on top, at about 1.5× the size you'd first guess so it reads clearly. Yank it back out on the punchline.
+
+## How to render
+
+1. Turn the still's scene script into one that reads its pose values (positions, angles, what's visible) from parameters. Add a timeline function that maps time to those values.
+2. Before the full render, draw 4–5 key frames at the busiest moments and look at them, and fix any collisions (for example her head running into the vase).
+3. Render with Playwright: load the artboard page once, then for each frame swap in the SVG and set the caption's opacity. Screenshot each frame as a JPEG (quality 92) and pipe it straight into ffmpeg (`-f image2pipe -c:v mjpeg`). Write to a temporary `.mp4`, and rename it only when ffmpeg succeeds.
+4. Pull a few frames from the finished file to check it.
+
+## Sound
+
+Sounds are synthesized in Python (numpy/scipy), because sound-effect downloads and text-to-speech voices aren't available here. You can't listen to them, so check the timing with a spectrogram and the levels by measuring each sound's peak and RMS. Then ask the person to listen. Add the track with `-c:v copy`, so the picture isn't re-encoded. Offer to drop in a recording the person makes, especially for voices.
+
+The approved sounds from "Snack burglar":
+
+- **Tippy taps (her footsteps):** one tap per step, in time with the lifted foot.
+  - Each tap is a single, short, dry "tok": high-passed noise (4th-order high-pass at about 1100 Hz, decay about 2100/s) plus a faint ring at about 1.3–1.7 kHz (decay about 750/s).
+  - Alternate the pitch slightly for left and right feet.
+  - Never use two hits per step or a low wooden knock, because they sound like horse hooves.
+  - Keep the taps low and woody rather than bright and tinny.
+- **Slurp:** wet noise through a resonance that rises from about 350 Hz to about 2.5 kHz, with a speeding-up gurgle wobble, ending in a little rising pop.
+- **Tug:** a soft stretchy squeak (a sine rising and falling around 900–1400 Hz).
+- **"Huh?" (a person noticing):** a breathy "h" (noise shaped by the vowel's formants) into a short "uh" vowel (formants about 640, 1190 and 2390 Hz). The pitch rises from about 120 to 210 Hz, so it sounds like a question. Time it with the "?".
+- **Mix:** the voice and the slurp are the loudest (RMS about 0.1–0.2). The taps are crisp but light, with a high peak but low RMS. The final peak is about 0.89.
+
+The approved sounds from "Chief inspector" (recipes in `scripts/anim7/audio.py`):
+
+- **Pen scratching (someone writing):** noise band-passed to 2.5–6.5 kHz, pulsing at about 7 Hz, only while a mark is being drawn. Keep it light (RMS about 0.015).
+- **Paper rip:** 0.22 s of noise with random crackle, through a band-pass that rises from about 0.9–4 kHz to 2.4–8 kHz.
+- **Nibbles (chewing paper):** 35 ms crisp crunches (noise band-passed to 1.8–7 kHz, fast decay, a little crackle, a faint 2.2–3 kHz ring), about 6 a second with slight timing jitter. Use a louder snip when a shred drops.
+- **Gulp:** one last crunch, then a 0.12 s sine falling from about 520 to 260 Hz.
+- **Mix:** "Huh?" is the loudest (RMS about 0.25), the rip next (about 0.11), the nibbles and pen light. The final peak is about 0.89.
+
+The approved sounds from "Mighty dreams" (recipes in `scripts/anim1/audio.py`):
+
+- **Sleeping room tone:** noise low-passed at 180 Hz (RMS about 0.005), with soft breathing: noise band-passed to 500–2200 Hz, swelling on each inhale.
+- **Bloops (bubble circles popping):** 90 ms sines gliding up, from about 320→720 Hz to 500→1000 Hz, one per circle. The bubble opening is an airy puff (0.45 s of noise band-passed to 300–2400 Hz) with a low 200→420 Hz bloop.
+- **Whooshes (wings, swoops):** noise through a band that rises and falls. A swoop is 0.75 s with the low edge at 250→900 Hz; a wingbeat is 0.32 s at 180→650 Hz.
+- **Peep (her tiny chirp):** a 0.16 s chirp rising from about 2.7 to 3.6 kHz and dipping to about 3.3 kHz, with a light 38 Hz vibrato and weak 2nd and 3rd harmonics. When it is the punchline, it is the loudest sound (RMS about 0.35).
+- **Chair creak:** 0.5 s of noise band-passed to 250–900 Hz, pulsing at 22 Hz. A settle is a soft 0.35 s airy fluff.
+- **Mix:** a 0.3 s fade-in and a 0.8 s fade-out, with a final peak of about 0.89.
+
+The approved sounds from "Fluff factory" (recipes in `scripts/anim9/audio.py`):
+
+- **Feather rustle:** band-passed noise plus sparse crackle. The puff-up is 1.5–6 kHz, swelling. The shake is a fast "brrrt": 0.7–5.5 kHz pulsing at 12 Hz (two pulses per shake), over 150–600 Hz flaps on the same pulse.
+- **Drift shimmer:** a very light 4–9 kHz airy noise while fluff floats (RMS about 0.006).
+- **Questioning chirp:** the peep recipe, short (0.12 s) and rising 2.6→3.5 kHz, after a tiny 50 ms "pff" when something lands on her.
+- **"Ah... ah...":** breathy 1.2–5 kHz noise with a squeaky voiced edge rising 1.5→2.1 kHz, then louder and higher (1.6→2.5 kHz).
+- **ACHOO!:** a 40 ms "tch" (3–9 kHz), then a 0.26 s squeaky "oo" falling from 2.7 to 1.7 kHz (2nd and 3rd harmonics, 30 Hz vibrato) with a decaying puff of air. It's the loudest sound (RMS about 0.3).
+- **Sniffs:** two 90 ms puffs of 1.8–6 kHz noise. A sunny day's room tone is noise low-passed at 300 Hz with two very faint far-off bird chirps.
+- **Mix:** the ACHOO is loudest, the "ah"s next (about 0.08), then the chirps and the shake (about 0.06). There's a 0.3 s fade-in and a 0.8 s fade-out, and the final peak is about 0.89.
+
+The approved sounds from "Senior reviewer" (recipes in `scripts/anim2/audio.py`):
+
+- **Keyboard clacks (someone typing):** 35 ms each, about 11 a second with jitter: noise high-passed at 1.8 kHz (decay 1600/s), a soft 350–1200 Hz plastic body (decay 260/s) and a faint 1.1–1.5 kHz ring. Keep them light (peak about 0.35, RMS about 0.01), with the forearm dipping about 1.2° on each keystroke.
+- **"hm" (her disapproval):** the peep pitched down into two short falling notes, 70 ms around 2.35 kHz, then 90 ms falling from about 2.2 to 1.8 kHz, with a small nod and a slightly open beak.
+- **"peep!" (her verdict):** the peep recipe, brighter (0.15 s from 2.9 kHz, rising about 1 kHz, 30 Hz vibrato), with a beak jab and the crest swinging up about 16°. The loudest sound (RMS about 0.5); "Huh?" next (about 0.28).
+
+The approved sounds from "Total bliss" (recipes in `scripts/anim3/audio.py`):
+
+- **Scritches (fingers scratching feathers):** noise band-passed to 2.5–7 kHz plus half as much 0.9–2.5 kHz, shaped by |sin|³ of the hand's circling (one stroke per half turn), only while the hand scratches. Keep it light (RMS about 0.03).
+- **Contented chirr:** a soft, low trill: a tone gliding from about 2.1 to 1.7 kHz with a 26 Hz flutter, 0.35–0.45 s.
+- **Heart bloops:** the bubble bloop, quieter (90 ms sines gliding up, from 380→760 Hz to 580→1100 Hz, one per heart).
+- **Head bump (nudging a hand):** a 0.11 s feathery "fmp" (150–700 Hz noise, sine-squared envelope) with a quick 2–6 kHz rustle.
+- **Beak grind (perfect contentment):** tiny 4 ms scrapes band-passed to 2.5–8 kHz, about 24 a second with timing jitter, swelling in soft bursts at 0.9 Hz (RMS about 0.04).
+- **Mix:** the questioning chirp is loudest (RMS about 0.45), then the peeps and chirrs, then the bumps and bloops, with the scritches and grind underneath. The final peak is about 0.89.
+
+The approved sounds from "Big heart" (recipes in `scripts/anim4/audio.py`):
+
+- **Rain on the window:** noise band-passed to 900–6000 Hz with a slow swell, a 280 Hz low-passed wash, and about 22 drops a second (12 ms high-passed clicks with a faint 2.5–4.2 kHz ring). A quiet bed (RMS about 0.02).
+- **Sniffles:** 0.16–0.2 s nasal inhales, noise band-passed to 900–4200 Hz plus a little 300–900 Hz.
+- **Coo (her contented chirr):** 0.3–0.4 s, gliding 1.7 → 2.1 → 1.7 kHz with a 7 Hz vibrato, 2nd and 3rd harmonics and a 24 Hz amplitude trill (RMS about 0.16).
+- **Heart appearing:** the bloop (300 → 680 Hz) and a warm two-note chime, sines at 880 and 1318.5 Hz, 0.18 s apart, decaying over about 1.5 s.
+- **Heartbeat:** a 0.22 s thump per beat, a sine falling 62 → 44 Hz with 2nd and 3rd harmonics so small speakers carry it, and a soft low click; loudness follows the heart's pulse. It's the loudest sound.
+- **Mix:** heartbeat and chirp loudest, the coo next, sniffles and chime softer, rain under everything. 0.3 s fade-in, 0.8 s fade-out, final peak about 0.89.
+
+The approved sounds from "Pure dinosaur" (recipes in `scripts/anim5/audio.py`):
+
+- **SKREEE! (her shriek):** 1.15 s. A tone rising from 2.5 to 3.2 kHz and sagging slightly, with harmonics 2 to 4, a 23 Hz vibrato and a slow random pitch drift, gated by an 85 Hz square buzz pulsing at 7 Hz (scratchy), plus 2–7 kHz grit. It's the loudest sound (RMS about 0.23).
+- **Hiss:** about 1 s of 2.5–9 kHz noise with some 1.2–3 kHz, rising (RMS about 0.1).
+- **Sleeve rustle:** noise band-passed to 300–2500 Hz, swelling in and out (RMS about 0.03). A quick whoosh (0.35 s, band low edge 400→1500 Hz) when the hand yanks back.
+- **Mix:** the SKREEE! is loudest, then the hiss and the fluff, with a 0.3 s fade-in, a 0.8 s fade-out and a final peak of 0.89.
+
+The approved sounds from "Kitchen timer" (recipes in `scripts/anim10/audio.py`):
+
+- **WHEEEP?! (her contact call):** 0.84 s. A "whee" rising 2.3→3.3 kHz (0.5 s), a tiny break, then a sharp "EEP?" at 3.7 kHz (0.34 s) that sags and lifts at the end like a question; harmonics 2–4, 24 Hz vibrato, a slow random pitch drift and 2–7 kHz grit. The loudest sound (RMS about 0.44).
+- **Clock ticks:** 50 ms each: a click high-passed at 1.5 kHz (4th order, fast decay), a 500–1400 Hz body and a faint ring alternating 3.3 and 2.7 kHz (tick, tock). Let them grow louder as tension builds.
+- **Footsteps (a person walking):** soft soles on wood, 90 ms: noise low-passed at 380 Hz with a light 1.2–4 kHz scuff, one per half stride, in step with the legs. Keep them light (RMS about 0.01).
+- **Seed crunches (eating millet):** the nibble recipe, 30 ms, two per dip.
+- **Mix:** the WHEEEP well above everything (peeps about 0.17, ticks peak about 0.7), 0.3 s fade-in, 0.8 s fade-out, final peak 0.89.
+
+## Re-staging an animation in a redrawn scene
+
+When a canonical image is redrawn in a new setting (as "Mighty dreams (revisited)" redrew image #1), reuse the original animation rather than making a new one: copy its scripts folder (`anim1` became `anim8`), swap `still_inner.svg` for the new still, cut the room from it, and wrap the animated dream and bird groups in the new still's placement transforms. Keep the timeline and the sound unchanged, and move the trail circles, z's and caption to their places in the new still. Check that `build()` with no settings reproduces the new still before rendering.
