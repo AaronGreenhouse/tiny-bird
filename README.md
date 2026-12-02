@@ -1,11 +1,49 @@
-# Tiny bird: project bundle
+<p align="center"><img src="images/title-card/tiny-bird-whole-flock-2400.png" alt="Tiny bird. Whole flock." width="100%"></p>
 
-This bundle holds everything behind the **"Tiny bird"** illustration series: the skill, the ten canonical images, their animations, the canvas source and the scripts that draw it all.
+# Tiny bird
+
+**Tiny bird** is a series of flat, captioned illustrations and short animations about a small grey-and-white (whiteface) cockatiel with very big opinions, her girl, and the girl's family. Every scene comes from the real bird's habits: stealing snacks, shredding paper at the desk, guarding her box like a dinosaur, going off like a kitchen timer.
+
+### Why this project exists
+
+I started Tiny bird as a fun way to explore Claude's artistic abilities. It immediately became a case study in guiding Claude, and a showcase for why it pays to take the time to get the specifications right.
+
+The method is simple. When I create a new character or setting, I iterate with Claude until it looks right. Then I fix that character's or setting's description in the `cockatiel-series` skill. The payoff is that new cartoons come quickly, because I never have to describe the same bird, people or rooms again: the skill already holds them.
+
+This parallels writing a program. The skill is the specification and the shared library, each image is built on top of it, and refining the specification once saves rework on every image that follows. I expect this experience to improve how I use Claude Code on other projects.
+
+This repo holds everything behind the series: the `cockatiel-series` skill (style guide and character record), the ten canonical images and their animations, the canvas source, and the Python scripts that draw it all.
+
+<table>
+  <tr>
+    <td align="center" width="20%"><a href="images/mighty-dreams/"><img src="images/mighty-dreams/tiny-bird-mighty-dreams.png" width="160" alt="Tiny bird. Mighty dreams."></a><br><sub>#1. Mighty dreams</sub></td>
+    <td align="center" width="20%"><a href="images/senior-reviewer/"><img src="images/senior-reviewer/tiny-bird-senior-reviewer.png" width="160" alt="Tiny bird. Senior reviewer."></a><br><sub>#2. Senior reviewer</sub></td>
+    <td align="center" width="20%"><a href="images/total-bliss/"><img src="images/total-bliss/tiny-bird-total-bliss.png" width="160" alt="Tiny bird. Total bliss."></a><br><sub>#3. Total bliss</sub></td>
+    <td align="center" width="20%"><a href="images/big-heart/"><img src="images/big-heart/tiny-bird-big-heart.png" width="160" alt="Tiny bird. Big heart."></a><br><sub>#4. Big heart</sub></td>
+    <td align="center" width="20%"><a href="images/pure-dinosaur/"><img src="images/pure-dinosaur/tiny-bird-pure-dinosaur.png" width="160" alt="Tiny bird. Pure dinosaur."></a><br><sub>#5. Pure dinosaur</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="20%"><a href="images/snack-burglar/"><img src="images/snack-burglar/tiny-bird-snack-burglar.png" width="160" alt="Tiny bird. Snack burglar."></a><br><sub>#6. Snack burglar</sub></td>
+    <td align="center" width="20%"><a href="images/chief-inspector/"><img src="images/chief-inspector/tiny-bird-chief-inspector.png" width="160" alt="Tiny bird. Chief inspector."></a><br><sub>#7. Chief inspector</sub></td>
+    <td align="center" width="20%"><a href="images/mighty-dreams-revisited/"><img src="images/mighty-dreams-revisited/tiny-bird-mighty-dreams-revisited.png" width="160" alt="Tiny bird. Mighty dreams (revisited)."></a><br><sub>#8. Mighty dreams (revisited)</sub></td>
+    <td align="center" width="20%"><a href="images/fluff-factory/"><img src="images/fluff-factory/tiny-bird-fluff-factory.png" width="160" alt="Tiny bird. Fluff factory."></a><br><sub>#9. Fluff factory</sub></td>
+    <td align="center" width="20%"><a href="images/kitchen-timer/"><img src="images/kitchen-timer/tiny-bird-kitchen-timer.png" width="160" alt="Tiny bird. Kitchen timer."></a><br><sub>#10. Kitchen timer</sub></td>
+  </tr>
+</table>
 
 - **Series canvas:** https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd ("Tiny Bird"), the working canvas with every draft and sheet
 - **Showcase canvas:** https://claude.ai/artifact/WPHE1v9Af1XUcwQsLEcZHc ("Tiny Bird Showcase"), finished work only, for sharing
-- **GitHub repo:** https://github.com/AaronGreenhouse/tiny-bird (private). Each thread works on its own `thread/<topic>` branch and opens a pull request into `main` when its work is final; see "GitHub repo" in `skill/SKILL.md`.
-- **Bundle made:** November 27, 2026 (family characters added November 28, 2026; the older brother, image #9 and its animation added November 29, 2026; image #10 added December 1, 2026)
+- **History:** bundle made November 27, 2026; family characters added November 28; the older brother, image #9 and its animation added November 29; image #10 added December 1; moved to GitHub December 2, 2026.
+
+## How this repo is updated
+
+The repo is the backup and history of the bundle. The Claude project's files stay the working copy, and the two keep the same folder layout.
+
+- Each Claude thread works on its own `thread/<topic>` branch made from the latest `main` (for example `thread/image-11-clearing-the-table`).
+- When the thread's work is final and approved, it copies the new and changed files in at the same paths, commits, and opens a pull request into `main`. Aaron reviews and merges it. Nothing is committed straight to `main`.
+- Only canonical work goes in: drafts, sketches and update zips stay out. Plain Git, no LFS (the largest file is about 1.3 MB).
+
+The full steps are in "GitHub repo" in [`skill/SKILL.md`](skill/SKILL.md).
 
 ## What's inside
 
@@ -61,8 +99,8 @@ This bundle holds everything behind the **"Tiny bird"** illustration series: the
 
 The scripts were written in Claude's cloud workspace and use absolute paths under `/home/claude/`. To use them again in a new chat:
 
-1. Upload this bundle (or the `scripts/` and `fonts/` folders) to the chat or the project.
-2. Ask Claude to run `restore.sh`. It copies everything back to `/home/claude/gen3` to `gen10`, `anim`, `anim1`, `anim7`, `anim8`, `anim9` and `lineup`, and the fonts to `/home/claude/export/`.
+1. Clone this repo (or upload the bundle, or just its `scripts/` and `fonts/` folders, to the chat or the project).
+2. Run `sh restore.sh` (or ask Claude to). Wherever the repo sits, it copies everything back to `/home/claude/gen3` to `gen10`, `anim`, `anim1`, `anim7`, `anim8`, `anim9` and `lineup`, and the fonts to `/home/claude/export/`.
 3. Each image's scene script writes `inner.svg` (the artwork) next to itself. Its `render*.py` turns that into a PNG at 2160 × 2160 (Playwright, Chromium), with the caption in HTML.
 
 How each one runs:
@@ -95,21 +133,21 @@ How each one runs:
 - **Logo:** `python3 logo/final.py out.svg 400` writes the logo's SVG elements (S = 400, the side of the square holding "Tiny / Bird"). Wrap them in `<svg viewBox="10 34 910 748">`, or render a transparent PNG with `python3 logo/shot_t.py out.svg out.png 910 748 2.3736 "10 34 910 748"` (2160 wide). `logo/logo5.py` draws the sign (`logo(X, Y, S, ..., style='arch')`; `plain` and `faint` are the rejected border options), `logo/outline.py` converts text to Space Grotesk outlines (needs `fonttools`, `brotli` and `uharfbuzz`, and reads `sg700.woff2` from `/home/claude/export/`), and `logo/birdparts.py` is the bird.
 - **Title card:** `PS=1.45 FY=1570 EX=150 MX=410 WX=665 GX=1815 SX=2055 BX=2285 python3 titlecard/tc.py` (also in `titlecard/settings.txt`) writes `titlecard/card.svg`, the inner elements of a 2400 × 800 SVG. It imports `logo()` from `logo/logo5.py` and `person()` from `lineup/scene.py`, so run `restore.sh` first. Render it with `python3 logo/shot_t.py titlecard/card.svg out.png 2400 800 2`.
 - **Mighty dreams animation:** `scripts/anim1/` (restored to `/home/claude/anim1`). It is self-contained: `still_inner.svg` is the still's artwork from `Main.dc.html`. Run `python3 anim1/page.py` once. `python3 anim1/film.py keys 3.7 5.35` draws check frames, `python3 anim1/film.py full video.mp4` renders the video, and `python3 anim1/audio.py` makes `sfx.wav`. Mux with the ffmpeg line below.
-- **Mighty dreams (revisited) animation:** `scripts/anim8/` (restored to `/home/claude/anim8`), a copy of `anim1` placed in the revisited office. It is self-contained: `still_inner.svg` is `gen8/inner.svg`. Run `python3 anim8/page.py` once, then the same `keys`, `full` and `audio.py` commands as anim1, with `anim8` in place of `anim1`. Mux with the ffmpeg line below.
-- **Fluff factory animation:** `scripts/anim9/` (restored to `/home/claude/anim9`). Run `python3 anim9/page.py` once (it cuts the room out of `gen9/scene.py` into `room.svg` and writes `page.html` from the still's render page, so restore `gen9` too). `python3 anim9/film.py keys 2.3 3.1 5.9 6.85` draws check frames, `python3 anim9/film.py full video.mp4` renders the video, and `python3 anim9/audio.py` makes `sfx.wav`. Mux with the ffmpeg line below. `ascene.py` replays the still's random sequence, so every feather matches the still at the sneeze (6.75 s).
 - **Senior reviewer animation:** `scripts/anim2/` (restored to `/home/claude/anim2`). It is self-contained: run `python3 anim2/page.py` once (it cuts the still out of `canvas/ReviewerDay.dc.html`, restored to `/home/claude/canvas/project/`). `python3 anim2/film.py keys 2.3 4.45 4.98` draws check frames, `python3 anim2/film.py full video.mp4` renders the video, and `python3 anim2/audio.py` makes `sfx.wav`. Mux with the ffmpeg line below. With no settings, `ascene.build({})` reproduces the still.
 - **Total bliss animation:** `scripts/anim3/` (restored to `/home/claude/anim3`). It reuses the still's own script, so restore `gen3` too and run `python3 gen3/scritch.py` and `python3 gen3/render.py /tmp/x.png` once (for `gen3/page.html`), then `python3 anim3/page.py` once. `python3 anim3/check.py` confirms the animated scene reproduces the still (0 pixels different). `python3 anim3/film.py keys 1.2 3.8 4.55 6.3 8.9` draws check frames, `python3 anim3/film.py full video.mp4` renders the video, and `python3 anim3/audio.py` makes `sfx.wav`. Mux with the ffmpeg line below.
 - **Big heart animation:** `scripts/anim4/` (restored to `/home/claude/anim4`). It rebuilds the still from `gen4/room.py`, so restore `gen4` too; `python3 anim4/page.py` once (it writes `page.html` from `gen4/page.html`). `python3 anim4/ascene.py` confirms that `build()` with no settings reproduces the still. `python3 anim4/film.py keys 0.0 1.7 2.9 4.3 4.9 5.85 9.4667` draws check frames, `python3 anim4/film.py full video.mp4` renders the video, and `python3 anim4/audio.py` makes `sfx.wav` (rain, sniffles, chirp, coo, chime, heartbeat). Mux with the ffmpeg line below.
 - **Pure dinosaur animation:** `scripts/anim5/` (restored to `/home/claude/anim5`). It cuts the room and props out of `gen5/room2.py` and `gen5/scene2.py`, so restore `gen5` too, and run `python3 gen5/scene2.py` and `python3 gen5/render2.py /tmp/x.png` once (for `gen5/page2.html`), then `python3 anim5/page.py` once. `ascene.build(ascene.STILL)` reproduces the still, which the clip matches at 4.6 s. `python3 anim5/film.py keys 0.5 2.6 3.6 4.25 4.6 6.8 8.3` draws check frames, `python3 anim5/film.py full video.mp4` renders the video, and `python3 anim5/audio.py` makes `sfx.wav` (sleeve rustle, hiss, SKREEE!, whoosh, fluff, peep). Mux with the ffmpeg line below.
-- **Kitchen timer animation:** `scripts/anim10/` (restored to `/home/claude/anim10`). It cuts the still's room out of `gen10/scene.py`, so restore `gen10` too, and run `python3 gen10/scene.py` and `python3 gen10/render.py /tmp/x.png` once (for `gen10/page.html`), then `python3 anim10/page.py` once. `python3 anim10/check.py` confirms `build(STILL)` reproduces the still (0 pixels different), and the clip matches it at 6.1 s. `python3 anim10/film.py keys 0.42 2.3 4.65 5.5 6.1 7.17 7.8 9.7` draws check frames, `python3 anim10/film.py full video.mp4` renders the video, and `python3 anim10/audio.py` makes `sfx.wav` (footsteps, seed crunches, peeps, clock ticks, WHEEEP?!, chirr). Mux with the ffmpeg line below.
+- **Snack burglar animation:** `scripts/anim/` (restored to `/home/claude/anim`). `anim/ascene.py` is the scene with per-frame settings, and `anim/frames.py` is the timeline (what happens when). `python3 anim/film.py keys 1.5 3.3 4.0 6.6` draws check frames, and `python3 anim/film.py full out.mp4` renders the video. `python3 anim/audio.py` makes `sfx.wav` (tippy taps, tug, slurp, "Huh?"). Mux with the ffmpeg line below. `film.py` uses `gen6/page.html` as its page, so restore `gen6` too.
 - **Chief inspector animation:** `scripts/anim7/` (restored to `/home/claude/anim7`). `python3 anim7/film.py keys 1.2 4.2` draws check frames, `python3 anim7/film.py full video.mp4` renders the video, and `python3 anim7/audio.py` makes `sfx.wav`. Mux with the ffmpeg line below. It uses `gen7/page.html`, so run `gen7/render.py` once first.
-- **Animation:** `anim/ascene.py` is the scene with per-frame settings, and `anim/frames.py` is the timeline (what happens when). `python3 anim/film.py keys 1.5 3.3 4.0 6.6` draws check frames, and `python3 anim/film.py full out.mp4` renders the video. `python3 anim/audio.py` makes `sfx.wav` (tippy taps, tug, slurp, "Huh?"), which is added to the video with ffmpeg:
+- **Mighty dreams (revisited) animation:** `scripts/anim8/` (restored to `/home/claude/anim8`), a copy of `anim1` placed in the revisited office. It is self-contained: `still_inner.svg` is `gen8/inner.svg`. Run `python3 anim8/page.py` once, then the same `keys`, `full` and `audio.py` commands as anim1, with `anim8` in place of `anim1`. Mux with the ffmpeg line below.
+- **Fluff factory animation:** `scripts/anim9/` (restored to `/home/claude/anim9`). Run `python3 anim9/page.py` once (it cuts the room out of `gen9/scene.py` into `room.svg` and writes `page.html` from the still's render page, so restore `gen9` too). `python3 anim9/film.py keys 2.3 3.1 5.9 6.85` draws check frames, `python3 anim9/film.py full video.mp4` renders the video, and `python3 anim9/audio.py` makes `sfx.wav`. Mux with the ffmpeg line below. `ascene.py` replays the still's random sequence, so every feather matches the still at the sneeze (6.75 s).
+- **Kitchen timer animation:** `scripts/anim10/` (restored to `/home/claude/anim10`). It cuts the still's room out of `gen10/scene.py`, so restore `gen10` too, and run `python3 gen10/scene.py` and `python3 gen10/render.py /tmp/x.png` once (for `gen10/page.html`), then `python3 anim10/page.py` once. `python3 anim10/check.py` confirms `build(STILL)` reproduces the still (0 pixels different), and the clip matches it at 6.1 s. `python3 anim10/film.py keys 0.42 2.3 4.65 5.5 6.1 7.17 7.8 9.7` draws check frames, `python3 anim10/film.py full video.mp4` renders the video, and `python3 anim10/audio.py` makes `sfx.wav` (footsteps, seed crunches, peeps, clock ticks, WHEEEP?!, chirr). Mux with the ffmpeg line below.
 
-  ```
-  ffmpeg -i video.mp4 -i sfx.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 160k -shortest out.mp4
-  ```
+**Adding the sound:** each animation's `audio.py` writes `sfx.wav`, which is muxed onto the silent render with ffmpeg:
 
-  `film.py` uses `gen6/page.html` as its page, so restore `gen6` too.
+```
+ffmpeg -i video.mp4 -i sfx.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 160k -shortest out.mp4
+```
 
 Images #1 and #2 have no image scripts (their animations, `anim1` and `anim2`, cut the artwork from the canvas). Their artwork lives in the canvas artboards; to rework one, start from its `.dc.html`.
 
@@ -121,10 +159,13 @@ The artboards show uploaded copies of the PNGs and MP4s by their asset address (
 
 ## Still to come
 
-The skill's "Ideas for future images" lists five scenarios not yet made ("Fluff storm" became image #9 and "Where'd you go?!" became image #10):
+The skill's "Ideas for future images" lists eight scenarios not yet made ("Fluff storm" became image #9 and "Where'd you go?!" became image #10):
 
 1. Head perch
 2. Hiding in plain sight
-3. Sink sprint
+3. Sink sprint (best as an animation)
 4. Love hurts
 5. Forearm perch
+6. Beak grinding (cartoon)
+7. Random acts of violence
+8. Clearing the table
