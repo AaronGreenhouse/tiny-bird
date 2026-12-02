@@ -4,6 +4,7 @@ This bundle holds everything behind the **"Tiny bird"** illustration series: the
 
 - **Series canvas:** https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd ("Tiny Bird"), the working canvas with every draft and sheet
 - **Showcase canvas:** https://claude.ai/artifact/WPHE1v9Af1XUcwQsLEcZHc ("Tiny Bird Showcase"), finished work only, for sharing
+- **GitHub repo:** https://github.com/AaronGreenhouse/tiny-bird (private). Each thread works on its own `thread/<topic>` branch and opens a pull request into `main` when its work is final; see "GitHub repo" in `skill/SKILL.md`.
 - **Bundle made:** November 27, 2026 (family characters added November 28, 2026; the older brother, image #9 and its animation added November 29, 2026; image #10 added December 1, 2026)
 
 ## What's inside

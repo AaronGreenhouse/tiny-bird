@@ -302,7 +302,7 @@ Scenarios the person wants to make later, drawn from the real bird's habits. The
    - PNG: render the artboard's HTML at device scale factor 2 (2160x2160) with Playwright. Load the fonts locally from `npm pack @fontsource/space-grotesk @fontsource/inter` (the latin-700 and latin-400 woff2 files) with `@font-face`.
    - SVG: the same `<svg>`, a background rect, the caption as `<text text-anchor="end">` (baselines y=866, 919, 964 and 992 at x=1024), and both fonts embedded as base64 `@font-face`. Render it once to check it, then send it.
 5. Name files after the image's title (its headline), in lower case with hyphens, for example `tiny-bird-mighty-dreams.png`, `.svg` and `.md`. The `.md` is a description of how the image was made, written when the image becomes canonical.
-6. When the person approves an image (and later its animation), add it to the showcase canvas as well (see "Showcase canvas"). When the person approves an image, make it canonical: export the PNG (2160x2160), SVG and `.md` into the project's `images/<title>/` folder; add a full record to `canonical-images.md`, a row to the index above, and any new setting to `settings.md`; then propose this skill's update (index row, ideas list, new rules). Keep the reference files in step with the skill.
+6. When the person approves an image (and later its animation), add it to the showcase canvas as well (see "Showcase canvas"). When the person approves an image, make it canonical: export the PNG (2160x2160), SVG and `.md` into the project's `images/<title>/` folder; add a full record to `canonical-images.md`, a row to the index above, and any new setting to `settings.md`; then propose this skill's update (index row, ideas list, new rules). Keep the reference files in step with the skill. Then add the new and changed files to the thread's GitHub branch (see "GitHub repo" below).
 
 ## Animations
 
@@ -317,6 +317,20 @@ The project keeps a record of every prompt and reply in `tiny-bird-project/tiny-
 1. Read the whole thread in order (oldest first). Keep the person's messages verbatim and Claude's replies verbatim, trimming only internal status cards, routing notices and the full text of skill proposals (note a proposal in one italic line, for example "*[2026-12-02 20:15 UTC] Claude proposed a skill update (cockatiel-series).*"). Leave out thinking and tool calls.
 2. Format it like the existing sections: a `## <Title> (<date>)` header (for example "## Image #11: <headline> (Dec 3)"), then each message as `**Aaron** · YYYY-MM-DD HH:MM UTC` or `**Claude** · YYYY-MM-DD HH:MM UTC`, a blank line and the text. Under the first prompt, list the files the thread delivered in one italic line, "_Files delivered in this thread: `a.png`, `b.svg`_".
 3. Read the file again just before changing it, since other threads write to it too. Insert the section in date order, before "## Project chat", and add its header to the Contents list. If the thread's section is already there (the thread was reopened), replace it rather than adding a second one.
-4. Save, re-read it about ten seconds later to check the write, and remind the person to add the updated file to the project.
+4. Save, re-read it about ten seconds later to check the write, add it to the thread's GitHub branch, and remind the person to add the updated file to the project.
+
+## GitHub repo
+
+The canonical bundle (the contents of `tiny-bird-project/`) is also kept in a private GitHub repo, `AaronGreenhouse/tiny-bird`, on the `main` branch, with the same folder layout. Drafts and update zips stay out of it. No Git LFS: plain Git is fine while files stay small (the largest is about 1.3 MB).
+
+Each thread works on its own branch, and its files reach `main` only through a pull request that the person merges. Never commit straight to `main`.
+
+1. **When the thread starts work:** clone the repo shallowly (attach it with `add_repo` first if the thread doesn't have it) and create a branch from the latest `main`, named `thread/<short-slug>` after the thread's goal (for example `thread/image-11-clearing-the-table`). Push the empty branch right away so it exists on GitHub.
+2. **During the thread:** keep working in the project files as usual. Nothing needs committing until the end.
+3. **When the thread is about to be resolved** (its work is final and approved): copy every new and changed bundle file into the clone at the same paths, keeping the bundle layout (`images/<title>/`, `animation/`, `scripts/<folder>/`, `canvas/`, `skill/reference/`, README, restore.sh, the conversation history). Commit to the thread's branch with a short message naming the work (for example "Add canonical image #11: Tiny bird. <Headline>."), push, and open a pull request into `main`. Title it after the work, and list the files it adds or changes in the body.
+4. Send the person the pull request link in the thread, then resolve the thread. The person reviews and merges it.
+5. If the thread finished without changing any bundle file, delete its empty branch instead of opening a pull request, and say so.
+
+The repo is the backup and history; the project files stay the working copy, so still remind the person to add the files to the project.
 
 Chats held outside the project (like the first one, "Tiny Bird: Images 1–6") can't be read from a thread; they need the person's Claude data export (`conversations.json`).
