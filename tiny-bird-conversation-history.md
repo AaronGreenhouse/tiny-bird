@@ -1,6 +1,6 @@
 # Tiny bird: conversation history
 
-Collected on December 2, 2026. This file gathers the prompts (Aaron's messages, verbatim) and Claude's replies (verbatim, with long skill proposals and status cards trimmed) from every thread in the Tiny bird project, in chronological order and grouped by image or task. The project chat follows the threads.
+Collected on December 2, 2026, and kept up to date by each thread as its work is finished. This file gathers the prompts (Aaron's messages, verbatim) and Claude's replies (verbatim, with long skill proposals and status cards trimmed) from every thread in the Tiny bird project, in chronological order and grouped by image or task. The project chat follows the threads.
 
 It also includes the earlier "Tiny Bird: Images 1–6" chat, where images #1 to #6 were made, taken from the Claude data export.
 
@@ -25,7 +25,11 @@ It also includes the earlier "Tiny Bird: Images 1–6" chat, where images #1 to 
 - Showcase canvas (Nov 30)
 - Nine images tiled into one PNG (Nov 30)
 - Image #10 and animation: Kitchen timer (the "Where'd you go?!" idea) (Dec 1)
-- Store the series files in GitHub (Dec 2, in progress)
+- Store the series files in GitHub (Dec 2)
+- Collect the conversation history (Dec 2)
+- Update the repo README (Dec 2)
+- Make a GitHub social preview logo (Dec 2)
+- Keep the conversation log up to date (Dec 2)
 - Project chat (Nov 27 – Dec 2)
 
 ## Images 1–6: the "Tiny Bird: Images 1–6" chat (Nov 25–27)
@@ -3176,13 +3180,15 @@ tiny-bird-kitchen-timer-update.zip holds all 30 new and changed files, in the sa
 The image and both videos are also attached here on their own. The second skill card above, for the animation notes, is still waiting for you to save it.
 
 
-## Store the series files in GitHub (Dec 2, in progress)
+## Store the series files in GitHub (Dec 2)
 
 **Aaron** · 2026-12-02 20:39 UTC
 
 Lets start a new thread to deal with this
 
 _(The request it refers to, keeping the series files in a GitHub repository, is in the project chat.)_
+
+_Delivered in this thread: the private repo [AaronGreenhouse/tiny-bird](https://github.com/AaronGreenhouse/tiny-bird) and [pull request #1](https://github.com/AaronGreenhouse/tiny-bird/pull/1) (`skill/SKILL.md`, `README.md`)_
 
 **Claude** · 2026-12-02 20:40 UTC
 
@@ -3195,6 +3201,324 @@ Here's what I'll set up once it's connected, unless you'd like something differe
 - **No Git LFS for now.** The biggest file is about 1.3 MB, far below GitHub's limits, and plain Git keeps things simpler. We can switch later if the animations grow.
 
 After it's pushed, I'll propose a skill update so each new canonical image or animation gets committed to the repo when it's final. Just say "connected" (plus any changes) and I'll go ahead.
+
+**Aaron** · 2026-12-02 21:26 UTC
+
+How do I link to github
+
+**Claude** · 2026-12-02 21:26 UTC
+
+Open [Connect GitHub](https://claude.ai/connect-github). It takes you to GitHub, where you sign in and press **Authorize** to let Claude use your account. If GitHub then asks where to install the Claude app, choose your personal account and pick **All repositories**. That lets me create the new `tiny-bird` repo and upload files to it.
+
+When you're back here, tell me "connected" and I'll set up the repo.
+
+**Aaron** · 2026-12-02 21:28 UTC
+
+More detail please: where is "connect GitHub"
+
+**Claude** · 2026-12-02 21:28 UTC
+
+"Connect GitHub" was a link in my last message, but it's easy to miss. Copy this address into your browser:
+
+https://claude.ai/connect-github
+
+If that page doesn't open a GitHub sign-in, try this one instead. It's the address GitHub itself gave me when it refused access, and it opens Claude's connector settings with GitHub already selected:
+
+https://claude.ai/customize/connectors?auth_start=github&auth_start_force=1&auth_start_org=5eb8a697-b537-4ae1-bc66-32e3208cdcce
+
+Either way:
+1. Sign in to GitHub if it asks you to.
+2. Press the green **Authorize** button.
+3. If GitHub asks where to install the Claude app, pick your own account, then **All repositories**, then **Install**.
+4. Come back here and tell me "connected".
+
+If you don't have a GitHub account yet, create a free one at https://github.com/signup first.
+
+**Aaron** · 2026-12-02 22:24 UTC
+
+connected
+
+**Claude** · 2026-12-02 22:24 UTC
+
+Thanks! Checking access now, then I'll create the private repo and upload the bundle.
+
+*[2026-12-02 22:30 UTC] Claude added the aarongreenhouse/tiny-bird repo to the project.*
+
+*[2026-12-02 22:31 UTC] Claude proposed a skill update (cockatiel-series). State: saved.*
+
+**Claude** · 2026-12-02 22:31 UTC
+
+Your files are on GitHub now: [AaronGreenhouse/tiny-bird](https://github.com/AaronGreenhouse/tiny-bird). It's private and holds the whole canonical bundle (241 files, about 20 MB) in one first commit, laid out exactly like the project folder. Drafts and zips were left out.
+
+I've also added the repo to this project, so future threads can reach it. You can remove it in [Project settings](#project-settings/resources).
+
+Above is a proposed update to the cockatiel-series skill. Once you save it, every final image or animation also gets committed to the repo, and I'll send you the commit link. Please save it if it looks right.
+
+**Aaron** · 2026-12-02 22:37 UTC
+
+I want to change how files are added to GitHub.  Each Claude thread should trigger a new branch in the repo.  When a thread is marked as resolved, it should commit to the branch and create a new pull request.  Please send the pull request link to me.
+
+**Claude** · 2026-12-02 22:37 UTC
+
+Okay, I'll rewrite the skill's GitHub section to work that way and send you the update to review.
+
+*[2026-12-02 22:37 UTC] Claude proposed a skill update (cockatiel-series). State: saved.*
+
+**Claude** · 2026-12-02 22:37 UTC
+
+The skill update is in the card above. When it's saved, each thread starts its own `thread/<topic>` branch. When the work is final, the thread commits its files to that branch, opens a pull request into `main` and sends you the link before it resolves. Nothing goes straight to `main` any more, so you merge each pull request yourself on GitHub.
+
+**Aaron** · 2026-12-02 22:41 UTC
+
+This thread doesn't see the new skill update.  We need to update skill on the repo by first creating a new branch (representing this thread), pushing the changed files, creating a pull request, and sending me the pull request link
+
+**Claude** · 2026-12-02 22:41 UTC
+
+On it. I'll put the updated skill on a new branch and open a pull request.
+
+**Claude** · 2026-12-02 22:42 UTC
+
+Here's the pull request: [Add the branch and pull request workflow to the skill](https://github.com/AaronGreenhouse/tiny-bird/pull/1). It's on the new branch `thread/github-pull-request-workflow` and changes two files. `skill/SKILL.md` gets the new "GitHub repo" section, and `README.md` gets a link to the repo. I've copied both files into the project files as well, so please add them to the project. I'm watching the PR, and once you merge it I'll close this thread.
+
+One thing I found along the way: your live skill is behind the backup copy in the bundle. The live one is missing the "Series title card" and "Showcase canvas" sections, the showcase step, and the note that Kitchen timer is animated. The backup also lacks ideas 6 to 8 from the live one. I applied the GitHub changes to the backup and left the rest alone. Tell me if you'd like me to bring the two in line.
+
+**Aaron** · 2026-12-02 22:44 UTC
+
+Confused.  Which skill is most up to date?
+
+*[2026-12-02 22:45 UTC] Claude proposed a skill update (cockatiel-series). State: saved.*
+
+**Claude** · 2026-12-02 22:45 UTC
+
+Neither copy was fully up to date, because each had things the other lacked:
+
+- **The copy in the project files and repo** was more complete. It had the title card and showcase sections and the Kitchen timer animation notes.
+- **Your live skill** had ideas 6 to 8 (beak grinding, random acts of violence, clearing the table), the Pure dinosaur animation notes and the GitHub workflow.
+
+I've merged them, so both now match:
+
+- The copy in [pull request #1](https://github.com/AaronGreenhouse/tiny-bird/pull/1) and in the project files has everything.
+- The card above adds the missing sections to your live skill. Save it and the two copies will be identical.
+
+**Claude** · 2026-12-02 22:46 UTC
+
+Pull request #1 is merged, so `main` on GitHub now has the merged skill and the README link to the repo. From now on, each thread will work on its own branch and send you a pull request when its work is final. I'm closing this thread.
+
+
+## Collect the conversation history (Dec 2)
+
+**Aaron** · 2026-12-02 20:44 UTC
+
+QUestion for another thread: Is it possible to collect all the prompts and responses used for tiny bird (including the "tiny bird: images 1–6" conversation) in a new markdown file?
+
+_Files delivered in this thread: `tiny-bird-conversation-history.md`_
+
+**Claude** · 2026-12-02 20:44 UTC
+
+Yes, mostly. I can read all 17 threads in this project and I'm building the file from them now. The earlier "tiny bird: images 1–6" chat isn't reachable from here, though, because it lives outside this project. If you open it on claude.ai, use the share button and paste the link here (or paste the conversation text or an export), and I'll add it as the first section. Otherwise I'll mark that section as missing.
+
+**Aaron** · 2026-12-02 20:45 UTC
+
+https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd#page-dcb81aee8d83
+
+**Claude** · 2026-12-02 20:45 UTC
+
+That link is the Tiny Bird canvas itself. It holds the artboards for images 1–6 but none of the conversation that produced them, so it can't fill that gap. What I'd need is the chat: open "tiny bird: images 1–6" on claude.ai, click Share, and paste the claude.ai/share/… link here. Pasting the text works too. I'm carrying on with the 17 project threads in the meantime.
+
+**Aaron** · 2026-12-02 20:47 UTC
+
+https://claude.ai/share/f7bef6eb-02c4-4d98-aaa9-fc126cf859a3
+
+**Claude** · 2026-12-02 20:48 UTC
+
+That share link won't open from here: claude.ai renders shared chats only in a browser, so I get an empty page, and your Chrome extension isn't connected to this thread. Two ways to get it to me:
+
+1. Open the shared chat, select all the text (Cmd/Ctrl+A, then copy) and paste it here, or drop it in as a .txt file.
+2. Or use Settings → Privacy → Export data on claude.ai and upload the zip you get by email. Its conversations.json has every chat verbatim, and I'll pull out "tiny bird: images 1–6".
+
+I'm still working through the project threads, so either one can come whenever suits you.
+
+**Claude** · 2026-12-02 20:52 UTC
+
+The history file is ready: [tiny-bird-conversation-history.md](/mnt/project-files/tiny-bird-project/tiny-bird-conversation-history.md). It holds all 17 project threads and the project chat in order, with your 124 prompts word for word and my replies, and a contents list at the top.
+
+The "images 1–6" section is still a placeholder. Paste that chat's text or upload the data export, and I'll fill it in. Please also add the new file to the project.
+
+**Aaron** · 2026-12-02 21:26 UTC
+
+Working on getting the missing chats...
+
+**Claude** · 2026-12-02 21:26 UTC
+
+Sounds good. When they're ready, paste the text here or upload the export, and I'll add them to the file.
+
+**Aaron** · 2026-12-02 21:34 UTC
+
+export gave me a .json file, what do I do with it
+
+**Claude** · 2026-12-02 21:34 UTC
+
+Upload it right here in this thread: drag the .json file into the message box, or use the attach button, and send it. It's probably called `conversations.json`. I'll find the "tiny bird: images 1–6" chat in it and add that chat to the history file. The file can be large because it holds all your chats, but I'll only use that one.
+
+**Aaron** · 2026-12-02 21:34 UTC
+
+no, I have a manifest json file
+
+**Claude** · 2026-12-02 21:34 UTC
+
+A manifest file probably lists what's in the export rather than holding the chat text. The chats themselves are normally in a file called `conversations.json`. Claude's export usually arrives as a download link by email, and the zip it gives you contains that file. Check whether you have a zip or folder with more files in it.
+
+If you can't find one, upload the manifest here anyway. I'll look at it and tell you where the chat text is.
+
+**Aaron** · 2026-12-02 21:36 UTC
+
+I figured it out.
+
+**Claude** · 2026-12-02 21:36 UTC
+
+Got it. I'm finding the images 1–6 chat in the export now.
+
+**Claude** · 2026-12-02 21:36 UTC
+
+The history file is now complete: [tiny-bird-conversation-history.md](/mnt/project-files/tiny-bird-project/tiny-bird-conversation-history.md). The "Tiny Bird: Images 1–6" chat (Nov 25–27) is at the top, with its 92 prompts and my replies. I left out my thinking and tool calls. That brings the file to 216 of your prompts in total.
+
+Please add the updated file to the project, replacing the earlier copy.
+
+**Aaron** · 2026-12-02 22:19 UTC
+
+Can this history be stored in the project and more importantly updated as I carry out conversations?
+
+*[2026-12-02 22:19 UTC] Claude posted a decision card: "Choose how the conversation history should stay up to date". Options: (1) Nightly automatic update (recommended), (2) Each thread adds its own, (3) Only when I ask. Aaron chose (2) "Each thread adds its own".*
+
+**Claude** · 2026-12-02 22:19 UTC
+
+Yes to both. The file is already stored in the project files, in tiny-bird-project/ next to the README. Each option on the card keeps it updated as you work, but only for conversations inside this project. Chats outside the project would still need an export, like the one you just uploaded.
+
+*[2026-12-02 22:20 UTC] Claude proposed a skill update (cockatiel-series): a "Conversation history" section. State: saved.*
+
+**Claude** · 2026-12-02 22:20 UTC
+
+I've proposed a skill update on the card above. Once you save it, every thread will add its own conversation to the history file when its work is final and remind you to add the updated file to the project. If a thread is reopened, its section gets replaced instead of added twice.
+
+
+## Update the repo README (Dec 2)
+
+**Aaron** · 2026-12-02 22:48 UTC
+
+Let's start a new thread to update the readme file used by the git repo
+
+_Delivered in this thread: [pull request #2](https://github.com/AaronGreenhouse/tiny-bird/pull/2), `README-draft.md`, `README.md`_
+
+**Claude** · 2026-12-02 22:48 UTC
+
+I read the README. It's accurate as a project-files guide but reads oddly on GitHub, and a few parts are out of date. Here's what I'd change:
+
+1. **GitHub-friendly opening.** A short intro to the series, the title card as a banner, and a thumbnail gallery of the ten canonical images (linked to their folders).
+2. **Fix stale facts.** "Still to come" lists 5 ideas, but the skill now has 8 (Beak grinding, Random acts of violence, Clearing the table are missing).
+3. **"How this repo is updated."** A short section on the `thread/<topic>` branch → PR → you merge workflow, and what stays out of the repo (drafts, update zips).
+4. **Restoring scripts from the repo.** Step 1 still says "upload this bundle to the chat"; add "or clone the repo".
+5. **Tidy the scripts list.** Put the bullets in image order and label the unnamed "Animation:" bullet as Snack burglar.
+
+I'll start on all five now on a branch. Tell me if you want any dropped, or anything else added. I'll send the PR link when it's ready.
+
+**Claude** · 2026-12-02 22:49 UTC
+
+I've opened the README update as a pull request for you to review and merge: https://github.com/AaronGreenhouse/tiny-bird/pull/2
+
+It makes all five changes I listed. The README now opens with the title card as a banner, a short intro to the series and a clickable gallery of the ten images. It also gains a "How this repo is updated" section, and "Still to come" now lists all eight ideas. Only README.md changed, so you don't need to add anything to the project files. I'm watching the PR, and I'll keep this thread open in case you want changes before you merge.
+
+**Aaron** · 2026-12-02 22:55 UTC
+
+show me the readme file
+
+**Claude** · 2026-12-02 22:55 UTC
+
+Here's the updated README from the pull request, attached as [README-draft.md](/mnt/project-files/exports/readme/README-draft.md).
+
+To see it as it will look on GitHub, with the banner and image gallery, open it on the branch: https://github.com/AaronGreenhouse/tiny-bird/blob/thread/update-readme/README.md
+
+**Aaron** · 2026-12-02 22:58 UTC
+
+I want to add more context to the introduction.  In particular, the project was started as a fun way to explore the artistic capabilities of Claude.  But it immediately became a case study in guiding Claude, and -
+
+**Claude** · 2026-12-02 22:58 UTC
+
+Your message stops at "and -". What's the rest of that thought? Once I have it, I'll fold it all into the introduction: started as a fun way to explore Claude's artistic abilities, and quickly became a case study in guiding Claude.
+
+**Aaron** · 2026-12-02 23:03 UTC
+
+But it immediately became a case study in guiding Claude and showcase on the importance of taking the time to get the specifications correct.  In this case, I iterate with Claude when creating a new character or setting, but then fix that character's or setting's description in the skill.  The payoff is being able to quickly generate new cartoons without having to redescribe the same items over and over again.  This parallels the process of writing program.  I expect this experience to improve my use of Claude code for other projects.
+
+**Claude** · 2026-12-02 23:04 UTC
+
+I've added a "Why this project exists" section right after the intro, in your voice, and pushed it to the PR (https://github.com/AaronGreenhouse/tiny-bird/pull/2):
+
+> I started Tiny bird as a fun way to explore Claude's artistic abilities. It immediately became a case study in guiding Claude, and a showcase for why it pays to take the time to get the specifications right.
+>
+> The method is simple. When I create a new character or setting, I iterate with Claude until it looks right. Then I fix that character's or setting's description in the `cockatiel-series` skill. The payoff is that new cartoons come quickly, because I never have to describe the same bird, people or rooms again: the skill already holds them.
+>
+> This parallels writing a program. The skill is the specification and the shared library, each image is built on top of it, and refining the specification once saves rework on every image that follows. I expect this experience to improve how I use Claude Code on other projects.
+
+The "specification and shared library" line in the last paragraph is my addition, to spell out the parallel. Cut it or reword anything you like.
+
+**Claude** · 2026-12-02 23:06 UTC
+
+The README update is merged into `main` on GitHub. I've also updated the project copy, [tiny-bird-project/README.md](/mnt/project-files/tiny-bird-project/README.md), to match it, and deleted the temporary draft file. Please add the updated README.md to the Claude project's files, since that's where new threads read it first.
+
+
+## Make a GitHub social preview logo (Dec 2)
+
+**Aaron** · 2026-12-02 23:10 UTC
+
+I need to make a version of the logo sized for Github's social preview
+
+_Delivered in this thread: `tiny-bird-social-preview.png` (with `.svg` and `.md`), `scripts/social/`, and [pull request #3](https://github.com/AaronGreenhouse/tiny-bird/pull/3)_
+
+**Claude** · 2026-12-02 23:12 UTC
+
+I've made the social preview and opened a PR for it: https://github.com/AaronGreenhouse/tiny-bird/pull/3
+
+It's the approved logo, exactly as it is, hanging from its cord on the title card's light day wall. It's 1280 × 640, about 70 KB, and the sign, lettering and bird all sit well away from the edges.
+
+**To set it** (git can't do this part): on GitHub, open the repo's **Settings → General**, scroll to **Social preview**, then click **Edit → Upload an image…** and pick [tiny-bird-social-preview.png](/mnt/project-files/tiny-bird-project/images/social-preview/tiny-bird-social-preview.png).
+
+The PR adds the PNG, an SVG, a `.md` description and the script that makes it (`scripts/social/`), and updates the README and restore.sh. I put the same files in the project bundle too, so please add the new `images/social-preview/` and `scripts/social/` files to the project. I'm keeping an eye on the PR.
+
+**Claude** · 2026-12-02 23:16 UTC
+
+PR #3 is merged, so the social preview is on `main` now. All that's left is to upload the PNG under Settings → General → Social preview, and to add the new files to the project.
+
+**Aaron** · 2026-12-02 23:16 UTC
+
+Please verify that the project files are updated
+
+**Claude** · 2026-12-02 23:16 UTC
+
+Yes, the project files are up to date. I compared every file from the PR with what's now on `main`:
+
+- `README.md`, `restore.sh`, `tiny-bird-social-preview.md`, `scripts/social/social.py` and `scripts/social/render.js` are identical, byte for byte.
+- The project's copies of `tiny-bird-social-preview.png` and `.svg` are about 6–8 KB bigger than the repo's. That's only the content-credentials metadata that gets added when a file is saved to the project folder. The images themselves are the same: the PNG matches pixel for pixel, and the SVG drawing is unchanged.
+
+The new files are in `tiny-bird-project/images/social-preview/` and `tiny-bird-project/scripts/social/`, and the README and restore.sh were updated in place. If you keep a separate copy of the bundle in the project's own knowledge, add those files there too.
+
+
+## Keep the conversation log up to date (Dec 2)
+
+**Aaron** · 2026-12-02 23:21 UTC
+
+yes
+
+_(This answers the coordinator's offer in the project chat to bring the conversation log up to date and check the skill's logging step.)_
+
+_Files delivered in this thread: `tiny-bird-conversation-history.md`, `skill/SKILL.md`, and [pull request #4](https://github.com/AaronGreenhouse/tiny-bird/pull/4)_
+
+*[2026-12-02 23:27 UTC] Claude proposed a skill update (cockatiel-series): every thread, including non-image ones, logs its conversation and the project chat before its pull request.*
+
+**Claude** · 2026-12-02 23:27 UTC
+
+The conversation log is caught up, in [pull request #4](https://github.com/AaronGreenhouse/tiny-bird/pull/4). It now has full sections for the GitHub, conversation history, README and social preview threads, plus this one, and the project chat through your "yes".
+
+The logging step was in your skill, but threads that weren't about an image skipped it. The skill card above makes it apply to every thread, has each one also catch up the project chat, and makes logging part of every pull request. Please save the card, merge the PR, and add the updated `tiny-bird-conversation-history.md` and `skill/SKILL.md` to the project.
 
 
 ## Project chat (Nov 27 – Dec 2)
@@ -3609,4 +3933,42 @@ To set up the repo, please [Connect GitHub](https://claude.ai/connect-github) fi
 
 QUestion for another thread: Is it possible to collect all the prompts and responses used for tiny bird (including the "tiny bird: images 1–6" conversation) in a new markdown file?
 
+**Claude** · 2026-12-02 20:44 UTC
 
+The history file is being built from all 17 project threads now. The "tiny bird: images 1–6" chat is outside this project and can't be reached from here, so please paste its share link or the conversation text, or that section will be marked as missing.
+
+**Claude** · 2026-12-02 22:24 UTC
+
+The GitHub setup needs your OK to add the new repo to the work before it can upload the files.
+
+**Claude** · 2026-12-02 22:31 UTC
+
+Your series files are now in a private GitHub repo, [tiny-bird](https://github.com/AaronGreenhouse/tiny-bird): the whole canonical bundle, with drafts and zips left out. Save the skill update card in that thread, and each final image or animation will also be committed there.
+
+**Aaron** · 2026-12-02 22:48 UTC
+
+Let's start a new thread to update the readme file used by the git repo
+
+**Claude** · 2026-12-02 22:49 UTC
+
+The README update is ready for you to review and merge in [PR 2](https://github.com/AaronGreenhouse/tiny-bird/pull/2). It adds a title-card banner, a clickable gallery of the ten images, a section on how the repo is updated, and all eight ideas.
+
+**Aaron** · 2026-12-02 23:10 UTC
+
+I need to make a version of the logo sized for Github's social preview
+
+**Claude** · 2026-12-02 23:12 UTC
+
+The social preview is ready in [PR 3](https://github.com/AaronGreenhouse/tiny-bird/pull/3): the approved logo hanging on the title card's day wall, at 1280 × 640. To use it, upload the PNG under the repo's Settings → General → Social preview, then add the new files to the project.
+
+**Aaron** · 2026-12-02 23:20 UTC
+
+Is the conversation log being updated?
+
+**Claude** · 2026-12-02 23:20 UTC
+
+No, it hasn't been updated since 9:36 PM UTC. It still shows the GitHub work as in progress and has nothing on the README or social preview threads, so those threads didn't add themselves to it. Want me to start a thread to bring it up to date and check that the skill's logging step is in place?
+
+**Aaron** · 2026-12-02 23:21 UTC
+
+yes
