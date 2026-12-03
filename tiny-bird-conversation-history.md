@@ -3528,7 +3528,7 @@ The logging step was in your skill, but threads that weren't about an image skip
 
 Another idea: Bird cleans it beak my rubbing it on the table.  SO she should clean herself, but the table ends up a mess.  She looks satisfied at the end.  Chance for another "huh?" joke at end too.
 
-_Files delivered in this thread: `README.md`, `tiny-bird-conversation-history.md`, and [pull request #5](https://github.com/AaronGreenhouse/tiny-bird/pull/5)_
+_Files delivered in this thread: `README.md`, `skill/SKILL.md`, `tiny-bird-conversation-history.md`, and [pull request #5](https://github.com/AaronGreenhouse/tiny-bird/pull/5)_
 
 *[2026-12-03 18:03 UTC] Claude proposed a skill update (cockatiel-series): idea #9, "Beak cleaning", added to "Ideas for future images".*
 
