@@ -30,7 +30,8 @@ It also includes the earlier "Tiny Bird: Images 1–6" chat, where images #1 to 
 - Update the repo README (Dec 2)
 - Make a GitHub social preview logo (Dec 2)
 - Keep the conversation log up to date (Dec 2)
-- Project chat (Nov 27 – Dec 2)
+- Idea #9: Beak cleaning (Dec 3)
+- Project chat (Nov 27 – Dec 3)
 
 ## Images 1–6: the "Tiny Bird: Images 1–6" chat (Nov 25–27)
 
@@ -3521,7 +3522,24 @@ The conversation log is caught up, in [pull request #4](https://github.com/Aaron
 The logging step was in your skill, but threads that weren't about an image skipped it. The skill card above makes it apply to every thread, has each one also catch up the project chat, and makes logging part of every pull request. Please save the card, merge the PR, and add the updated `tiny-bird-conversation-history.md` and `skill/SKILL.md` to the project.
 
 
-## Project chat (Nov 27 – Dec 2)
+## Idea #9: Beak cleaning (Dec 3)
+
+**Aaron** · 2026-12-03 18:02 UTC
+
+Another idea: Bird cleans it beak my rubbing it on the table.  SO she should clean herself, but the table ends up a mess.  She looks satisfied at the end.  Chance for another "huh?" joke at end too.
+
+_Files delivered in this thread: `README.md`, `skill/SKILL.md`, `tiny-bird-conversation-history.md`, and [pull request #5](https://github.com/AaronGreenhouse/tiny-bird/pull/5)_
+
+*[2026-12-03 18:03 UTC] Claude proposed a skill update (cockatiel-series): idea #9, "Beak cleaning", added to "Ideas for future images".*
+
+**Claude** · 2026-12-03 18:06 UTC
+
+"Beak cleaning" is now idea #9. Save the skill card above to add it to the skill; ideas #6 to #8 were already there. She wipes her beak side to side on the table until she's spotless, leaving crumbs and smears behind, and ends up proud and pleased with herself. A person at the table then notices the mess and gives a "Huh?", and she just looks back, innocent. Who, where and the caption are left for when we make it.
+
+The README's ideas list and this conversation are in [pull request #5](https://github.com/AaronGreenhouse/tiny-bird/pull/5) for you to merge. Please also add the updated `README.md` and `tiny-bird-conversation-history.md` to the project.
+
+
+## Project chat (Nov 27 – Dec 3)
 
 _The project's main conversation, where Aaron asked for each piece of work and Claude (as the project coordinator) started the threads above and summarized results. Messages that only announce a new thread are left out._
 
@@ -3972,3 +3990,11 @@ No, it hasn't been updated since 9:36 PM UTC. It still shows the GitHub work as 
 **Aaron** · 2026-12-02 23:21 UTC
 
 yes
+
+**Claude** · 2026-12-02 23:25 UTC
+
+The conversation log is caught up in [PR 4](https://github.com/AaronGreenhouse/tiny-bird/pull/4). It wasn't updating because threads that weren't about an image skipped the logging step. To fix that for good, save the skill card in that thread, merge the PR, and add the updated log and SKILL.md to the project.
+
+**Aaron** · 2026-12-03 18:02 UTC
+
+Another idea: Bird cleans it beak my rubbing it on the table.  SO she should clean herself, but the table ends up a mess.  She looks satisfied at the end.  Chance for another "huh?" joke at end too.

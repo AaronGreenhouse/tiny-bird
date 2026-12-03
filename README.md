@@ -161,7 +161,7 @@ The artboards show uploaded copies of the PNGs and MP4s by their asset address (
 
 ## Still to come
 
-The skill's "Ideas for future images" lists eight scenarios not yet made ("Fluff storm" became image #9 and "Where'd you go?!" became image #10):
+The skill's "Ideas for future images" lists nine scenarios not yet made ("Fluff storm" became image #9 and "Where'd you go?!" became image #10):
 
 1. Head perch
 2. Hiding in plain sight
@@ -171,3 +171,4 @@ The skill's "Ideas for future images" lists eight scenarios not yet made ("Fluff
 6. Beak grinding (cartoon)
 7. Random acts of violence
 8. Clearing the table
+9. Beak cleaning
