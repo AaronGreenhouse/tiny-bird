@@ -2,7 +2,7 @@
 
 Part of the `cockatiel-series` skill ("Tiny bird" series). How a canonical still becomes a short animated clip: format, storyboard, motion, rendering and sound. Read all of it before planning an animation.
 
-A canonical image can be turned into a short animated clip (so far "Snack burglar", "Chief inspector", "Mighty dreams", "Mighty dreams (revisited)", "Fluff factory", "Senior reviewer", "Big heart", "Pure dinosaur" and "Kitchen timer"). The animation reuses the still's exact drawing, so it looks identical, just moving.
+A canonical image can be turned into a short animated clip (so far "Snack burglar", "Chief inspector", "Mighty dreams", "Mighty dreams (revisited)", "Fluff factory", "Senior reviewer", "Big heart", "Pure dinosaur", "Kitchen timer" and "Clean freak"). The animation reuses the still's exact drawing, so it looks identical, just moving.
 
 ## Format
 
@@ -34,6 +34,8 @@ Propose the beats in one short list before rendering. The pattern that worked:
 **Tender scenes** ("Big heart"): when the still is a moment of comfort or affection, leave out the "Huh?" gag even when a person is in the scene, because a joke would cut against it. The payoff is warmth instead. The pattern that worked: a sad, quiet start (rain, a tear rolling away, a sniffle), her noticing (a curious head tilt and chirp), the gesture building slowly (she leans in and bows her head to the person's forehead, eye closing into the happy arch), then the heart floating up and beating "ba-dum" while the person's face softens, and the caption.
 
 **Countdown scenes** ("Kitchen timer"): when the joke is how fast she reacts, count it out loud. The pattern that worked: the person leaves, she notices, then a ticking clock winds her up a notch on every tick (crest rising, leaning further toward where they went, anxious peeps getting higher), and she "goes off" on the last tick. Make the count match the caption (the subline says four seconds, so the person is gone exactly four seconds). Afterwards she's instantly calm and innocent (one more nibble, a happy blink). With a person who is in on it, skip the "Huh?" gag.
+
+**Scenes with more than one person** ("Clean freak"): give each person their own steady, separate activity with its own sound (the man eats with fork clinks, the sister sips tea), so the scene feels alive while she gets up to mischief. Decide who notices and who never does, and stage it.
 
 **When the still catches a peak moment** (the sneeze in "Fluff factory"), build the clip so that moment lands exactly on the still: start from a clean, calm scene, then let everything reach its place in the still at that instant.
 
@@ -68,6 +70,16 @@ Keep the camera still: no zooms or pans, so it reads like the illustration comin
 - **People walking (from "Kitchen timer"):** swing the legs ±12–13° around the hips on a sine stride (about one stride a second), tilt the forward foot, swing the free arm opposite the near leg, and bob the body about 3 px. Mirror the person (`scale(-1 1)` about their feet) to walk out the other way. When they must hit the still's pose, keep a steady pace through that moment and blend the legs to the still's exact angles within about ±0.25 s.
 - **Eating from a plate:** lean her body about 40° and push the head down and forward with it bowed about 60°, so the beak reaches the food; a dip is about 0.12 s down and 0.2 s up.
 - **A hand from off-frame:** when only part of a person is needed (an intruder), slide their hand and sleeve in from the frame edge, seen from the back of the hand with the thumb on top, at about 1.5× the size you'd first guess so it reads clearly. Yank it back out on the punchline.
+
+General lessons from "Clean freak" (apply them to every animation):
+
+- **Eyes tell who knows.** A person's open eye in profile reads as looking at whatever is in front of them, so anyone who must stay unaware can't keep an open eye aimed at her. Close their eyes (a sip, a blink, a laugh) or lower them to their own business (an upper lid over the top of the eye, looking down at a mug, plate, book or phone), and let them look up only when the story says they notice. Check every bystander's gaze in the key frames, not only the bird's.
+- **Give the notice a cause.** The "Huh?" lands best when something she does sets it off: her own sound or move (a proud "chirp!" that gives her away) makes the person look up, rather than the person looking up on their own. Leave about 0.15 s between the cause and the head turn, and about 0.4 s more to the "?".
+- **She announces she's done.** When she finishes a job she is proud of, pop up tall, then a proud "chir-RUP!" (beak open with a dark mouth and a small pink tongue, a crest flick) and only then the sparkles with their "ting!". Make the open beak big enough to read at full frame: upper beak about 20° up, lower about 30° down.
+- **Keep her in one piece.** Never stretch a neck or slide the head away from the body to reach something: it reads as a wing or a broken bird. Her head stays on her shoulders; she reaches by tipping her whole body (lean about 40–55°, head bowed a further 50° or so) and by moving her feet (a small hop over, a shuffle between targets, a hop home). When her beak has to follow a path (wiping, pecking along, nibbling down a noodle), solve the pose per frame: search lean, head turn and a feet shift for the pose that puts the beak on the target, preferring the base pose, and give any tiny remainder to a head nudge (`wipe_pose()` in `scripts/anim11/frames.py`).
+- **Beak wiping (from "Clean freak"):** body tipped down, head bowed so the side of the beak meets the surface, the head swinging side to side along the streak (about 0.45 s along, a short beat at the end), with the shake motif's pale ghost head and swish arcs during each swing. The streak is drawn out behind the beak as it goes, never ahead of it.
+- **A little life in the background.** A small ambient motion outside a window (a butterfly, a bird, a falling leaf) makes the room feel real without stealing the scene. Splice it into the room's drawing inside the window's clip, before the glass glare and the frame, so it passes behind them; keep it small (about 60 px), on a loopy path of summed sines, and gone before the still so the still stays unchanged. The butterfly: two mirrored wing pairs (#f2b632 upper with a pale spot, #c9673f lower), a dark body and antennae, flapping by scaling the wings' width 0.2–1.0 at about 4.5 flaps a second.
+- **Reuse the still's own code.** Execute the still's script in segments (room, people, table, props) and redraw only what moves from per-frame settings. Then two checks guard the match: `build(STILL)` against the still's render (0 pixels different), and the timeline returning exactly `STILL` at the still's moment.
 
 ## How to render
 
@@ -157,6 +169,16 @@ The approved sounds from "Kitchen timer" (recipes in `scripts/anim10/audio.py`):
 - **Footsteps (a person walking):** soft soles on wood, 90 ms: noise low-passed at 380 Hz with a light 1.2–4 kHz scuff, one per half stride, in step with the legs. Keep them light (RMS about 0.01).
 - **Seed crunches (eating millet):** the nibble recipe, 30 ms, two per dip.
 - **Mix:** the WHEEEP well above everything (peeps about 0.17, ticks peak about 0.7), 0.3 s fade-in, 0.8 s fade-out, final peak 0.89.
+
+The approved sounds from "Clean freak" (recipes in `scripts/anim11/audio.py`):
+
+- **Chirp! (her proud verdict, "chir-RUP!"):** the "peep!" recipe (0.15 s from 2.9 kHz, rising about 1 kHz, 30 Hz vibrato), then a shorter, higher note (0.1 s from 3.3 kHz, rising 0.5 kHz) at 70%. The loudest sound (RMS about 0.45).
+- **Ting! (sparkles appearing):** a small bell, 0.9 s: 2637 Hz with partials at 5274 and 7240 Hz, slow decays, a 3 ms attack. RMS about 0.19.
+- **Fwip (beak wiped on a surface):** 0.3 s of noise through a band that rises to about 3.3 kHz and falls again, with a faint 1.5–2 kHz squeak in the middle. One per swipe, a little louder each time (RMS about 0.1).
+- **Fork clink (on a plate):** 0.25 s: sines at 3150, 4720 and 6900 Hz with fast decays, plus a 3–9 kHz click. Each time the fork touches down.
+- **Tea sip:** 0.3–0.4 s of noise with a 14–24 Hz wobble through a band rising from about 500 Hz to 1.8 kHz, then a quiet "ahh" breath (400–2500 Hz noise). Light (RMS about 0.02).
+- **Toe taps (a hop landing):** 30 ms of 1.5–5 kHz noise with a faint 900 Hz knock, two per landing, very light.
+- **Mix:** the chirps loudest, then "Huh?" (about 0.21) and the tings, the fwips and clinks crisp, the sips and taps light, the room tone underneath. 0.3 s fade-in, 0.8 s fade-out, final peak 0.89.
 
 ## Re-staging an animation in a redrawn scene
 

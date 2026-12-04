@@ -31,7 +31,9 @@ It also includes the earlier "Tiny Bird: Images 1–6" chat, where images #1 to 
 - Make a GitHub social preview logo (Dec 2)
 - Keep the conversation log up to date (Dec 2)
 - Idea #9: Beak cleaning (Dec 3)
-- Project chat (Nov 27 – Dec 3)
+- Image #11: Clean freak (the "Beak cleaning" idea) (Dec 4)
+- Animation: Clean freak (Dec 4)
+- Project chat (Nov 27 – Dec 4)
 
 ## Images 1–6: the "Tiny Bird: Images 1–6" chat (Nov 25–27)
 
@@ -3539,7 +3541,250 @@ _Files delivered in this thread: `README.md`, `skill/SKILL.md`, `tiny-bird-conve
 The README's ideas list and this conversation are in [pull request #5](https://github.com/AaronGreenhouse/tiny-bird/pull/5) for you to merge. Please also add the updated `README.md` and `tiny-bird-conversation-history.md` to the project.
 
 
-## Project chat (Nov 27 – Dec 3)
+## Image #11: Clean freak (the "Beak cleaning" idea) (Dec 4)
+
+**Aaron** · 2026-12-04 00:12 UTC
+
+Let's work on "beak cleaning."  I want to try something different: Lets have both the man and the girl's sister in this one.  They are both sitting at the kitchen table, and the bird is there on the table too. Bird's beak is dirty because of previous snack burgling.
+
+_Files delivered in this thread: [pull request #6](https://github.com/AaronGreenhouse/tiny-bird/pull/6), `images/clean-freak/tiny-bird-clean-freak.png`, `tiny-bird-clean-freak.svg`, `tiny-bird-clean-freak.md`, `scripts/gen11/` (`scene.py`, `render.py`, `build.py`, `export_svg.py`), `canvas/BeakCleaning.dc.html`, `canvas/canvas.json`, `skill/SKILL.md`, `skill/reference/canonical-images.md`, `skill/reference/settings.md`, `README.md`, `restore.sh`, `tiny-bird-conversation-history.md`, and drafts 1–6 in `exports/beak-cleaning/`_
+
+**Claude** · 2026-12-04 00:18 UTC
+
+Draft 1 of "Beak cleaning" is ready for your review. It's on the Tiny Bird canvas as "Tiny bird. Clean freak. (draft)", to the right of Kitchen timer: https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd
+
+It's the Snack burglar kitchen at lunchtime, a few minutes after the burglary:
+- **The man** sits at the left end of the table over his spaghetti with his fork paused, looking down at the mess with raised eyebrows and a small "o" mouth.
+- **The sister** sits across the table in her plum sweatshirt, sleeves pulled over her hands around a mug, smiling at the bird.
+- **The bird** stands between them, tall and proud, eyes happily shut, with a blush and a small sparkle on her clean beak. Next to her are streaky tomato-sauce wipe marks going side to side, noodle bits, cheese crumbs and a few faded footprints leading back to his plate.
+
+The proposed caption is "Tiny bird. / Clean freak." with "Her beak is spotless. The table is not." I'm happy to try another caption if you'd like.
+
+Anything to change: poses, who's looking at what, or how big the mess is? This scene would also work well as an animation, with the swipes back and forth, then the "Huh?".
+
+**Aaron** · 2026-12-04 00:20 UTC
+
+The girl has no legs or chair!
+
+**Claude** · 2026-12-04 00:21 UTC
+
+Good catch (that's the sister). I'm redrawing her with legs and a chair under the table, clear of the caption.
+
+**Claude** · 2026-12-04 00:22 UTC
+
+Draft 2 is on the canvas, and the sister now has legs and a chair. https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd
+
+To keep her legs clear of the caption, I moved her toward the middle of the far side of the table. She faces right toward the bird, with her chair back showing behind her and her joggers and white sneakers visible under the table. The bird moved to the right end of the table, still facing left, with her wipe marks between her and the sister. The man and the caption are unchanged.
+
+**Aaron** · 2026-12-04 00:24 UTC
+
+Better, but the legs seem off.    I think they need to be more to the right because she is sitting.  Consider how the man is drawn.
+
+**Claude** · 2026-12-04 00:24 UTC
+
+Right, her knees should come forward with the shins hanging straight down, like his. Fixing that now.
+
+**Claude** · 2026-12-04 00:24 UTC
+
+Draft 3 is on the canvas. The sister now sits like the man: her knees come forward under the table edge and her shins hang straight down, with her sneakers pointing forward. https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd
+
+To keep her shoes clear of the caption, I moved her a little to the left, with her chair back just behind her. Her feet are a bit higher than his because she's farther back in the room.
+
+**Aaron** · 2026-12-04 00:27 UTC
+
+Better, but now it seems like her legs might be too long for her size.  Also, can we put the vase back on the table.
+
+**Claude** · 2026-12-04 00:27 UTC
+
+Shortening her thighs to match her height and moving the vase fully onto the table now.
+
+**Claude** · 2026-12-04 00:28 UTC
+
+Draft 4 is on the canvas. https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd
+
+- **Her legs:** her thighs are shorter, so her knees sit closer to her body, scaled to her 5 ft 2 in. Her feet are a little higher too.
+- **The vase:** the yellow jug of flowers now stands fully on the far right end of the table, just behind the bird, instead of half off the edge.
+
+If you meant the blue vase from Snack burglar, I can swap it in.
+
+**Aaron** · 2026-12-04 00:31 UTC
+
+Sister is good.  Thank you.
+
+ Do we need the flowers at all?
+
+This is good, it's as I described.  The problem is that for someone who doesn't know birds/cockateils. they aren't going to know what happened.  The animation, of course, will make this obvious, but in the single picture, it's unclear.  What can we do about this?
+
+*[2026-12-04 00:31 UTC] Claude asked on a decision card: "How should the still show that she wiped her beak on the table?" Options: catch her mid-wipe; keep the proud pose and let the subline explain; both (recommended).*
+
+**Claude** · 2026-12-04 00:32 UTC
+
+You're right. On its own, the finished, proud moment looks like a bird standing next to a spill. And no, we don't need the flowers: I'll take them out so nothing competes with her. I'm starting on the mid-wipe version with a clearer subline now. Pick a different option on the card if you'd prefer.
+
+**Aaron** · 2026-12-04 00:33 UTC
+
+Let's change the tagline: "She wiped her beak on the table.  A lot."
+
+*[2026-12-04 00:34 UTC] Claude closed the decision card with "Keep proud pose, subline explains", from Aaron's past-tense subline.*
+
+**Claude** · 2026-12-04 00:34 UTC
+
+Draft 5 is on the canvas with the new subline, "She wiped her beak on the table. A lot.", and no flowers. https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd
+
+Because your line is in the past tense, I kept her proud "after" pose and let the subline tell the story. I've marked that choice on the card. I also tried catching her mid-wipe (head down on the table, swish marks, a smudge still on her beak), and both are attached. At full size the mid-wipe bird is small and harder to read, so I'd keep the proud version and save the wiping for the animation. Tell me if you'd rather go with the mid-wipe version.
+
+**Aaron** · 2026-12-04 00:36 UTC
+
+Lets go with proud.
+
+Also, while this is inspired by snack burglar, it's not a direct continuation (no vase, the sister), so we can change up the items on the back counter.  My earlier instructions indicated that these could be changed, but you haven't taken advantage of that yet.
+
+**Claude** · 2026-12-04 00:36 UTC
+
+Going with the proud version. Next I'm restocking the counter with new items, kept clear of the man's head.
+
+**Claude** · 2026-12-04 00:37 UTC
+
+Draft 6 (the proud version) is on the canvas with new items on the counter: a terracotta crock of wooden spoons, a wooden cutting board leaning on the wall, a sage-green toaster and a blue bowl of bananas, apples and a lemon. They're all to the left of the man's head, so his face stays clear. https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd
+
+You're right that I'd been copying the Snack burglar counter. From now on I'll restock it to suit each scene. If this one looks good, I'll make it canonical next.
+
+**Aaron** · 2026-12-04 00:37 UTC
+
+Looks good.  finalize it.
+
+**Claude** · 2026-12-04 00:37 UTC
+
+Finalizing now: exports, skill and README updates, canvas, then a pull request.
+
+*[2026-12-04 00:39 UTC] Claude proposed a skill update (cockatiel-series): image #11 added to the index, "Beak cleaning" removed from the ideas, kitchen notes (counter restocked per picture, far-side sitter's legs and chair, vase optional) and a caption rule for habits that need explaining.*
+
+**Claude** · 2026-12-04 00:45 UTC
+
+"Tiny bird. Clean freak." is canonical (image #11), and its files are in [pull request #6](https://github.com/AaronGreenhouse/tiny-bird/pull/6) for you to merge. Save the skill card above to update the skill. Then add the new and changed files to the project: `images/clean-freak/` (PNG, SVG, .md), `scripts/gen11/`, `canvas/BeakCleaning.dc.html` and `canvas.json`, `skill/SKILL.md`, `skill/reference/canonical-images.md` and `settings.md`, `README.md`, `restore.sh` and this history file. The showcase gets it once the animation is made.
+
+**Aaron** · 2026-12-04 00:43 UTC
+
+verify that the project is properly updated
+
+**Claude** · 2026-12-04 00:46 UTC
+
+Everything checks out, with one small fix. All 15 files in pull request #6 match the copies in the project files. A fresh restore re-renders the image pixel-for-pixel. The canvas shows the final "Tiny bird. Clean freak." artboard. The fix: on a fresh restore, `gen11/build.py` failed because its output folder didn't exist yet. It now creates the folder, and that's pushed to the PR. The saved skill can't be checked from this session; it syncs at the next session start.
+
+
+## Animation: Clean freak (Dec 4)
+
+_Files delivered in this thread: `animation/tiny-bird-clean-freak.mp4`, `tiny-bird-clean-freak-silent.mp4`, `tiny-bird-clean-freak-animation.md`, `scripts/anim11/` (`ascene.py`, `frames.py`, `film.py`, `audio.py`, `check.py`, `page.py`); updated `README.md`, `restore.sh`, `skill/reference/animation.md` and `canonical-images.md`, `scripts/showcase/build.py` and `showcase/` (Kitchen timer and Clean freak added to the Tiny Bird Showcase); drafts in `exports/clean-freak-animation/`._
+
+**Aaron** · 2026-12-04 01:16 UTC
+
+let's animate
+
+**Claude** · 2026-12-04 01:17 UTC
+
+Reading the animation guide and the Kitchen timer scripts, then I'll propose the beats.
+
+**Aaron** · 2026-12-04 01:17 UTC
+
+I want to have the sister drinking from her mug while the bird does it's think.
+
+**Claude** · 2026-12-04 01:18 UTC
+
+Good idea: she sips her tea, oblivious, through the whole beak-wiping. Here are the beats I'd use for a clip of about 9.5 s. Tell me what to change, or say go:
+
+1. **0–0.8 s, lunch:** the table is clean, and the bird has sauce smeared on both sides of her beak. The man twirls his spaghetti, and the sister lifts her mug and takes a sip with her eyes closed.
+2. **0.8–4.5 s, the wiping:** she bows down and wipes her beak hard, side to side, one side then the other, about six swipes. Each one leaves a new streak on the table, with a soft "fwip" sound. The sister keeps sipping (a little slurp, the mug goes down and back up again). The man keeps eating and notices nothing.
+3. **4.5–5.5 s, spotless:** she pops up tall, chest out, eyes happily shut, and her beak sparkles with a little "ting!".
+4. **5.5–6.5 s, "Huh?":** the man glances down, sees the mess, his fork stops, a "?" pops up and he says "Huh?". The sister lowers her mug and smiles at the bird.
+5. **6.5–7.3 s, the finish:** right in front of him she does one last quick swipe and straightens up proud again, landing exactly on the still.
+6. **7.3–9.5 s, caption:** "Tiny bird. / Clean freak." and the subline fade in while the scene holds.
+
+**Claude** · 2026-12-04 01:24 UTC
+
+The first draft of the "Clean freak" animation is ready (9.6 s, with sound and a silent version).
+
+- **0–4.3 s:** the man eats his spaghetti with his fork clinking on the plate. The sister takes two long sips from her mug with her eyes closed, so she misses everything. Meanwhile the bird wipes her saucy beak across the table five times, each with a feathery "fwip", leaving the streaks behind.
+- **4.6 s:** she pops up spotless with a sparkle and a little "ting!".
+- **5.4 s:** the man finally notices. He looks up, a "?" pops up and you hear his "Huh?".
+- **6.3 s:** she does one last swipe right in front of him, then pops up again with a second "ting!" and lands exactly on the still.
+- **7.6 s:** the caption fades in.
+
+Tell me what to change. Once you're happy with it, I'll make it canonical and add it to the bundle, the skill and the showcase.
+
+**Aaron** · 2026-12-04 01:29 UTC
+
+Problem: The sister seems like she is starting at the bird the whole time.  
+
+Bird should have a proud Chirp! before the sparkle Ting! that is what should cause the man to look up.
+
+**Claude** · 2026-12-04 01:29 UTC
+
+On it. I'll lower the sister's gaze between sips and add a proud chirp that makes the man look up.
+
+**Claude** · 2026-12-04 01:32 UTC
+
+Draft 2 is ready, with both changes.
+
+- **The sister:** her eyes are now lowered to her mug the whole time, and closed while she sips, so she's clearly in her own world. She only looks up at the bird in the last moment, as the scene lands on the still.
+- **The chirp:** when the bird pops up spotless, she opens her beak for a proud "chir-RUP!" with a little crest flick, and then the sparkle "ting!" follows. The chirp is what makes the man look up, and then the "?" and his "Huh?" come in. She chirps again before the second sparkle at the end.
+
+**Aaron** · 2026-12-04 02:15 UTC
+
+Good.  
+
+I don't like how the bird looks when wiping.  You made a very elongated neck that almost looks like a wing.  Instead, the bird's body should tilt down to the table and the head should just move side to side.
+
+Also, additional challenge just for fun: let's have a butterfly flutter by outside the sliding door.
+
+**Claude** · 2026-12-04 02:15 UTC
+
+Reworking the wipe pose first: body tipping down to the table, no neck, head swinging side to side. Then the butterfly.
+
+**Claude** · 2026-12-04 02:20 UTC
+
+Draft 3 is ready, with both changes.
+
+- **The wipe:** the long neck is gone. Her head stays on her shoulders. Her whole body tips forward and down to the table with her head bowed, and the head swings side to side to drag the beak along each streak. She shuffles her feet a little between streaks, and she hops over to the mess and back with tiny toe taps.
+- **The butterfly:** a small yellow-and-orange butterfly flutters past outside the sliding door, from about 1.6 s to 7 s. It drifts across behind the glass, passes behind the door's middle frame and is gone before the scene lands on the still.
+
+**Aaron** · 2026-12-04 02:24 UTC
+
+This is great.  Finalize it.
+
+I feel like we did a lot in this animation.  What can we generalize from it for future animations?
+
+**Claude** · 2026-12-04 02:24 UTC
+
+Finalizing now: saving it to the bundle, then the skill, showcase and PR. I'll answer the generalization question with the result.
+
+*[2026-12-04 Claude proposed a skill update (cockatiel-series): "Clean freak" marked as animated in the index, and the general animation lessons from it summarized in the skill (bystanders' eyes, a cause for the notice, the proud chirp before the sparkles, keeping her head on her shoulders with a per-frame beak solver, a little life in the background, reusing the still's code).]*
+
+**Claude** · 2026-12-04 02:28 UTC
+
+"Clean freak" is now the final, canonical animation. It's on the [Tiny Bird Showcase](https://claude.ai/artifact/WPHE1v9Af1XUcwQsLEcZHc) and in [pull request #6](https://github.com/AaronGreenhouse/tiny-bird/pull/6) with the image. Kitchen timer was missing from the showcase, so I added it too.
+
+**What generalizes.** These are now in the skill card above and in `animation.md`:
+1. **Eyes tell who knows.** Anyone who must stay unaware keeps their eyes shut or on their own business. They look up only when the story says so.
+2. **Give the notice a cause.** Her own sound or move, like the proud chirp, sets off the "Huh?".
+3. **Proud finish.** She pops up, chirps with a visibly open beak, and then the sparkles "ting!".
+4. **Keep her in one piece.** No stretched necks. She reaches by tipping her whole body and hopping, and a reusable solver puts her beak on its target.
+5. **Background life.** A small motion like the butterfly passes behind the glass and is gone before the still.
+6. **One activity per person.** Each person gets their own steady activity and sound.
+7. **New sound recipes:** chirp, ting, fwip, fork clink, tea sip and toe taps.
+
+Save the skill card, then add these to the project: `animation/tiny-bird-clean-freak.mp4`, `-silent.mp4` and `-animation.md`, `scripts/anim11/`, `scripts/showcase/build.py`, `showcase/`, `README.md`, `restore.sh`, `skill/SKILL.md`, `skill/reference/animation.md` and `canonical-images.md`, and the conversation history.
+
+*[2026-12-04 02:31 UTC] Aaron saved the skill update.*
+
+**Aaron** · 2026-12-04 02:34 UTC
+
+Please verify the project files are up to date and that the conversation log is being updated.
+
+**Claude** · 2026-12-04 02:40 UTC
+
+The project files are up to date: all 267 files in pull request #6 match the project copies. The only differences are in the two social preview files, where the project copies carry added provenance metadata (the image is pixel-identical). The conversation log covers this whole thread, including this check, and the project chat has nothing newer to add.
+
+## Project chat (Nov 27 – Dec 4)
 
 _The project's main conversation, where Aaron asked for each piece of work and Claude (as the project coordinator) started the threads above and summarized results. Messages that only announce a new thread are left out._
 
@@ -3998,3 +4243,15 @@ The conversation log is caught up in [PR 4](https://github.com/AaronGreenhouse/t
 **Aaron** · 2026-12-03 18:02 UTC
 
 Another idea: Bird cleans it beak my rubbing it on the table.  SO she should clean herself, but the table ends up a mess.  She looks satisfied at the end.  Chance for another "huh?" joke at end too.
+
+**Claude** · 2026-12-03 18:04 UTC
+
+"Beak cleaning" is now idea #9. She scrubs her beak on the table until she's spotless and the table is a mess, someone says "Huh?", and she just looks innocent. To finish it, save the skill card and merge [PR 5](https://github.com/AaronGreenhouse/tiny-bird/pull/5). Then add the updated README.md and conversation history file to the project.
+
+**Aaron** · 2026-12-04 00:12 UTC
+
+Let's work on "beak cleaning."  I want to try something different: Lets have both the man and the girl's sister in this one.  They are both sitting at the kitchen table, and the bird is there on the table too. Bird's beak is dirty because of previous snack burgling.
+
+**Claude** · 2026-12-04 00:18 UTC
+
+The first draft of Beak cleaning is on the [Tiny Bird canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd). The man stares at the sauce smears on the table, the sister smiles at the bird, and the bird stands proud with a spotless beak. The caption is "Tiny bird. / Clean freak." with "Her beak is spotless. The table is not." Do you want to change anything, or is it ready to make final?
