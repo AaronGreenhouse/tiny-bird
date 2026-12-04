@@ -8,7 +8,9 @@ items=[("MightyDreams","Mighty dreams.","796d587bbb54c572fa866056fd3d9bb5","78f7
 ("SnackBurglar","Snack burglar.","23637fce8b5b76e9e4eee4faee8228f4","97c41db45723860273d14289b639fa71","9 s","in a burglar mask, stealing the man's spaghetti noodle"),
 ("ChiefInspector","Chief inspector.","48c898994df67fe06d9cbd0da6fc3de6","ba8c6b5bf93acd7d83795c7b3297f1d6","8 s","inspecting the man's manuscript, a torn corner in her beak"),
 ("MightyDreamsRevisited","Mighty dreams. (revisited)","4a3d950bf8c304268759645852464a75","60217ba147051dfdb38cd341e5a68e5e","9 s","asleep on the office chair, dreaming she is a bald eagle"),
-("FluffFactory","Fluff factory.","d283a4c4940f0917859eff4b882a2454","bd39bda63880b61f7b2af6e8a9d2b68a","9.8 s","molting, sneezing in a cloud of tiny feathers")]
+("FluffFactory","Fluff factory.","d283a4c4940f0917859eff4b882a2454","bd39bda63880b61f7b2af6e8a9d2b68a","9.8 s","molting, sneezing in a cloud of tiny feathers"),
+("KitchenTimer","Kitchen timer.","42aff6ba069f9e02242c4196e90abbdb","0722d52dbde4d33428f3adb80e58cd6b","9.8 s","shrieking for the girl after four seconds alone at breakfast"),
+("CleanFreak","Clean freak.","60051ccdbe0c842d21faec542702bd1a","ca633a700663039bd2454dd961d45340","9.6 s","spotless and proud after wiping her saucy beak all over the kitchen table")]
 def page(title,w,h,body):
     return f'''<!doctype html>
 <html lang="en">

@@ -151,6 +151,36 @@
    "h": 1080,
    "title": "Tiny bird. Fluff factory. (animation, 9.8 s)",
    "is_interactive": true
+  },
+  "KitchenTimer.dc.html": {
+   "x": 0,
+   "y": 6280,
+   "w": 1080,
+   "h": 1080,
+   "title": "Tiny bird. Kitchen timer."
+  },
+  "KitchenTimerAnimation.dc.html": {
+   "x": 1160,
+   "y": 6280,
+   "w": 1080,
+   "h": 1080,
+   "title": "Tiny bird. Kitchen timer. (animation, 9.8 s)",
+   "is_interactive": true
+  },
+  "CleanFreak.dc.html": {
+   "x": 2640,
+   "y": 6280,
+   "w": 1080,
+   "h": 1080,
+   "title": "Tiny bird. Clean freak."
+  },
+  "CleanFreakAnimation.dc.html": {
+   "x": 3800,
+   "y": 6280,
+   "w": 1080,
+   "h": 1080,
+   "title": "Tiny bird. Clean freak. (animation, 9.6 s)",
+   "is_interactive": true
   }
  },
  "order": [
@@ -172,7 +202,11 @@
   "MightyDreamsRevisited.dc.html",
   "MightyDreamsRevisitedAnimation.dc.html",
   "FluffFactory.dc.html",
-  "FluffFactoryAnimation.dc.html"
+  "FluffFactoryAnimation.dc.html",
+  "KitchenTimer.dc.html",
+  "KitchenTimerAnimation.dc.html",
+  "CleanFreak.dc.html",
+  "CleanFreakAnimation.dc.html"
  ],
  "notes": {},
  "designSystems": []

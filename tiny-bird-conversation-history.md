@@ -32,6 +32,7 @@ It also includes the earlier "Tiny Bird: Images 1–6" chat, where images #1 to 
 - Keep the conversation log up to date (Dec 2)
 - Idea #9: Beak cleaning (Dec 3)
 - Image #11: Clean freak (the "Beak cleaning" idea) (Dec 4)
+- Animation: Clean freak (Dec 4)
 - Project chat (Nov 27 – Dec 4)
 
 ## Images 1–6: the "Tiny Bird: Images 1–6" chat (Nov 25–27)
@@ -3670,6 +3671,93 @@ verify that the project is properly updated
 
 Everything checks out, with one small fix. All 15 files in pull request #6 match the copies in the project files. A fresh restore re-renders the image pixel-for-pixel. The canvas shows the final "Tiny bird. Clean freak." artboard. The fix: on a fresh restore, `gen11/build.py` failed because its output folder didn't exist yet. It now creates the folder, and that's pushed to the PR. The saved skill can't be checked from this session; it syncs at the next session start.
 
+
+## Animation: Clean freak (Dec 4)
+
+_Files delivered in this thread: `animation/tiny-bird-clean-freak.mp4`, `tiny-bird-clean-freak-silent.mp4`, `tiny-bird-clean-freak-animation.md`, `scripts/anim11/` (`ascene.py`, `frames.py`, `film.py`, `audio.py`, `check.py`, `page.py`); updated `README.md`, `restore.sh`, `skill/reference/animation.md` and `canonical-images.md`, `scripts/showcase/build.py` and `showcase/` (Kitchen timer and Clean freak added to the Tiny Bird Showcase); drafts in `exports/clean-freak-animation/`._
+
+**Aaron** · 2026-12-04 01:16 UTC
+
+let's animate
+
+**Claude** · 2026-12-04 01:17 UTC
+
+Reading the animation guide and the Kitchen timer scripts, then I'll propose the beats.
+
+**Aaron** · 2026-12-04 01:17 UTC
+
+I want to have the sister drinking from her mug while the bird does it's think.
+
+**Claude** · 2026-12-04 01:18 UTC
+
+Good idea: she sips her tea, oblivious, through the whole beak-wiping. Here are the beats I'd use for a clip of about 9.5 s. Tell me what to change, or say go:
+
+1. **0–0.8 s, lunch:** the table is clean, and the bird has sauce smeared on both sides of her beak. The man twirls his spaghetti, and the sister lifts her mug and takes a sip with her eyes closed.
+2. **0.8–4.5 s, the wiping:** she bows down and wipes her beak hard, side to side, one side then the other, about six swipes. Each one leaves a new streak on the table, with a soft "fwip" sound. The sister keeps sipping (a little slurp, the mug goes down and back up again). The man keeps eating and notices nothing.
+3. **4.5–5.5 s, spotless:** she pops up tall, chest out, eyes happily shut, and her beak sparkles with a little "ting!".
+4. **5.5–6.5 s, "Huh?":** the man glances down, sees the mess, his fork stops, a "?" pops up and he says "Huh?". The sister lowers her mug and smiles at the bird.
+5. **6.5–7.3 s, the finish:** right in front of him she does one last quick swipe and straightens up proud again, landing exactly on the still.
+6. **7.3–9.5 s, caption:** "Tiny bird. / Clean freak." and the subline fade in while the scene holds.
+
+**Claude** · 2026-12-04 01:24 UTC
+
+The first draft of the "Clean freak" animation is ready (9.6 s, with sound and a silent version).
+
+- **0–4.3 s:** the man eats his spaghetti with his fork clinking on the plate. The sister takes two long sips from her mug with her eyes closed, so she misses everything. Meanwhile the bird wipes her saucy beak across the table five times, each with a feathery "fwip", leaving the streaks behind.
+- **4.6 s:** she pops up spotless with a sparkle and a little "ting!".
+- **5.4 s:** the man finally notices. He looks up, a "?" pops up and you hear his "Huh?".
+- **6.3 s:** she does one last swipe right in front of him, then pops up again with a second "ting!" and lands exactly on the still.
+- **7.6 s:** the caption fades in.
+
+Tell me what to change. Once you're happy with it, I'll make it canonical and add it to the bundle, the skill and the showcase.
+
+**Aaron** · 2026-12-04 01:29 UTC
+
+Problem: The sister seems like she is starting at the bird the whole time.  
+
+Bird should have a proud Chirp! before the sparkle Ting! that is what should cause the man to look up.
+
+**Claude** · 2026-12-04 01:29 UTC
+
+On it. I'll lower the sister's gaze between sips and add a proud chirp that makes the man look up.
+
+**Claude** · 2026-12-04 01:32 UTC
+
+Draft 2 is ready, with both changes.
+
+- **The sister:** her eyes are now lowered to her mug the whole time, and closed while she sips, so she's clearly in her own world. She only looks up at the bird in the last moment, as the scene lands on the still.
+- **The chirp:** when the bird pops up spotless, she opens her beak for a proud "chir-RUP!" with a little crest flick, and then the sparkle "ting!" follows. The chirp is what makes the man look up, and then the "?" and his "Huh?" come in. She chirps again before the second sparkle at the end.
+
+**Aaron** · 2026-12-04 02:15 UTC
+
+Good.  
+
+I don't like how the bird looks when wiping.  You made a very elongated neck that almost looks like a wing.  Instead, the bird's body should tilt down to the table and the head should just move side to side.
+
+Also, additional challenge just for fun: let's have a butterfly flutter by outside the sliding door.
+
+**Claude** · 2026-12-04 02:15 UTC
+
+Reworking the wipe pose first: body tipping down to the table, no neck, head swinging side to side. Then the butterfly.
+
+**Claude** · 2026-12-04 02:20 UTC
+
+Draft 3 is ready, with both changes.
+
+- **The wipe:** the long neck is gone. Her head stays on her shoulders. Her whole body tips forward and down to the table with her head bowed, and the head swings side to side to drag the beak along each streak. She shuffles her feet a little between streaks, and she hops over to the mess and back with tiny toe taps.
+- **The butterfly:** a small yellow-and-orange butterfly flutters past outside the sliding door, from about 1.6 s to 7 s. It drifts across behind the glass, passes behind the door's middle frame and is gone before the scene lands on the still.
+
+**Aaron** · 2026-12-04 02:24 UTC
+
+This is great.  Finalize it.
+
+I feel like we did a lot in this animation.  What can we generalize from it for future animations?
+
+**Claude** · 2026-12-04 02:24 UTC
+
+Finalizing now: saving it to the bundle, then the skill, showcase and PR. I'll answer the generalization question with the result.
+
+*[2026-12-04 Claude proposed a skill update (cockatiel-series): "Clean freak" marked as animated in the index, and the general animation lessons from it summarized in the skill (bystanders' eyes, a cause for the notice, the proud chirp before the sparkles, keeping her head on her shoulders with a per-frame beak solver, a little life in the background, reusing the still's code).]*
 
 ## Project chat (Nov 27 – Dec 4)
 
