@@ -3759,6 +3759,31 @@ Finalizing now: saving it to the bundle, then the skill, showcase and PR. I'll a
 
 *[2026-12-04 Claude proposed a skill update (cockatiel-series): "Clean freak" marked as animated in the index, and the general animation lessons from it summarized in the skill (bystanders' eyes, a cause for the notice, the proud chirp before the sparkles, keeping her head on her shoulders with a per-frame beak solver, a little life in the background, reusing the still's code).]*
 
+**Claude** · 2026-12-04 02:28 UTC
+
+"Clean freak" is now the final, canonical animation. It's on the [Tiny Bird Showcase](https://claude.ai/artifact/WPHE1v9Af1XUcwQsLEcZHc) and in [pull request #6](https://github.com/AaronGreenhouse/tiny-bird/pull/6) with the image. Kitchen timer was missing from the showcase, so I added it too.
+
+**What generalizes.** These are now in the skill card above and in `animation.md`:
+1. **Eyes tell who knows.** Anyone who must stay unaware keeps their eyes shut or on their own business. They look up only when the story says so.
+2. **Give the notice a cause.** Her own sound or move, like the proud chirp, sets off the "Huh?".
+3. **Proud finish.** She pops up, chirps with a visibly open beak, and then the sparkles "ting!".
+4. **Keep her in one piece.** No stretched necks. She reaches by tipping her whole body and hopping, and a reusable solver puts her beak on its target.
+5. **Background life.** A small motion like the butterfly passes behind the glass and is gone before the still.
+6. **One activity per person.** Each person gets their own steady activity and sound.
+7. **New sound recipes:** chirp, ting, fwip, fork clink, tea sip and toe taps.
+
+Save the skill card, then add these to the project: `animation/tiny-bird-clean-freak.mp4`, `-silent.mp4` and `-animation.md`, `scripts/anim11/`, `scripts/showcase/build.py`, `showcase/`, `README.md`, `restore.sh`, `skill/SKILL.md`, `skill/reference/animation.md` and `canonical-images.md`, and the conversation history.
+
+*[2026-12-04 02:31 UTC] Aaron saved the skill update.*
+
+**Aaron** · 2026-12-04 02:34 UTC
+
+Please verify the project files are up to date and that the conversation log is being updated.
+
+**Claude** · 2026-12-04 02:40 UTC
+
+The project files are up to date: all 267 files in pull request #6 match the project copies. The only differences are in the two social preview files, where the project copies carry added provenance metadata (the image is pixel-identical). The conversation log covers this whole thread, including this check, and the project chat has nothing newer to add.
+
 ## Project chat (Nov 27 – Dec 4)
 
 _The project's main conversation, where Aaron asked for each piece of work and Claude (as the project coordinator) started the threads above and summarized results. Messages that only announce a new thread are left out._
