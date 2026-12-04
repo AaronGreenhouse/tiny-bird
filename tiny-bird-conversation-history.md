@@ -34,6 +34,7 @@ It also includes the earlier "Tiny Bird: Images 1–6" chat, where images #1 to 
 - Image #11: Clean freak (the "Beak cleaning" idea) (Dec 4)
 - Animation: Clean freak (Dec 4)
 - Idea #9: Geese (the sunroom) (Dec 4)
+- Local showcase page (Dec 4)
 - Project chat (Nov 27 – Dec 4)
 
 ## Images 1–6: the "Tiny Bird: Images 1–6" chat (Nov 25–27)
@@ -3806,6 +3807,39 @@ The sunroom geese idea is now idea #9. Save the skill card above to add it, alon
 The README's ideas list, the skill copy and this conversation are in [PR 7](https://github.com/AaronGreenhouse/tiny-bird/pull/7) for you to merge. Then add the updated `README.md`, `skill/SKILL.md` and `tiny-bird-conversation-history.md` to the project.
 
 
+## Local showcase page (Dec 4)
+
+**Aaron** · 2026-12-04 22:33 UTC
+
+Yes please
+
+_Files delivered in this thread: `showcase.html`, `scripts/showcase/local.py`, `README.md`, `skill/SKILL.md`, `tiny-bird-conversation-history.md`, and [pull request #8](https://github.com/AaronGreenhouse/tiny-bird/pull/8)_
+
+*(Aaron's answer to the project chat's offer, below, to add a page to the repo that shows the showcase grid from a local copy.)*
+
+*[2026-12-04 22:35 UTC] Claude proposed a skill update (cockatiel-series): a line under "Showcase canvas" on the offline `showcase.html` and `scripts/showcase/local.py`.*
+
+**Claude** · 2026-12-04 22:35 UTC
+
+I've opened [PR 8](https://github.com/AaronGreenhouse/tiny-bird/pull/8). It adds `showcase.html` at the root of the repo, and you can open it from your local clone by double-clicking it. No server is needed.
+
+**What's on the page:** the title card is on top. Below it are the eleven canonical images in series order. Each 2160 PNG sits beside its MP4 with sound, which uses the still as its poster, has controls and loops. There are three pairs per row, and the headline and animation length sit under each pair. On narrower windows the rows drop to two pairs or one. The page uses the repo's own images, animations and fonts by relative path.
+
+**How I checked it:** I opened it as a local file in headless Chromium. All 12 images and both fonts loaded, the first video loaded and was ready to play, and there were no errors.
+
+**Adding a new image later:** `scripts/showcase/local.py` writes the page. Add a line to its `ITEMS` list and run the script again.
+
+**Docs:** the README and the repo's copy of the skill now describe the page. I also proposed the same change to your live skill, and the card is above for you to save.
+
+GitHub wouldn't let me request your review on the PR, because it counts you as the PR's author. I did assign it to you. I'm watching the PR for comments and checks.
+
+Please add these new and changed files to the project. They're already in the project folder under tiny-bird-project/:
+- `showcase.html`
+- `scripts/showcase/local.py`
+- `README.md`
+- `skill/SKILL.md`
+
+
 ## Project chat (Nov 27 – Dec 4)
 
 _The project's main conversation, where Aaron asked for each piece of work and Claude (as the project coordinator) started the threads above and summarized results. Messages that only announce a new thread are left out._
@@ -4289,3 +4323,39 @@ Everything is up to date. All 267 files in the merged repo, including the conver
 **Aaron** · 2026-12-04 15:18 UTC
 
 Add a new idea to the list: The bird sits on window sill looking out the window. This is a new room, "the sunroom", and it has a very high ceiling and a large window looking over the neighborhood.  We see a V of geese flying outside the window with honking.  Bird is upset and screams back.  Not sure what the gag here is yet.  But the bird is always agitated by the geese.
+
+**Aaron** · 2026-12-04 22:32 UTC
+
+How do I look at the showcase?
+
+**Claude** · 2026-12-04 22:32 UTC
+
+Open the [Tiny Bird Showcase](https://claude.ai/artifact/WPHE1v9Af1XUcwQsLEcZHc) canvas to see it. It was last updated last night.
+
+Also, the geese idea is now saved in the skill and in the repo. The last step is to add the updated README.md, skill/SKILL.md and tiny-bird-conversation-history.md to the project.
+
+**Aaron** · 2026-12-04 22:33 UTC
+
+Can I view the showcase from the repo?
+
+**Claude** · 2026-12-04 22:33 UTC
+
+Not directly. The repo keeps the showcase's source in the `showcase/` folder, but GitHub shows it as code, not as the page. You'd need to download it and open it in a browser, or turn on GitHub Pages so the repo publishes it at its own web address. Want me to set up GitHub Pages for it?
+
+**Aaron** · 2026-12-04 22:33 UTC
+
+How can I look from a local copy of the repo?
+
+**Claude** · 2026-12-04 22:33 UTC
+
+Unfortunately the showcase files in a local copy won't open properly. They point at image and video copies that only exist on the online canvas, so in a browser they show up blank.
+
+From a local copy you can open the finished images and animations directly instead: the PNGs and the MP4s in `animation/`. If you'd like, I can add a simple page to the repo that shows the same grid using those local files, so you can open it in any browser.
+
+**Aaron** · 2026-12-04 22:33 UTC
+
+Yes please
+
+**Claude** · 2026-12-04 22:35 UTC
+
+The local showcase page is ready in [PR 8](https://github.com/AaronGreenhouse/tiny-bird/pull/8). Once it's merged, double-click `showcase.html` in your local copy to see the same grid. To finish, save the skill card in the thread, merge the PR and add the updated files to the project.
