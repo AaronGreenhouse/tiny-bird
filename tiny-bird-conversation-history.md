@@ -3546,7 +3546,7 @@ The README's ideas list and this conversation are in [pull request #5](https://g
 
 Let's work on "beak cleaning."  I want to try something different: Lets have both the man and the girl's sister in this one.  They are both sitting at the kitchen table, and the bird is there on the table too. Bird's beak is dirty because of previous snack burgling.
 
-_Files delivered in this thread: `images/clean-freak/tiny-bird-clean-freak.png`, `tiny-bird-clean-freak.svg`, `tiny-bird-clean-freak.md`, `scripts/gen11/` (`scene.py`, `render.py`, `build.py`, `export_svg.py`), `canvas/BeakCleaning.dc.html`, `canvas/canvas.json`, `skill/SKILL.md`, `skill/reference/canonical-images.md`, `skill/reference/settings.md`, `README.md`, `restore.sh`, `tiny-bird-conversation-history.md`, and drafts 1–6 in `exports/beak-cleaning/`_
+_Files delivered in this thread: [pull request #6](https://github.com/AaronGreenhouse/tiny-bird/pull/6), `images/clean-freak/tiny-bird-clean-freak.png`, `tiny-bird-clean-freak.svg`, `tiny-bird-clean-freak.md`, `scripts/gen11/` (`scene.py`, `render.py`, `build.py`, `export_svg.py`), `canvas/BeakCleaning.dc.html`, `canvas/canvas.json`, `skill/SKILL.md`, `skill/reference/canonical-images.md`, `skill/reference/settings.md`, `README.md`, `restore.sh`, `tiny-bird-conversation-history.md`, and drafts 1–6 in `exports/beak-cleaning/`_
 
 **Claude** · 2026-12-04 00:18 UTC
 
@@ -3660,7 +3660,7 @@ Finalizing now: exports, skill and README updates, canvas, then a pull request.
 
 **Claude** · 2026-12-04 00:45 UTC
 
-"Tiny bird. Clean freak." is canonical (image #11), and its files are in PR_LINK for you to merge. Save the skill card above to update the skill. Then add the new and changed files to the project: `images/clean-freak/` (PNG, SVG, .md), `scripts/gen11/`, `canvas/BeakCleaning.dc.html` and `canvas.json`, `skill/SKILL.md`, `skill/reference/canonical-images.md` and `settings.md`, `README.md`, `restore.sh` and this history file. The showcase gets it once the animation is made.
+"Tiny bird. Clean freak." is canonical (image #11), and its files are in [pull request #6](https://github.com/AaronGreenhouse/tiny-bird/pull/6) for you to merge. Save the skill card above to update the skill. Then add the new and changed files to the project: `images/clean-freak/` (PNG, SVG, .md), `scripts/gen11/`, `canvas/BeakCleaning.dc.html` and `canvas.json`, `skill/SKILL.md`, `skill/reference/canonical-images.md` and `settings.md`, `README.md`, `restore.sh` and this history file. The showcase gets it once the animation is made.
 
 
 ## Project chat (Nov 27 – Dec 4)
