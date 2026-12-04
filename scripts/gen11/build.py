@@ -1,3 +1,5 @@
+import os
+os.makedirs('/home/claude/canvasout/project', exist_ok=True)
 body=open('/home/claude/gen11/body.html').read()
 html=f'''<!doctype html>
 <html lang="en">
