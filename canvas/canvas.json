@@ -183,6 +183,13 @@
       "w": 1080,
       "x": 12440,
       "y": 0
+    },
+    "BeakCleaning.dc.html": {
+      "h": 1080,
+      "title": "Tiny bird. Clean freak.",
+      "w": 1080,
+      "x": 13600,
+      "y": 0
     }
   },
   "createdOnFiles": {
@@ -206,6 +213,7 @@
     "FluffStorm.dc.html",
     "FluffBodySketches.dc.html",
     "WhereDidYouGo.dc.html",
+    "BeakCleaning.dc.html",
     "FamilyLineup.dc.html",
     "VariantsMan.dc.html",
     "VariantsMother.dc.html",

@@ -12,7 +12,7 @@ The method is simple. When I create a new character or setting, I iterate with C
 
 This parallels writing a program. The skill is the specification and the shared library, each image is built on top of it, and refining the specification once saves rework on every image that follows. I expect this experience to improve how I use Claude Code on other projects.
 
-This repo holds everything behind the series: the `cockatiel-series` skill (style guide and character record), the ten canonical images and their animations, the canvas source, and the Python scripts that draw it all.
+This repo holds everything behind the series: the `cockatiel-series` skill (style guide and character record), the eleven canonical images and the animations, the canvas source, and the Python scripts that draw it all.
 
 <table>
   <tr>
@@ -29,11 +29,14 @@ This repo holds everything behind the series: the `cockatiel-series` skill (styl
     <td align="center" width="20%"><a href="images/fluff-factory/"><img src="images/fluff-factory/tiny-bird-fluff-factory.png" width="160" alt="Tiny bird. Fluff factory."></a><br><sub>#9. Fluff factory</sub></td>
     <td align="center" width="20%"><a href="images/kitchen-timer/"><img src="images/kitchen-timer/tiny-bird-kitchen-timer.png" width="160" alt="Tiny bird. Kitchen timer."></a><br><sub>#10. Kitchen timer</sub></td>
   </tr>
+  <tr>
+    <td align="center" width="20%"><a href="images/clean-freak/"><img src="images/clean-freak/tiny-bird-clean-freak.png" width="160" alt="Tiny bird. Clean freak."></a><br><sub>#11. Clean freak</sub></td>
+  </tr>
 </table>
 
 - **Series canvas:** https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd ("Tiny Bird"), the working canvas with every draft and sheet
 - **Showcase canvas:** https://claude.ai/artifact/WPHE1v9Af1XUcwQsLEcZHc ("Tiny Bird Showcase"), finished work only, for sharing
-- **History:** bundle made November 27, 2026; family characters added November 28; the older brother, image #9 and its animation added November 29; image #10 added December 1; moved to GitHub December 2, 2026.
+- **History:** bundle made November 27, 2026; family characters added November 28; the older brother, image #9 and its animation added November 29; image #10 added December 1; moved to GitHub December 2, 2026; image #11 added December 4.
 
 ## How this repo is updated
 
@@ -60,7 +63,7 @@ The full steps are in "GitHub repo" in [`skill/SKILL.md`](skill/SKILL.md).
 | `images/variants/` | Example outfit sheets (PNG, 1920 × 1080): four looks each for the man, the mother, the older brother, the girl, the sister and the boy, and four accessory moods for the bird. They're examples, not a closed list. |
 | `showcase/` | The source of the Tiny Bird Showcase canvas (`canvas.json` and 19 `*.dc.html` artboards): the title card on top, then the nine canonical images in a 3 × 3 grid, each with its animation (with sound) beside it. |
 | `canvas/` | The source of every artboard on the Tiny Bird canvas (`*.dc.html`) and the board layout (`canvas.json`). These are the master copy of images #1 and #2, which were drawn directly as HTML. |
-| `scripts/` | The Python scripts that generate images #3–#10, the animations and the family lineup (see below). |
+| `scripts/` | The Python scripts that generate images #3–#11, the animations and the family lineup (see below). |
 | `fonts/` | Space Grotesk 700 and Inter 400 (`.woff2`), which the renderers load for the caption. |
 | `restore.sh` | Copies the scripts and fonts back into the folder layout they expect. |
 | `project-instructions.md` | A draft of the instructions to paste into the Claude project. |
@@ -89,6 +92,7 @@ The full steps are in "GitHub repo" in [`skill/SKILL.md`](skill/SKILL.md).
 | 9 (animated) | Fluff factory, 9.8 s with sound | Girl's room, day | `scripts/anim9/` |
 | 10 | Tiny bird. Kitchen timer. | Kitchen, breakfast | `scripts/gen10/scene.py` |
 | 10 (animated) | Kitchen timer, 9.8 s with sound | Kitchen, breakfast | `scripts/anim10/` |
+| 11 | Tiny bird. Clean freak. | Kitchen, lunchtime | `scripts/gen11/scene.py` |
 
 **Character sheet:** "Tiny bird. The family. (character lineup)", 1920 × 1080, in the canvas's second row. Source: `canvas/FamilyLineup.dc.html`, made by `scripts/lineup/scene.py`.
 
@@ -101,7 +105,7 @@ The full steps are in "GitHub repo" in [`skill/SKILL.md`](skill/SKILL.md).
 The scripts were written in Claude's cloud workspace and use absolute paths under `/home/claude/`. To use them again in a new chat:
 
 1. Clone this repo (or upload the bundle, or just its `scripts/` and `fonts/` folders, to the chat or the project).
-2. Run `sh restore.sh` (or ask Claude to). Wherever the repo sits, it copies everything back to `/home/claude/gen3` to `gen10`, `anim`, `anim1`, `anim7`, `anim8`, `anim9` and `lineup`, and the fonts to `/home/claude/export/`.
+2. Run `sh restore.sh` (or ask Claude to). Wherever the repo sits, it copies everything back to `/home/claude/gen3` to `gen11`, `anim`, `anim1`, `anim7`, `anim8`, `anim9` and `lineup`, and the fonts to `/home/claude/export/`.
 3. Each image's scene script writes `inner.svg` (the artwork) next to itself. Its `render*.py` turns that into a PNG at 2160 × 2160 (Playwright, Chromium), with the caption in HTML.
 
 How each one runs:
@@ -129,6 +133,7 @@ How each one runs:
 - **#8 Mighty dreams (revisited):** `python3 gen8/scene.py`, then `python3 gen8/render.py out.png 2` (2160 × 2160) and `python3 gen8/export_svg.py out.svg`. The defaults reproduce the final image. `scene.py` cuts the bird, the dream and the room straight out of `canvas/Main.dc.html` and `canvas/ReviewerDay.dc.html` (restored to `/home/claude/canvas/project/`); `S`, `FX`, `FY`, `CX`, `CY` and `BS` move the bird and the dream. Canvas artboard: `canvas/MightyDreamsOffice.dc.html`.
 - **#9 Fluff factory:** `python3 gen9/scene.py`, then `python3 gen9/render.py out.png 2` (2160 × 2160) and `python3 gen9/export_svg.py out.svg`. The defaults reproduce the final image (`BODY=A`). `FX`, `FY` and `S` move and scale the bird; `HR`, `HXo` and `HYo` set the sneeze's head jerk; `BODY` picks the body (`A` final, `C` oval with feathers, `P` pear, `L` layered). `wisp()` draws one tiny feather and `poke()` sets feathers sticking out of an outline. `gen9/build.py` writes the canvas artboard (`canvas/FluffStorm.dc.html`); `gen9/sheet.py` and `render_sheet.py` build the rough body sketches board (`canvas/FluffBodySketches.dc.html`) from the `bird_<k>.svg` files that `scene.py` writes.
 - **#10 Kitchen timer:** `python3 gen10/scene.py`, then `python3 gen10/render.py out.png 2` (2160 × 2160) and `python3 gen10/export_svg.py out.svg`. The defaults reproduce the final image. Its kitchen code is copied from `gen6/scene.py` (image #6), so it runs on its own. `gen10/birdfn.py` holds `bird()`, the side-view contact-call pose (lean, head lift, crest up, beak opening and shriek lines are all arguments); `mug()` draws a logo mug (the logo comes from `gen10/logo_inner.svg`, cut from `images/logo/tiny-bird-logo.svg`); `millet()` draws one millet spray. `FX`, `FY` and `S` move the bird; `GX`, `GY` move the girl; `MUGX`, `BCX` and `PLX` move her mug, the bird's mug and the millet plate. `gen10/build.py` writes the canvas artboard (`canvas/WhereDidYouGo.dc.html`).
+- **#11 Clean freak:** `python3 gen11/scene.py`, then `python3 gen11/render.py out.png 2` (2160 × 2160) and `python3 gen11/export_svg.py out.svg`. The defaults reproduce the final image. It reads `person()` from `lineup/scene.py` for the sister, so restore `lineup` too. `POSE=wipe` draws the rejected mid-wipe pose (head down on the table, ghost head, swish arcs), handy for an animation; `FLOWERS=1` adds a jug of flowers. `gen11/build.py` writes the canvas artboard (`canvas/BeakCleaning.dc.html`).
 - **Family lineup:** `python3 lineup/scene.py`, then `python3 lineup/render.py out.png 2` (3840 × 2160) and `python3 lineup/export_svg.py out.svg`. `person(kind, height, head_radius)` draws each character standing, facing right, feet at (0, 0); `arm()` draws the hanging arm. The render uses the system Chrome at `/usr/bin/google-chrome`. To refresh the canvas artboard, put the new `inner.svg` inside the `<svg>` of `canvas/FamilyLineup.dc.html`.
 - **Outfit and accessory sheets:** `python3 lineup/variants.py` writes `var_<kind>.svg` for man, mother, elder (the older brother), girl, sister, brother (the boy) and bird; `python3 lineup/render_var.py <kind> out.png 2` renders one. It reuses `person()` from `lineup/scene.py`. Canvas artboards: `canvas/Variants*.dc.html`.
 - **Logo:** `python3 logo/final.py out.svg 400` writes the logo's SVG elements (S = 400, the side of the square holding "Tiny / Bird"). Wrap them in `<svg viewBox="10 34 910 748">`, or render a transparent PNG with `python3 logo/shot_t.py out.svg out.png 910 748 2.3736 "10 34 910 748"` (2160 wide). `logo/logo5.py` draws the sign (`logo(X, Y, S, ..., style='arch')`; `plain` and `faint` are the rejected border options), `logo/outline.py` converts text to Space Grotesk outlines (needs `fonttools`, `brotli` and `uharfbuzz`, and reads `sg700.woff2` from `/home/claude/export/`), and `logo/birdparts.py` is the bird.
@@ -161,7 +166,7 @@ The artboards show uploaded copies of the PNGs and MP4s by their asset address (
 
 ## Still to come
 
-The skill's "Ideas for future images" lists nine scenarios not yet made ("Fluff storm" became image #9 and "Where'd you go?!" became image #10):
+The skill's "Ideas for future images" lists eight scenarios not yet made ("Fluff storm" became image #9, "Where'd you go?!" became image #10 and "Beak cleaning" became image #11):
 
 1. Head perch
 2. Hiding in plain sight
@@ -171,4 +176,3 @@ The skill's "Ideas for future images" lists nine scenarios not yet made ("Fluff 
 6. Beak grinding (cartoon)
 7. Random acts of violence
 8. Clearing the table
-9. Beak cleaning
