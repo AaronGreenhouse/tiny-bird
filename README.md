@@ -35,7 +35,7 @@ This repo holds everything behind the series: the `cockatiel-series` skill (styl
 </table>
 
 - **Series canvas:** https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd ("Tiny Bird"), the working canvas with every draft and sheet
-- **Showcase canvas:** https://claude.ai/artifact/WPHE1v9Af1XUcwQsLEcZHc ("Tiny Bird Showcase"), finished work only, for sharing
+- **Showcase canvas:** https://claude.ai/artifact/WPHE1v9Af1XUcwQsLEcZHc ("Tiny Bird Showcase"), finished work only, for sharing. In a local clone, open [`showcase.html`](showcase.html) for the same layout offline.
 - **History:** bundle made November 27, 2026; family characters added November 28; the older brother, image #9 and its animation added November 29; image #10 added December 1; moved to GitHub December 2, 2026; image #11 added December 4.
 
 ## How this repo is updated
@@ -61,6 +61,7 @@ The full steps are in "GitHub repo" in [`skill/SKILL.md`](skill/SKILL.md).
 | `images/logo/` | The series logo (SVG, transparent PNG, `.md`): "Tiny / Bird" and the bird on a forked branch perch, on a sand sign shaped like a cage. |
 | `images/social-preview/` | The repository's GitHub social preview (PNG 1280 × 640, SVG, `.md`): the logo hanging by its cord on the light day wall. Upload the PNG in the repo's Settings → General → Social preview. |
 | `images/variants/` | Example outfit sheets (PNG, 1920 × 1080): four looks each for the man, the mother, the older brother, the girl, the sister and the boy, and four accessory moods for the bird. They're examples, not a closed list. |
+| `showcase.html` | A standalone, offline copy of the showcase that opens from a local clone by double-clicking (no server or build step). It uses the repo's own PNGs and MP4s by relative path. Written by `scripts/showcase/local.py`. |
 | `showcase/` | The source of the Tiny Bird Showcase canvas (`canvas.json` and 23 `*.dc.html` artboards): the title card on top, then the eleven animated canonical images in a grid three pairs wide, each with its animation (with sound) beside it. |
 | `canvas/` | The source of every artboard on the Tiny Bird canvas (`*.dc.html`) and the board layout (`canvas.json`). These are the master copy of images #1 and #2, which were drawn directly as HTML. |
 | `scripts/` | The Python scripts that generate images #3–#11, the animations and the family lineup (see below). |
@@ -165,6 +166,12 @@ Images #1 and #2 have no image scripts (their animations, `anim1` and `anim2`, c
 "Tiny Bird Showcase" (https://claude.ai/artifact/WPHE1v9Af1XUcwQsLEcZHc, made November 30, 2026) holds only finished work, for sharing the series. The title card ("Tiny bird. Whole flock.", 4800 × 1600) runs across the top. Below it, the canonical images sit in series order in a grid of pairs, three pairs to a row (eleven pairs since December 4, 2026, when "Kitchen timer" and "Clean freak" were added): each image (1080 × 1080, the 2160 PNG) with its animation right beside it (the MP4 with sound, with the still as its poster, controls on, looping). No drafts, sketches, variant sheets, lineups or logo boards go on it.
 
 The artboards show uploaded copies of the PNGs and MP4s by their asset address (`/_blob/<id>`) on that canvas, so the files in `showcase/` only work on it. `scripts/showcase/build.py` writes them: to add a new finished image, upload its PNG and MP4 to the showcase canvas, add a line to `items` with the two new asset ids, and run it (it writes to `/home/claude/showcase/project/`).
+
+### Viewing the showcase locally
+
+The `showcase/` files don't render in a local clone, because their `/_blob/` addresses exist only on the online canvas. For a local view, open [`showcase.html`](showcase.html) at the repo root in any browser (double-click it; no server needed). It has the same layout, adapted to the browser window: the title card on top, then the eleven images in series order, each 2160 PNG beside its MP4 with sound (the still as its poster, controls on, looping), three pairs per row (two or one on narrower windows). The headline and animation length sit under each pair.
+
+`scripts/showcase/local.py` writes it, using the files in `images/` and `animation/` by relative path. To add a new finished image, add a line to `ITEMS` in series order (folder name, headline, animation length, alt text) and run `python3 scripts/showcase/local.py` from the repo. It stops with a list of any PNG or MP4 that's missing.
 
 ## Still to come
 
