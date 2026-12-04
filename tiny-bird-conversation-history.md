@@ -3662,6 +3662,14 @@ Finalizing now: exports, skill and README updates, canvas, then a pull request.
 
 "Tiny bird. Clean freak." is canonical (image #11), and its files are in [pull request #6](https://github.com/AaronGreenhouse/tiny-bird/pull/6) for you to merge. Save the skill card above to update the skill. Then add the new and changed files to the project: `images/clean-freak/` (PNG, SVG, .md), `scripts/gen11/`, `canvas/BeakCleaning.dc.html` and `canvas.json`, `skill/SKILL.md`, `skill/reference/canonical-images.md` and `settings.md`, `README.md`, `restore.sh` and this history file. The showcase gets it once the animation is made.
 
+**Aaron** · 2026-12-04 00:43 UTC
+
+verify that the project is properly updated
+
+**Claude** · 2026-12-04 00:46 UTC
+
+Everything checks out, with one small fix. All 15 files in pull request #6 match the copies in the project files. A fresh restore re-renders the image pixel-for-pixel. The canvas shows the final "Tiny bird. Clean freak." artboard. The fix: on a fresh restore, `gen11/build.py` failed because its output folder didn't exist yet. It now creates the folder, and that's pushed to the PR. The saved skill can't be checked from this session; it syncs at the next session start.
+
 
 ## Project chat (Nov 27 – Dec 4)
 
