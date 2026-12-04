@@ -285,6 +285,7 @@ The approved title card (November 29, 2026), "Tiny bird. Whole flock.", is in `i
 - Layout: the title card (4800 × 1600) runs across the top. Below it the canonical images sit in series order in a grid of pairs, three pairs per row. Each pair is the image (1080 × 1080, showing the 2160 PNG) with its animation right beside it (the MP4 with sound, the still as its poster, controls on, looping). Artboards are titled by the headline, and the animation's as "<headline> (animation, <length>)".
 - Never put drafts, sketches, variant sheets, the family lineup or logo boards on it.
 - When a new image and its animation become final, add them to the showcase as the next pair: upload the PNG and the MP4 with sound to the showcase canvas, add a line to `items` in `scripts/showcase/build.py` with the two new asset ids, run it and publish the new files and `canvas.json`. Then save the updated source to `showcase/` in the bundle.
+- The repo also has an offline copy, `showcase.html` at its root, which opens from a local clone by double-clicking and uses the repo's own PNGs and MP4s by relative path (the `showcase/` files only work on the canvas). `scripts/showcase/local.py` writes it. When a pair is added to the showcase, also add a line to `ITEMS` in `local.py` (folder name, headline, animation length, alt text), run it from the repo and commit the new `showcase.html`.
 
 ## Ideas for future images
 
