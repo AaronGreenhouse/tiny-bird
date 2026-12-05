@@ -3847,7 +3847,7 @@ Please add these new and changed files to the project. They're already in the pr
 
 Let's do hiding in plain site.  I give you complete control over it
 
-_Files delivered in this thread: `images/stealth-master/tiny-bird-stealth-master.png`, `tiny-bird-stealth-master.svg`, `tiny-bird-stealth-master.md`, `scripts/gen12/` (`scene.py`, `render.js`, `caption.html`, `build.py`, `export_svg.py`), `canvas/HidingInPlainSight.dc.html`, `canvas/canvas.json`, `skill/SKILL.md`, `skill/reference/canonical-images.md`, `skill/reference/settings.md`, `skill/reference/drawings.md`, `README.md`, `restore.sh`, `tiny-bird-conversation-history.md`, and drafts 1–8 in `exports/hiding-in-plain-sight/`_
+_Files delivered in this thread: [pull request #9](https://github.com/AaronGreenhouse/tiny-bird/pull/9), `images/stealth-master/tiny-bird-stealth-master.png`, `tiny-bird-stealth-master.svg`, `tiny-bird-stealth-master.md`, `scripts/gen12/` (`scene.py`, `render.js`, `caption.html`, `build.py`, `export_svg.py`), `canvas/HidingInPlainSight.dc.html`, `canvas/canvas.json`, `skill/SKILL.md`, `skill/reference/canonical-images.md`, `skill/reference/settings.md`, `skill/reference/drawings.md`, `README.md`, `restore.sh`, `tiny-bird-conversation-history.md`, and drafts 1–8 in `exports/hiding-in-plain-sight/`_
 
 **Claude** · 2026-12-04 23:13 UTC
 
@@ -4005,6 +4005,19 @@ More specific rule for the older brother: Because he ignores the bird, any repre
 **Claude** · 2026-12-04 23:59 UTC
 
 Great, I'll treat draft 8 as final. Next I'll make it canonical and add the landing setting and the older-brother rule to the skill.
+
+*[2026-12-05 00:04 UTC] Claude proposed a skill update (cockatiel-series).*
+
+**Claude** · 2026-12-05 00:04 UTC
+
+"Tiny bird. Stealth master." is now canonical image #12, and the files are in [PR 9](https://github.com/AaronGreenhouse/tiny-bird/pull/9) for you to review and merge.
+
+- **Exports:** the 2160 PNG, the SVG and the description are in `images/stealth-master/`. The scripts are in `scripts/gen12/`, and the canvas artboard is now titled "Tiny bird. Stealth master.".
+- **Landing setting:** it's written up in the settings guide. The three houses outside, the four school photos and the runner rug are fixed, while time of day, weather and how far the shade is pulled down can vary.
+- **Older brother:** every picture of him, including photos of him on the wall, faces away from the bird.
+- **Skill:** the skill card above adds both rules, the ninja outfit, image #12 in the index, and takes "Hiding in plain sight" off the ideas list. Please save it.
+
+It isn't on the showcase yet, because the showcase pairs each image with its animation. To finish, save the skill card, merge PR 9 and add the new and changed files to the project: `images/stealth-master/`, `scripts/gen12/`, `canvas/HidingInPlainSight.dc.html`, `canvas/canvas.json`, `skill/SKILL.md`, the three changed reference files, `README.md`, `restore.sh` and `tiny-bird-conversation-history.md`.
 
 ## Project chat (Nov 27 – Dec 4)
 
