@@ -35,6 +35,7 @@ It also includes the earlier "Tiny Bird: Images 1–6" chat, where images #1 to 
 - Animation: Clean freak (Dec 4)
 - Idea #9: Geese (the sunroom) (Dec 4)
 - Local showcase page (Dec 4)
+- Image #12: Stealth master (the "Hiding in plain sight" idea) (Dec 4–5)
 - Project chat (Nov 27 – Dec 4)
 
 ## Images 1–6: the "Tiny Bird: Images 1–6" chat (Nov 25–27)
@@ -3840,6 +3841,184 @@ Please add these new and changed files to the project. They're already in the pr
 - `skill/SKILL.md`
 
 
+## Image #12: Stealth master (the "Hiding in plain sight" idea) (Dec 4–5)
+
+**Aaron** · 2026-12-04 23:13 UTC
+
+Let's do hiding in plain site.  I give you complete control over it
+
+_Files delivered in this thread: [pull request #9](https://github.com/AaronGreenhouse/tiny-bird/pull/9), `images/stealth-master/tiny-bird-stealth-master.png`, `tiny-bird-stealth-master.svg`, `tiny-bird-stealth-master.md`, `scripts/gen12/` (`scene.py`, `render.js`, `caption.html`, `build.py`, `export_svg.py`), `canvas/HidingInPlainSight.dc.html`, `canvas/canvas.json`, `skill/SKILL.md`, `skill/reference/canonical-images.md`, `skill/reference/settings.md`, `skill/reference/drawings.md`, `README.md`, `restore.sh`, `tiny-bird-conversation-history.md`, and drafts 1–8 in `exports/hiding-in-plain-sight/`_
+
+**Claude** · 2026-12-04 23:13 UTC
+
+Reading the skill's idea for Hiding in plain sight and planning the scene.
+
+**Claude** · 2026-12-04 23:18 UTC
+
+The first draft of "Hiding in plain sight" is ready. It's on the [Tiny Bird canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd) as the next artboard after "Clean freak".
+
+**Tiny bird. Stealth master.**
+_If she can't see you, you can't see her._
+
+The scene is the girl's room on a sunny day. The bird stands on the floor in the middle of the room with her face pressed to the wall. Her back is to us, with her crest up, white wing patches showing and her long tail trailing on the floor. She's completely sure she's invisible. The cage door is open behind the girl, so this is clearly an escape. The girl stands a few steps away with her chin in her hand and a small smile, looking straight at her and playing along.
+
+The series had no drawing of the bird from behind, so I made one from the head-on view. Her face is hidden, her crest rises above the back of her white head, and her wings fold over her back with the tips crossed above the tail. Her wing patches show on the shoulders. Please look at that view closely. If you like it, it becomes the reference drawing.
+
+Tell me what to change, or say it's final and I'll make it canonical.
+
+**Aaron** · 2026-12-04 23:29 UTC
+
+Ok, I like the title and tagline, but I'm not loving the scene.  I just wanted to see what you would come up with.
+
+Let's try something closer to reality: The bird sits on the top rail of a Balustrade pressed up against the wall on one end.  She is pretending not to see the boy who is standing nearby.
+
+**Claude** · 2026-12-04 23:30 UTC
+
+Got it. I'm redrawing it as a stair landing with the boy, keeping the title and tagline.
+
+**Claude** · 2026-12-04 23:31 UTC
+
+Draft 2 is up on the [Tiny Bird canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd). It replaces draft 1 on the same artboard.
+
+The scene is now the upstairs landing on a sunny day. She sits on the wooden handrail of the balustrade at the end where it runs into the wall, with her beak pressed to the wall and her eye fixed on it. The boy stands right beside the balustrade, grinning and waving at her. She's facing away from him, pretending he isn't there. The title and tagline haven't changed. The caption sits on the plain hallway wall to the right.
+
+This is the first time the landing appears, so it's a new setting: white spindles, a wooden handrail and a newel post, with a tall stairwell window. If you like it, I'll add it to the settings guide.
+
+**Aaron** · 2026-12-04 23:36 UTC
+
+(1) Let's try upping the joke by dressing the bird like a ninja
+
+(2) we need to further define the scene.  The window should be large.  It should span most of the back wall.  BTW, this wall is really the front wall of the house, and the window is essentially on the 2nd floor, so we see the tops of other neighborhood houses outside.
+
+**Claude** · 2026-12-04 23:36 UTC
+
+On it. Next I'll draw the ninja outfit and the big second-floor window with rooftops outside.
+
+**Claude** · 2026-12-04 23:38 UTC
+
+Draft 3 is up on the [Tiny Bird canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd), on the same artboard as before.
+
+**Ninja:** she wears a dark ninja hood and a mask over her beak. An eye slit shows her white face and dot eye, and her crest pokes up through the top of the hood. The hood's long ties stream out behind her head. She's still pressed to the wall at the end of the handrail.
+
+**Window:** a big three-pane window now spans most of the back wall, the front of the house. From the second floor you see the upper floors and roofs of three houses across the street, with treetops between them and the sky above.
+
+I tried a little sword on her back too, but it cluttered her outline, so I left it out. I can put it back if you'd like.
+
+**Aaron** · 2026-12-04 23:41 UTC
+
+(1) Can you make the bird more ninja-like.  I understand a sword won't work, 
+
+(2) View outside window is good, but I don't like the vertical lines.  Just make it one single big pane.
+
+(3) The stripe on the boy's shirt blends with the bottom of the window frame
+
+(4) Add a roller shade to the top of the window (like in the kitchen)
+
+**Claude** · 2026-12-04 23:41 UTC
+
+Working on all four now, starting with a fuller ninja look for her.
+
+**Claude** · 2026-12-04 23:42 UTC
+
+Draft 4 is on the [Tiny Bird canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd) with all four changes.
+
+1. **More ninja:** she now has a full outfit. A dark wrap-over top covers her chest, a red sash with a knot and trailing tails goes around her middle, a throwing star is tucked into the sash, and her feet are in dark wraps. She keeps the hood, the mask and the head ties. Her wing patch and long grey tail still show.
+2. **Window:** it's one big pane now, with no dividing bars.
+3. **Boy's shirt:** I made the stripe red to match his sneakers, so it no longer blends into the windowsill.
+4. **Roller shade:** it's at the top of the window, styled like the kitchen's: a white roller housing with the shade pulled a short way down and no cord. I moved the sun and the cloud down so the shade doesn't cover them.
+
+**Aaron** · 2026-12-04 23:47 UTC
+
+(1) The bird: no throwing star, it looks silly.  Also I think you put the sash OVER the bird's wing, it should go under.
+
+(2) Shirt is good thank you
+
+(3) It looks like there are two shades on the window?  Let's have the roller shade pulled down to cover the top quarter of the window
+
+(4) Make the hanging picture larger, and make it be a school photo of the girl.
+
+**Claude** · 2026-12-04 23:47 UTC
+
+On it. First I'm fixing the sash and removing the throwing star, then the shade and the school photo.
+
+**Aaron** · 2026-12-04 23:47 UTC
+
+Bottom right of the image seems distractingly empty
+
+**Claude** · 2026-12-04 23:48 UTC
+
+Draft 5 is on the [Tiny Bird canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd). It covers both of your messages.
+
+1. **Bird:** the throwing star is gone, and the red sash now goes under her wing.
+2. **Shade:** the roller housing sits at the top, and the shade is pulled down over the top quarter of the glass. I moved the sun and the cloud down below it.
+3. **Photo:** the frame is larger and lower, and it's now the girl's school photo. It shows her head and shoulders against a mottled blue portrait backdrop. She's in profile, per the series rule, facing the stairs.
+4. **Empty bottom right:** a long striped runner rug in sage, mustard and terracotta now runs along the landing floor and off the right edge. The lower picture also fills more of the wall above the caption.
+
+**Aaron** · 2026-12-04 23:49 UTC
+
+Better.  School picture has blue background and blue shirt, not good.
+
+**Claude** · 2026-12-04 23:50 UTC
+
+Draft 6 is on the [Tiny Bird canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd). In the school photo, the girl now wears a warm terracotta top, which stands out from the blue portrait backdrop. Her tan hair clip goes with it. Nothing else changed.
+
+**Aaron** · 2026-12-04 23:51 UTC
+
+Nice, but I think I made the picture too big.  I have a new idea: 4 school pictures, one for each child, laid out in a 2x2 pattern, in age order: older brother, older sister, girl, little brother.  The older brother should be a high school graduation photo.
+
+**Claude** · 2026-12-04 23:52 UTC
+
+Good idea. I'm drawing the four framed portraits now, starting with the older brother's graduation photo.
+
+**Claude** · 2026-12-04 23:53 UTC
+
+Draft 7 is on the [Tiny Bird canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd). The one big photo is now four smaller framed school photos in a 2×2 grid, centred on the wall above the caption and in age order:
+
+- **Top left:** the older brother's high school graduation photo, in a navy cap and gown with a gold tassel and a gold stole.
+- **Top right:** the sister, in her plum sweatshirt.
+- **Bottom left:** the girl, in the terracotta top.
+- **Bottom right:** the boy, in his yellow T-shirt.
+
+All four face the stairs in profile, and each has its own backdrop colour (sand, sage, blue and lavender), so no shirt matches its background.
+
+**Aaron** · 2026-12-04 23:53 UTC
+
+Nice.  But remember the older brother ignores the bird...
+
+I think the bird's tail should hang over the railing,  That is the railing should be in front of it.
+
+**Claude** · 2026-12-04 23:54 UTC
+
+Draft 8 is on the [Tiny Bird canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd).
+
+- **Older brother:** even in his graduation photo he's turned away from her, facing the far edge of the frame. The other three children still face toward her.
+- **Tail:** it now hangs down behind the railing, so the handrail and spindles pass in front of it. She still sits on top of the rail.
+
+**Aaron** · 2026-12-04 23:59 UTC
+
+Okay this is great.  Thanks for the help.
+
+Let's codify the hallway/landing setting.  the school photos and runner/rug are fixed parts of the scene.  The houses outside are fixed.  The weather is not fixed.  Time of day and weather are not fixed, and reflects the fit of the scene.  How much the shade is pulled down can also vary.
+
+More specific rule for the older brother: Because he ignores the bird, any representation of the older brother (including in scene pictures of him) always faces away from the bird.
+
+**Claude** · 2026-12-04 23:59 UTC
+
+Great, I'll treat draft 8 as final. Next I'll make it canonical and add the landing setting and the older-brother rule to the skill.
+
+*[2026-12-05 00:05 UTC] Claude proposed a skill update (cockatiel-series).*
+
+**Claude** · 2026-12-05 00:05 UTC
+
+"Tiny bird. Stealth master." is now canonical image #12, and the files are in [PR 9](https://github.com/AaronGreenhouse/tiny-bird/pull/9) for you to review and merge.
+
+- **Exports:** the 2160 PNG, the SVG and the description are in `images/stealth-master/`. The scripts are in `scripts/gen12/`, and the canvas artboard is now titled "Tiny bird. Stealth master.".
+- **Landing setting:** it's written up in the settings guide. The three houses outside, the four school photos and the runner rug are fixed, while time of day, weather and how far the shade is pulled down can vary.
+- **Older brother:** every picture of him, including photos of him on the wall, faces away from the bird.
+- **Skill card:** it adds both rules, the ninja outfit and image #12, and takes "Hiding in plain sight" off the ideas list. The skill was at its size limit, so the card also shortens the logo and title card sections to a one-line summary each. Their full specs are still in their own description files. Please save the card.
+
+It isn't on the showcase yet, because the showcase pairs each image with its animation. To finish, save the skill card, merge PR 9 and add the new and changed files to the project: `images/stealth-master/`, `scripts/gen12/`, `canvas/HidingInPlainSight.dc.html`, `canvas/canvas.json`, `skill/SKILL.md`, the three changed reference files, `README.md`, `restore.sh` and `tiny-bird-conversation-history.md`.
+
 ## Project chat (Nov 27 – Dec 4)
 
 _The project's main conversation, where Aaron asked for each piece of work and Claude (as the project coordinator) started the threads above and summarized results. Messages that only announce a new thread are left out._
@@ -4359,3 +4538,15 @@ Yes please
 **Claude** · 2026-12-04 22:35 UTC
 
 The local showcase page is ready in [PR 8](https://github.com/AaronGreenhouse/tiny-bird/pull/8). Once it's merged, double-click `showcase.html` in your local copy to see the same grid. To finish, save the skill card in the thread, merge the PR and add the updated files to the project.
+
+**Aaron** · 2026-12-04 23:13 UTC
+
+Let's do hiding in plain site.  I give you complete control over it
+
+**Claude** · 2026-12-04 23:18 UTC
+
+The first draft of "Hiding in plain sight" is on the [Tiny Bird canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd). It's captioned "Tiny bird. / Stealth master." with the line "If she can't see you, you can't see her."
+
+The bird has escaped her open cage and stands with her face pressed to the girl's bedroom wall, sure she's invisible. The girl watches with a small smile and plays along.
+
+This is the first time the series shows the bird from behind, so please look at that view closely. If you approve it, it becomes the reference drawing. Tell me what to change, or say it's final and I'll make it canonical.

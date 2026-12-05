@@ -2,7 +2,7 @@
 
 Part of the `cockatiel-series` skill ("Tiny bird" series). Full detail for every established setting. SKILL.md has a one-line summary of each; read the matching section here before drawing a scene.
 
-The cockatiel can appear in several settings: the home office, the girl's room and the kitchen so far, plus "any room" for floor scenes. More settings will be added to this guide later. For a setting that isn't listed, build it in the same flat style with the palette, and offer to add it to this file once the person likes it.
+The cockatiel can appear in several settings: the home office, the girl's room, the kitchen and the upstairs landing so far, plus "any room" for floor scenes. More settings will be added to this guide later. For a setting that isn't listed, build it in the same flat style with the palette, and offer to add it to this file once the person likes it.
 
 ## Home office
 
@@ -58,6 +58,20 @@ Where the family eats, and where she burgles snacks. First used in "Tiny bird. S
 - **Breakfast (from "Kitchen timer"):** set the clock to 8 o'clock. The girl's place: her tablet on its folding stand at the chair-side edge of the table and a cream mug (#f4f1ea) printed with the series logo (the real logo SVG, nested). The bird has her own place at the table: a smaller matching logo mug of water (never coffee: caffeine is toxic to birds) and a small white plate of millet sprays (golden spikes covered in round seed clusters, tapering to a soft tip, on thin straw stems). Scrambled eggs are a low, lumpy mound of soft curds (#f2c94c with lighter folds #f8e39a), never round balls.
 - **Someone on the far side of the table (from "Clean freak"):** they sit behind the tabletop in side view, upper body above it. The table has no cloth, so their legs and chair must show underneath: knees forward of the hips (scaled to their height), shins hanging straight down like the man's, feet a little higher than a near-side sitter's because they are farther back, and the chair's back post behind them. Place them so their feet stay left of the caption.
 - **Caption:** the bottom-right sits on the plain floor under the table. Keep table legs, plank lines and anyone's feet out of it.
+
+## The upstairs landing (from "Stealth master")
+
+The landing at the top of the stairs on the second floor, where the hallway starts. First used in "Tiny bird. Stealth master." (canonical image #12, December 2026). Layout reference: `scripts/gen12/scene.py`.
+
+- **Back wall: the front wall of the house.** A slightly darker wall tone than the near wall (#a9b9c9 by day), because it's farther back.
+- **Big window:** one single big pane (no mullions) spanning most of the back wall, with a white frame (#f4f1ea) and a sill (#e6dfd2).
+- **The view (fixed): the houses across the street.** Because the window is on the second floor, you see the upper floors and roofs of three neighbourhood houses, with treetops between and behind them and sky above: a pale yellow house (#efe0b0) with a terracotta roof (#b5694e) and a chimney, a pale blue house (#c9d6e3) with a navy roof (#4a5275), and a cream house (#e9e2d2) with a plum roof (#8c6b8f) and a chimney. Slate-blue windows (#6b7fa8) in white frames. Keep these three houses in every picture here.
+- **Roller shade:** the kitchen style: a rounded white roller housing (#eef1f7 with a #dfe3ec underside, about 38 px tall, a little wider than the frame) just above the window, shade fabric #e6dfd2 with a #d8cfc0 bottom rail. No cord. How far it's pulled down varies with the picture (a quarter of the glass in "Stealth master").
+- **Time of day and weather are not fixed:** choose them to fit the scene (sunny day in "Stealth master"; rain, dusk or night when the story calls for it), using the series' day, rainy and night treatments. Keep the view consistent with the light.
+- **Balustrade:** the landing's open side, running left to right in front of the back wall: a wooden handrail (#8a5f3e with a lighter top #a8693f, about 18 px), white spindles (#f4f1ea, about 12 px wide, every 42 px), a pale base rail (#e6dfd2), and a wooden newel post at the left end (#8a5f3e, cap #a8693f, inset panel #7a5236). At the right, the rail stops against the near wall. The bird can perch on the handrail; draw her tail before the balustrade so it hangs down behind the rail and spindles.
+- **Near wall:** the hallway wall on the right (#b9c8d6 by day), with its side face (#93a5b8, about 34 px wide) showing where the rail meets it, and skirting #e6dfd2. The caption sits on this plain wall, raised to bottom 206 px so it clears the floor line.
+- **School photos (fixed):** four framed school photos of the children (dark wood #5b4636, cream mat #e9e2d2, about 150 × 190 each) in a 2 × 2 grid on the near wall, above the caption, in age order: the older brother's high school graduation photo (navy cap and gown, gold tassel and stole, sand backdrop #c9b79a), the sister (plum sweatshirt, sage backdrop #8fae9a), the girl (terracotta top, blue backdrop #7d8aa6) and the boy (yellow T-shirt, lavender backdrop #9a86a0). Head and shoulders in profile on a mottled backdrop (a lighter oval behind the head); keep each shirt different from its backdrop. The three younger ones face toward the bird; the older brother always faces away from her (see his rule in SKILL.md).
+- **Floor and runner rug (fixed):** wood floor #b08a66 with a plank line, and a long striped runner rug along the landing (sage #4f6b5c edge, mustard #c9a45c border, terracotta #b5694e field with cream #e9e2d2 diamonds, a fringed left end) running off the right edge. It fills the bottom right under the caption. By day, a soft sun patch (#fff3d6 at about 30%) from the window.
 
 ## Any room (floor scenes)
 

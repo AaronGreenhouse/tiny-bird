@@ -190,6 +190,13 @@
       "w": 1080,
       "x": 13600,
       "y": 0
+    },
+    "HidingInPlainSight.dc.html": {
+      "h": 1080,
+      "title": "Tiny bird. Stealth master.",
+      "w": 1080,
+      "x": 14760,
+      "y": 0
     }
   },
   "createdOnFiles": {
@@ -214,6 +221,7 @@
     "FluffBodySketches.dc.html",
     "WhereDidYouGo.dc.html",
     "BeakCleaning.dc.html",
+    "HidingInPlainSight.dc.html",
     "FamilyLineup.dc.html",
     "VariantsMan.dc.html",
     "VariantsMother.dc.html",
