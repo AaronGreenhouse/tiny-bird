@@ -4006,16 +4006,16 @@ More specific rule for the older brother: Because he ignores the bird, any repre
 
 Great, I'll treat draft 8 as final. Next I'll make it canonical and add the landing setting and the older-brother rule to the skill.
 
-*[2026-12-05 00:04 UTC] Claude proposed a skill update (cockatiel-series).*
+*[2026-12-05 00:05 UTC] Claude proposed a skill update (cockatiel-series).*
 
-**Claude** · 2026-12-05 00:04 UTC
+**Claude** · 2026-12-05 00:05 UTC
 
 "Tiny bird. Stealth master." is now canonical image #12, and the files are in [PR 9](https://github.com/AaronGreenhouse/tiny-bird/pull/9) for you to review and merge.
 
 - **Exports:** the 2160 PNG, the SVG and the description are in `images/stealth-master/`. The scripts are in `scripts/gen12/`, and the canvas artboard is now titled "Tiny bird. Stealth master.".
 - **Landing setting:** it's written up in the settings guide. The three houses outside, the four school photos and the runner rug are fixed, while time of day, weather and how far the shade is pulled down can vary.
 - **Older brother:** every picture of him, including photos of him on the wall, faces away from the bird.
-- **Skill:** the skill card above adds both rules, the ninja outfit, image #12 in the index, and takes "Hiding in plain sight" off the ideas list. Please save it.
+- **Skill card:** it adds both rules, the ninja outfit and image #12, and takes "Hiding in plain sight" off the ideas list. The skill was at its size limit, so the card also shortens the logo and title card sections to a one-line summary each. Their full specs are still in their own description files. Please save the card.
 
 It isn't on the showcase yet, because the showcase pairs each image with its animation. To finish, save the skill card, merge PR 9 and add the new and changed files to the project: `images/stealth-master/`, `scripts/gen12/`, `canvas/HidingInPlainSight.dc.html`, `canvas/canvas.json`, `skill/SKILL.md`, the three changed reference files, `README.md`, `restore.sh` and `tiny-bird-conversation-history.md`.
 

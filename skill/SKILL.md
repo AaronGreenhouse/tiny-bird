@@ -90,7 +90,7 @@ It's fine, and encouraged, to give her small accessories or bits of clothing tha
 - **Rainy:** a tiny raincoat, or an umbrella held in one foot.
 - **Fancy:** a bow tie.
 - **Sneaky or thieving:** a black burglar's domino mask across her eye, with an eyehole so the eye still reads and two little ties fluttering behind her head (canonical image #6).
-- **Stealthy or hiding:** a ninja outfit (canonical image #12): a dark hood (#2b2e35) with an eye slit that shows her white face and dot eye, her crest poking up through the top, a dark mask over her beak, and the hood's two long ties streaming behind her head; a dark wrap-over top on her chest, a red sash (#c9473a) with a knot and tails that goes UNDER her wing, and dark foot wraps. Her grey wing, wing patch and tail stay uncovered. No weapons: a sword cluttered her outline and a throwing star looked silly.
+- **Stealthy or hiding:** a ninja outfit (canonical image #12): a dark hood with an eye slit showing her white face and eye, crest through the top, a mask over her beak and two long ties behind; a dark wrap top, a red sash UNDER her wing, dark foot wraps. Wing, wing patch and tail stay uncovered. No weapons or throwing stars.
 
 Approved examples are drawn on the bird's "Four moods" sheet on the canvas (`scripts/lineup/variants.py`): reading glasses with a book, a bobble hat with a striped scarf, a party hat with confetti, and a red bow tie. They're examples, not a closed list.
 
@@ -184,7 +184,7 @@ The girl's older sister, 18 years old.
 The eldest child of the man and the mother, 19 years old. "The older brother" means him; plain "the brother" and "the boy" mean the 13-year-old.
 
 - Relationship with the bird: he ignores her. In scenes with him, he's absorbed in his own thing (his phone, food, headphones) and never looks at, talks to or reacts to her, however hard she tries for his attention. Any comedy comes from her efforts against his total indifference.
-- Always faces away from her: because he ignores her, every representation of him in a picture with the bird faces away from her, including pictures of him within the scene (photos on the wall, a poster, a phone screen). Mirror his drawing if needed. In "Stealth master" (#12), even his graduation photo on the landing wall faces away.
+- Because he ignores her, every representation of him in a picture with the bird faces away from her, including pictures of him in the scene (photos on the wall, a poster, a screen). Mirror him if needed.
 - Height and build: 6 ft 0 in (183 cm), the man's height, with head radius 54. Athletic: a little broader in the shoulders than the man, with thicker arms and a slight biceps bulge, but the torso keeps the man's straight-sided shape with a gentle taper. Never a rounded, ballooning chest (rejected as "inflated").
 - Head: built from the man's head shape (round, same nose, visible ear #e2ae8c), with the family's fair skin #f1c7a5.
 - Hair: brown and curly (#6b4a32, curl marks #86603f and #523826): a ring of small, tight curls close to the head over the top and back, plus one small curl on the forehead. Keep it compact, never poofy.
@@ -215,7 +215,7 @@ Full detail for each setting is in `settings.md`; read the matching section befo
 - **The kitchen:** a sliding glass door to the backyard with a full-width roller shade, a wall clock set to suit the meal, a cream counter with a blue worktop on the left, a light wooden table with one plated meal, a glass of water and usually a vase of flowers (optional; "Clean freak" has none). Restock the worktop with different items for each new picture unless it's a direct continuation of another. Someone sitting on the far side of the table shows their legs and chair under it, seated like the man (knees forward, shins straight down), with their feet kept clear of the caption. At breakfast (canonical image #10) the girl has a cream mug printed with the series logo, and the bird has her own place: a smaller matching logo mug of water (never coffee) and a small plate of millet sprays.
 - **Any room (floor scenes):** a plain day room with a wood floor and a sun patch, a cardboard box she may guard, colourful (never grey) confetti and her toys.
 
-- **The upstairs landing (from "Stealth master"):** the second-floor landing at the top of the stairs. The back wall is the front wall of the house, with one big single-pane window and a kitchen-style roller shade (pulled down as far as the picture needs); outside are always the same three houses across the street (upper floors and roofs) among treetops. A balustrade with a wooden handrail, white spindles and a newel post runs into the hallway wall on the right, which always has the children's four school photos in a 2 × 2 grid (age order; the older brother's is a graduation photo, facing away from her). A long striped runner rug always lies along the floor. Time of day and weather are not fixed: choose them to fit the scene. The caption sits on the plain hallway wall, raised to bottom 206 px.
+- **The upstairs landing (from "Stealth master"):** the second-floor landing. One big single-pane window on the back wall (the front of the house) with a kitchen-style roller shade; outside, always the same three houses across the street. A balustrade runs into the hallway wall on the right, which always has the children's four school photos in a 2 × 2 grid. A striped runner rug always lies on the floor. Time of day, weather and the shade's height vary with the scene.
 - **The sunroom (idea stage, not yet canonical):** on the second floor of the house, with a very high ceiling and a large window looking out over the neighborhood (rooftops and treetops), with a sill she sits on (idea #8). Design it with the person, and add it to `settings.md` once an image there is approved.
 
 For a setting that isn't listed, build it in the same flat style with the palette, and offer to add it to `settings.md` once the person likes it.
@@ -268,19 +268,13 @@ These finished images define the series. Each image is titled by its large headl
 
 The approved series logo (November 29, 2026) is in `images/logo/` in the project files (`tiny-bird-logo.svg`, `.png`, `.md`) and on the canvas as "Tiny bird. Logo.". Use it as-is wherever the series needs a mark, and build the title card and other branding from it. Don't redraw it: regenerate it with `scripts/logo/final.py`, and read `tiny-bird-logo.md` for the full spec.
 
-- "Tiny" over "Bird", capital T and B, in Space Grotesk 700, drawn as outlines. Each word is sized so the two fill an invisible square of side S. "Tiny" is terracotta #c9673f and "Bird" is slate blue #6b7fa8.
-- The bird stands to the right of the square, exactly S tall from crest tip to feet, facing the words: awake, with a blush and the beak crease.
-- The letters and the bird stand on a natural wooden cage perch: a thick branch shaped like a lazy ~, with a side branch forking up near the right end and pale cut ends. At the left it's bolted through the border with a washer and wing nut. Her tail hangs past the bottom border.
-- The sign is warm sand #e8cfa8, chosen so her white head stands out, with a terracotta inner border. It's shaped like a cage: straight sides, a shallow arched top and a small hanging ring at the top of the arch. Strips of cage bars were tried and rejected.
+In short: "Tiny" (terracotta) over "Bird" (slate blue) and the awake bird on a forked branch perch, on a sand sign shaped like a cage.
 
 ## Series title card
 
 The approved title card (November 29, 2026), "Tiny bird. Whole flock.", is in `images/title-card/` in the project files (SVG 2400 × 800 with outlined text, PNG 4800 × 1600 and 2400 × 800, `.md`) and on the canvas as "Tiny bird. Whole flock. (title card)". Use it as the series' web page header. Regenerate it with `scripts/titlecard/tc.py` (settings in `settings.txt`) rather than redrawing it, and read `tiny-bird-whole-flock.md` for the full spec.
 
-- The final logo hangs in the centre from a cord to the top edge, on the light day wall #dfe6ee.
-- The whole family peeks up from below the bottom edge, from the chest up and to scale (1.45 × the series scale). The man and the mother are on the left, facing right. The girl (nearest the sign), the sister and the boy are on the right, mirrored to face left. All of them look at the bird.
-- The older brother stands at the far left, turned away and wearing headphones, ignoring her.
-- The caption is top-left: "Tiny bird. / Whole flock." (Space Grotesk 700, 84 px, #3d4463), with the subline "Six people, one cockatiel. Guess who's in charge." (Inter 400, 30 px, #4a5068). If the family changes, update the count.
+In short: the logo hangs from a cord on the day wall while the family peeks up from below, all looking at the bird except the older brother, who turns away in headphones. Caption top-left: "Tiny bird. / Whole flock." If the family changes, update the subline's count.
 
 ## Showcase canvas
 
