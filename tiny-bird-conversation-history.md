@@ -4019,6 +4019,58 @@ Great, I'll treat draft 8 as final. Next I'll make it canonical and add the land
 
 It isn't on the showcase yet, because the showcase pairs each image with its animation. To finish, save the skill card, merge PR 9 and add the new and changed files to the project: `images/stealth-master/`, `scripts/gen12/`, `canvas/HidingInPlainSight.dc.html`, `canvas/canvas.json`, `skill/SKILL.md`, the three changed reference files, `README.md`, `restore.sh` and `tiny-bird-conversation-history.md`.
 
+## Animation: Stealth master (Dec 5)
+
+_Files delivered in this thread: `animation/tiny-bird-stealth-master.mp4`, `tiny-bird-stealth-master-silent.mp4`, `tiny-bird-stealth-master-animation.md`, `scripts/anim12/` (`ascene.py`, `frames.py`, `audio.py`, `dump.py`, `film.js`, `page.py`); updated `README.md`, `restore.sh`, `skill/SKILL.md`, `skill/reference/animation.md` and `canonical-images.md`, `scripts/showcase/build.py`, `scripts/showcase/local.py`, `showcase/` and `showcase.html` (Stealth master added to the Tiny Bird Showcase); drafts in `exports/stealth-master-animation/`._
+
+**Aaron** · 2026-12-05 00:08 UTC
+
+Let's animate.  Again, I give you full control at first.
+
+**Claude** · 2026-12-05 00:08 UTC
+
+On it. I'll read the animation guide first, then send you a storyboard and a first cut of Stealth master.
+
+**Claude** · 2026-12-05 00:13 UTC
+
+Draft 1 of the Stealth master animation is ready (9 seconds, with sound). Please listen with sound on.
+
+Here's what happens:
+1. **0 to 1 s:** The boy waves and says "Hi!" Halfway along the rail, she startles, glances back at him and snaps her eyes to the front.
+2. **1 to 3 s:** She tiptoes six steps along the handrail with her hood ties fluttering, then presses her face to the wall with a soft "fmp".
+3. **3 to 4 s:** He leans in and waves bigger with a sing-song "Hi-iii!"
+4. **4 to 5 s:** She sneaks one slow peek back at him with her eye, then snaps it front with a "tik" and presses even harder into the wall.
+5. **5 to 6 s:** Her tail gives her away: it wags behind the railing, and he chuckles "heh-heh".
+6. **7 to 9 s:** Everything settles exactly onto the still, and the caption fades in.
+
+A butterfly flutters past outside the window for a little background life. The boy's voice is synthesized, so if it sounds off I can make it subtler, or swap in a recording if you make one.
+
+**Aaron** · 2026-12-05 00:28 UTC
+
+I don't like the hi's or the laugh.  Let's try adding a small sound when the boy waves.  Please look up appropriate sounds to emphasize waving actions.  In stead of a laugh, how about a disappointed "Hmm"
+
+**Claude** · 2026-12-05 00:28 UTC
+
+First I'll look up how cartoons and animations sound a wave, then rebuild the boy's audio.
+
+**Claude** · 2026-12-05 00:30 UTC
+
+Draft 2 is ready. I removed both "Hi"s and the laugh.
+
+- **Wave sound:** Sound libraries usually score a hand wave with a small, airy cloth whoosh (for example the "cloth whoosh, waving, airy" effects on [Artlist](https://artlist.io/sfx/track/petite-transitions---cloth-whoosh-waving-airy/99243) and the [cartoon whoosh](https://elevenlabs.io/sound-effects/cartoon-whoosh) packs). So each stroke of his hand now gets a soft swish, timed to the moment his hand moves fastest. You hear them on his first wave and on the big wave at 3 s. His lazy waving in between stays silent, so her tippy taps come through clearly.
+- **"Hmm":** At about 5 s, right after she snaps her eye front, he gives up. His wave dies away, he leans back a little and gives a falling, closed-mouth "Hmm". Then her tail wags behind the rail.
+- **Fix:** On the big wave his hand used to swing back across his face. It now swings mostly outward.
+
+The "Hmm" is synthesized, so tell me if it should be shorter, lower or more of a sigh.
+
+**Aaron** · 2026-12-05 00:32 UTC
+
+Good.  finalize it.
+
+**Claude** · 2026-12-05 00:32 UTC
+
+Finalizing now. First I'll save the final videos and write the description, then update the files, skill and repo.
+
 ## Project chat (Nov 27 – Dec 4)
 
 _The project's main conversation, where Aaron asked for each piece of work and Claude (as the project coordinator) started the threads above and summarized results. Messages that only announce a new thread are left out._

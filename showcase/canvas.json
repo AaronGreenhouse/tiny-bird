@@ -181,6 +181,21 @@
    "h": 1080,
    "title": "Tiny bird. Clean freak. (animation, 9.6 s)",
    "is_interactive": true
+  },
+  "StealthMaster.dc.html": {
+   "x": 5280,
+   "y": 6280,
+   "w": 1080,
+   "h": 1080,
+   "title": "Tiny bird. Stealth master."
+  },
+  "StealthMasterAnimation.dc.html": {
+   "x": 6440,
+   "y": 6280,
+   "w": 1080,
+   "h": 1080,
+   "title": "Tiny bird. Stealth master. (animation, 9 s)",
+   "is_interactive": true
   }
  },
  "order": [
@@ -206,7 +221,9 @@
   "KitchenTimer.dc.html",
   "KitchenTimerAnimation.dc.html",
   "CleanFreak.dc.html",
-  "CleanFreakAnimation.dc.html"
+  "CleanFreakAnimation.dc.html",
+  "StealthMaster.dc.html",
+  "StealthMasterAnimation.dc.html"
  ],
  "notes": {},
  "designSystems": []
