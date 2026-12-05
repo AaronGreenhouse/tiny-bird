@@ -23,6 +23,7 @@ ITEMS = [
     ("fluff-factory", "Fluff factory.", "9.8 s", "molting, sneezing in a cloud of tiny feathers"),
     ("kitchen-timer", "Kitchen timer.", "9.8 s", "shrieking for the girl after four seconds alone at breakfast"),
     ("clean-freak", "Clean freak.", "9.6 s", "spotless and proud after wiping her saucy beak all over the kitchen table"),
+    ("stealth-master", "Stealth master.", "9 s", "dressed as a ninja, face pressed to the wall, pretending not to see the boy waving at her"),
 ]
 
 TITLE_CARD = "images/title-card/tiny-bird-whole-flock.png"

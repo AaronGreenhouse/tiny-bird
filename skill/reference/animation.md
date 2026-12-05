@@ -2,7 +2,7 @@
 
 Part of the `cockatiel-series` skill ("Tiny bird" series). How a canonical still becomes a short animated clip: format, storyboard, motion, rendering and sound. Read all of it before planning an animation.
 
-A canonical image can be turned into a short animated clip (so far "Snack burglar", "Chief inspector", "Mighty dreams", "Mighty dreams (revisited)", "Fluff factory", "Senior reviewer", "Big heart", "Pure dinosaur", "Kitchen timer" and "Clean freak"). The animation reuses the still's exact drawing, so it looks identical, just moving.
+A canonical image can be turned into a short animated clip (so far "Snack burglar", "Chief inspector", "Mighty dreams", "Mighty dreams (revisited)", "Fluff factory", "Senior reviewer", "Big heart", "Pure dinosaur", "Kitchen timer", "Clean freak" and "Stealth master"). The animation reuses the still's exact drawing, so it looks identical, just moving.
 
 ## Format
 
@@ -37,6 +37,8 @@ Propose the beats in one short list before rendering. The pattern that worked:
 
 **Scenes with more than one person** ("Clean freak"): give each person their own steady, separate activity with its own sound (the man eats with fork clinks, the sister sips tea), so the scene feels alive while she gets up to mischief. Decide who notices and who never does, and stage it.
 
+**Pretending scenes** ("Stealth master"): when the person knows exactly where she is and she pretends not to know about them, skip the "Huh?" gag; the joke runs the other way. The pattern that worked: the person tries to get her attention from the start (waving); she gives herself away at once (a startle, a glance back, eyes snapped front), then commits to the bit (tiptoes into hiding, face pressed to the wall); the person tries harder (leans in, waves bigger); she can't resist one slow peek and snaps back, pressing harder; the person gives up (a disappointed "Hmm"); then a part of her she can't control gives her away (her tail wagging behind the rail). Keep the person wordless apart from that one sound: Aaron rejected spoken "Hi!"s and a chuckle.
+
 **When the still catches a peak moment** (the sneeze in "Fluff factory"), build the clip so that moment lands exactly on the still: start from a clean, calm scene, then let everything reach its place in the still at that instant.
 
 Keep the camera still: no zooms or pans, so it reads like the illustration coming to life.
@@ -69,6 +71,10 @@ Keep the camera still: no zooms or pans, so it reads like the illustration comin
 - **Shadow swell:** her ordinary wall shadow (her side-view drawing as a flat silhouette in the shadow tone, clipped to the wall) grows and crossfades into the T. rex silhouette while she rears, and shrinks back when she stands down.
 - **People walking (from "Kitchen timer"):** swing the legs ±12–13° around the hips on a sine stride (about one stride a second), tilt the forward foot, swing the free arm opposite the near leg, and bob the body about 3 px. Mirror the person (`scale(-1 1)` about their feet) to walk out the other way. When they must hit the still's pose, keep a steady pace through that moment and blend the legs to the still's exact angles within about ±0.25 s.
 - **Eating from a plate:** lean her body about 40° and push the head down and forward with it bowed about 60°, so the beak reaches the food; a dip is about 0.12 s down and 0.2 s up.
+- **Tiptoeing along a rail (from "Stealth master"):** small steps (about 12 px, 0.25 s each), feet alternating; hide the lifted foot's toe curl over the rail while it's up. Her hood ties or other loose accessories flutter (about ±9°, 3 Hz) while she walks and settle after.
+- **Peeking without turning (from "Stealth master"):** when she pretends not to look, keep her head still and slide only the eye dot to the back of her eye (about 20 units in her own frame) and hold it; snap it front in about 0.07 s with a tiny "tik". A quick flick back and forth reads as a guilty glance, a slow slide (0.35 s) and a hold as a sneaky peek.
+- **The tell:** a part she can't control gives her away: her tail wagging (±10°, 3 Hz, three wags) behind whatever hides her.
+- **A person waving:** swing the forearm about the elbow at about 2.2 strokes a second, mostly outward (`A × (0.375 + 0.625 sin)`) so the hand never crosses their face, with the hand turning with it. Vary the size to tell the story (12° friendly, 6° lazy, 18° big with a 3° lean in), and let it die away when they give up.
 - **A hand from off-frame:** when only part of a person is needed (an intruder), slide their hand and sleeve in from the frame edge, seen from the back of the hand with the thumb on top, at about 1.5× the size you'd first guess so it reads clearly. Yank it back out on the punchline.
 
 General lessons from "Clean freak" (apply them to every animation):
@@ -179,6 +185,16 @@ The approved sounds from "Clean freak" (recipes in `scripts/anim11/audio.py`):
 - **Tea sip:** 0.3–0.4 s of noise with a 14–24 Hz wobble through a band rising from about 500 Hz to 1.8 kHz, then a quiet "ahh" breath (400–2500 Hz noise). Light (RMS about 0.02).
 - **Toe taps (a hop landing):** 30 ms of 1.5–5 kHz noise with a faint 900 Hz knock, two per landing, very light.
 - **Mix:** the chirps loudest, then "Huh?" (about 0.21) and the tings, the fwips and clinks crisp, the sips and taps light, the room tone underneath. 0.3 s fade-in, 0.8 s fade-out, final peak 0.89.
+
+The approved sounds from "Stealth master" (recipes in `scripts/anim12/audio.py`):
+
+- **Wave swish (a hand waving):** sound libraries score a wave with a small, airy cloth whoosh. 0.17 s of noise through a band (700–3000 Hz down stroke, 900–3600 Hz up stroke) that sweeps up about 30% and back, sine-squared envelope, centred on the hand's fastest moment, one per stroke. Loudness follows the size of the wave, so a lazy wave is silent. Light (RMS about 0.05).
+- **"Hmm" (a person giving up, disappointed):** a closed-mouth hum, 0.62 s, after a 70 ms breathy "h". Additive: harmonics of a pitch lifting from 168 to about 178 Hz, then falling to about 116 Hz, weighted by a nasal murmur (strong peak at 250 Hz, weak ones at 1000 and 2200 Hz), low-passed at 1.8 kHz. The loudest sound (RMS about 0.32). This additive formant voice (`voice()` in `audio.py`) is the base for any short wordless vocal sound.
+- **Tik (her eye snapping front):** 40 ms: a 2.9 kHz sine decaying at 180/s plus a click high-passed at 3 kHz.
+- **Tail swishes:** 0.13 s rustles of 1.2–5.5 kHz noise, one per half wag.
+- **Also used:** the tippy taps, the head-bump "fmp" (her face meeting the wall) and a 0.18 s feather ruffle (1.5–6 kHz) for a startle. Mix: the "Hmm" loudest, then the taps, then the swishes and tiks; 0.3 s fade-in, 0.8 s fade-out, final peak 0.89.
+
+**Rendering without Python Playwright** (cloud sessions): `anim12/dump.py` writes each frame's SVG and caption opacity to a JSON-lines file, and `anim12/film.js` renders it with Node Playwright and pipes the JPEGs into ffmpeg. The same split works for any animation.
 
 ## Re-staging an animation in a redrawn scene
 
