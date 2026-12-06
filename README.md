@@ -37,7 +37,7 @@ This repo holds everything behind the series: the `cockatiel-series` skill (styl
 
 - **Series canvas:** https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd ("Tiny Bird"), the working canvas with every draft and sheet
 - **Showcase canvas:** https://claude.ai/artifact/WPHE1v9Af1XUcwQsLEcZHc ("Tiny Bird Showcase"), finished work only, for sharing. In a local clone, open [`showcase.html`](showcase.html) for the same layout offline.
-- **History:** bundle made November 27, 2026; family characters added November 28; the older brother, image #9 and its animation added November 29; image #10 added December 1; moved to GitHub December 2, 2026; image #11 added December 4; image #12 and its animation added December 5.
+- **History:** bundle made November 27, 2026; family characters added November 28; the older brother, image #9 and its animation added November 29; image #10 added December 1; moved to GitHub December 2, 2026; image #11 added December 4; image #12 and its animation added December 5; the logo corrected (tail behind the perch) December 6.
 
 ## How this repo is updated
 
@@ -59,7 +59,7 @@ The full steps are in "GitHub repo" in [`skill/SKILL.md`](skill/SKILL.md).
 | `animation/` | "Snack burglar", "Chief inspector", "Mighty dreams", "Mighty dreams (revisited)", "Fluff factory", "Senior reviewer", "Total bliss", "Big heart", "Pure dinosaur", "Kitchen timer", "Clean freak" and "Stealth master", each as an MP4 with sound, a silent MP4 and an `-animation.md` description. |
 | `images/family-lineup/` | The approved character lineup as a PNG (3840 × 2160) and an SVG (1920 × 1080, fonts embedded): the man, the mother, the older brother, the girl with the bird, the sister and the boy, to scale. It's a character sheet, not a canonical image. |
 | `images/title-card/` | The series title card, "Tiny bird. Whole flock." (SVG 2400 × 800 with outlined text, PNG 4800 × 1600 and 2400 × 800, `.md`): a web header with the logo and all six people peeking up at the bird. |
-| `images/logo/` | The series logo (SVG, transparent PNG, `.md`): "Tiny / Bird" and the bird on a forked branch perch, on a sand sign shaped like a cage. |
+| `images/logo/` | The series logo (SVG, transparent PNG, `.md`): "Tiny / Bird" and the bird on a forked branch perch (her tail passes behind it), on a sand sign shaped like a cage. |
 | `images/social-preview/` | The repository's GitHub social preview (PNG 1280 × 640, SVG, `.md`): the logo hanging by its cord on the light day wall. Upload the PNG in the repo's Settings → General → Social preview. |
 | `images/variants/` | Example outfit sheets (PNG, 1920 × 1080): four looks each for the man, the mother, the older brother, the girl, the sister and the boy, and four accessory moods for the bird. They're examples, not a closed list. |
 | `showcase.html` | A standalone, offline copy of the showcase that opens from a local clone by double-clicking (no server or build step). It uses the repo's own PNGs and MP4s by relative path. Written by `scripts/showcase/local.py`. |

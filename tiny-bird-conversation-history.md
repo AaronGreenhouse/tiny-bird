@@ -37,6 +37,7 @@ It also includes the earlier "Tiny Bird: Images 1–6" chat, where images #1 to 
 - Local showcase page (Dec 4)
 - Image #12: Stealth master (the "Hiding in plain sight" idea) (Dec 4–5)
 - Idea #9: Chores (Dec 6)
+- Fix the logo's tail and perch (Dec 6)
 - Project chat (Nov 27 – Dec 6)
 
 ## Images 1–6: the "Tiny Bird: Images 1–6" chat (Nov 25–27)
@@ -4104,6 +4105,34 @@ The skill now has room for only one or two more ideas. When it fills up, I'd sug
 
 "Chores" is saved as idea #9 in the skill. The README, the skill copy and this conversation are in [PR 11](https://github.com/AaronGreenhouse/tiny-bird/pull/11) for you to merge. After that, add the updated `README.md`, `skill/SKILL.md` and `tiny-bird-conversation-history.md` to the project.
 
+## Fix the logo's tail and perch (Dec 6)
+
+**Aaron** · 2026-12-06 22:35 UTC
+
+The bird's tail should go behind stick perch.  The logo needs to be corrected, and all uses of it need to be updated.
+
+_Files delivered in this thread: `images/logo/tiny-bird-logo.svg`, `tiny-bird-logo.png`, `tiny-bird-logo.md`, `images/title-card/tiny-bird-whole-flock.svg`, `tiny-bird-whole-flock.png`, `tiny-bird-whole-flock-2400.png`, `images/social-preview/tiny-bird-social-preview.svg`, `tiny-bird-social-preview.png`, `images/kitchen-timer/tiny-bird-kitchen-timer.png`, `tiny-bird-kitchen-timer.svg`, `animation/tiny-bird-kitchen-timer.mp4`, `tiny-bird-kitchen-timer-silent.mp4`, `scripts/logo/logo5.py`, `scripts/logo/birdparts.py`, `scripts/gen10/logo_inner.svg`, `scripts/showcase/build.py`, `canvas/Logo.dc.html`, `canvas/TitleCard.dc.html`, `canvas/WhereDidYouGo.dc.html`, `showcase/Main.dc.html`, `showcase/KitchenTimer.dc.html`, `showcase/KitchenTimerAnimation.dc.html`, `README.md`, `skill/SKILL.md`, `tiny-bird-conversation-history.md`, `tiny-bird-logo-tail-fix-draft.png`_
+
+**Claude** · 2026-12-06 22:35 UTC
+
+Fixing the tail and perch layering in the logo first, then I'll find every place it's used.
+
+**Claude** · 2026-12-06 22:37 UTC
+
+Here's the corrected logo for you to check before I roll it out: her two tail feathers now pass behind the branch, while her feet still grip the top of it. Nothing else in the logo has changed.
+
+If it looks right, I'll update everything that uses it: the logo files, the title card, the GitHub social preview, both canvases, "Kitchen timer" (the logo mugs) and its animation, the README, the skill and the repo. I'm preparing those renders now, but I won't replace anything until you say yes.
+
+**Aaron** · 2026-12-06 22:41 UTC
+
+Yes.  Fixed.  Thank you
+
+**Claude** · 2026-12-06 22:41 UTC
+
+Great. I'm replacing the files and updating both canvases now, then I'll open the pull request.
+
+*[2026-12-06 22:42 UTC] Claude proposed a skill update (cockatiel-series): the "Series logo" section notes the tail fix and points to the list of the logo's uses in `tiny-bird-logo.md`.*
+
 ## Project chat (Nov 27 – Dec 6)
 
 _The project's main conversation, where Aaron asked for each piece of work and Claude (as the project coordinator) started the threads above and summarized results. Messages that only announce a new thread are left out._
@@ -4655,3 +4684,31 @@ I wrote up Chores as idea #9 in the series guide. It's ready for you to save fro
 **Claude** · 2026-12-06 22:17 UTC
 
 The review card for Chores is showing now. Note that the style guide only has room for one or two more ideas, so after that I'd move the ideas list into its own file.
+
+**Claude** · 2026-12-06 22:20 UTC
+
+Chores is now saved as idea #9, and [PR 11](https://github.com/AaronGreenhouse/tiny-bird/pull/11) is ready for you to merge. Once it's in, please add the updated README.md, skill/SKILL.md and tiny-bird-conversation-history.md to this project.
+
+**Aaron** · 2026-12-06 22:29 UTC
+
+New task.  Let's create a "Happy Hanuakah" promo image featuring the bird.  This isn't a cartoon image, but just a fun image.  It shouldn't have tag line or title.  It should feature the tiny bird logo, either standalone, or integrated into the scene somehow.  I give you complete creative control at first.
+
+**Claude** · 2026-12-06 22:29 UTC
+
+I'll start on a Happy Hanukkah promo image with the bird and the logo.
+
+**Claude** · 2026-12-06 22:34 UTC
+
+The Hanukkah promo is on hold. What's wrong with the logo? Once you tell me, I'll start a separate thread to fix it.
+
+**Aaron** · 2026-12-06 22:35 UTC
+
+The bird's tail should go behind stick perch.  The logo needs to be corrected, and all uses of it need to be updated.
+
+**Claude** · 2026-12-06 22:35 UTC
+
+I'll fix the logo so the tail sits behind the perch, then update everywhere it's used.
+
+**Claude** · 2026-12-06 22:37 UTC
+
+The corrected logo is ready for you to check. Her tail feathers now pass behind the branch and her feet still grip the top of it. Once you approve it, I'll update every place the logo is used, including the title card, the social preview, the canvases and Kitchen timer.
