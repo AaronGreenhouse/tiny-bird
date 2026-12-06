@@ -36,7 +36,8 @@ It also includes the earlier "Tiny Bird: Images 1–6" chat, where images #1 to 
 - Idea #9: Geese (the sunroom) (Dec 4)
 - Local showcase page (Dec 4)
 - Image #12: Stealth master (the "Hiding in plain sight" idea) (Dec 4–5)
-- Project chat (Nov 27 – Dec 4)
+- Idea #9: Chores (Dec 6)
+- Project chat (Nov 27 – Dec 6)
 
 ## Images 1–6: the "Tiny Bird: Images 1–6" chat (Nov 25–27)
 
@@ -4071,7 +4072,39 @@ Good.  finalize it.
 
 Finalizing now. First I'll save the final videos and write the description, then update the files, skill and repo.
 
-## Project chat (Nov 27 – Dec 4)
+## Idea #9: Chores (Dec 6)
+
+**Aaron** · 2026-12-06 22:16 UTC
+
+New idea for tiny bird: Chores -- bird sits on man's shoulder while he cleans.  To be determined: What exactly is the chore?  Options include, dishes, vacuuming, laundry, and other home activities.  Potential issue with the art: because the bird is scaled larger than life size, sitting on the shoulder might be awkward.
+
+_Files delivered in this thread: `README.md`, `skill/SKILL.md`, `tiny-bird-conversation-history.md`, and [pull request #11](https://github.com/AaronGreenhouse/tiny-bird/pull/11)_
+
+**Claude** · 2026-12-06 22:17 UTC
+
+I've written up "Chores" as idea #9 in the skill. It's on the review card for you to save.
+
+It keeps both of your open questions: which chore it'll be, and whether a bird drawn twice life size looks awkward on a shoulder. I also added a few brief suggestions:
+
+- **Which chore:** dishes is the simplest. The kitchen already exists, and with the man standing side-on at the counter the shoulder perch is easy to show. Vacuuming would make the best animation, because she could scream back at the vacuum like she does at the geese. Laundry works if you want a sock-stealing gag.
+- **Scale:** she could sit upright with her body tucked just behind his neck and her tail down his back, so she isn't towering next to his face. The picture could also be cropped from the waist up. Shrinking her a little only for shoulder scenes is an option if you agree. Whatever works here can be reused for "Love hurts," which also puts her on a shoulder.
+- **A possible headline:** "Tiny bird. Shift supervisor."
+
+I haven't made the image. Once you've saved the card, I'll add this conversation to the history file and open the PR.
+
+*[2026-12-06 22:17 UTC] Claude proposed a skill update (cockatiel-series): idea #9, "Chores", added to "Ideas for future images". (A first, longer version was refused for pushing the skill over its 48 KB cap; this shorter one was shown and saved.)*
+
+**Claude** · 2026-12-06 22:17 UTC
+
+The first card didn't actually appear, so I've posted it again. The skill was close to its size limit, so I shortened the "Chores" entry, but it still has the same points: the two open questions, the chore suggestions, the scale workarounds and the "Shift supervisor" headline.
+
+The skill now has room for only one or two more ideas. When it fills up, I'd suggest moving the ideas list into its own reference file.
+
+**Claude** · 2026-12-06 22:20 UTC
+
+"Chores" is saved as idea #9 in the skill. The README, the skill copy and this conversation are in [PR 11](https://github.com/AaronGreenhouse/tiny-bird/pull/11) for you to merge. After that, add the updated `README.md`, `skill/SKILL.md` and `tiny-bird-conversation-history.md` to the project.
+
+## Project chat (Nov 27 – Dec 6)
 
 _The project's main conversation, where Aaron asked for each piece of work and Claude (as the project coordinator) started the threads above and summarized results. Messages that only announce a new thread are left out._
 
@@ -4602,3 +4635,23 @@ The first draft of "Hiding in plain sight" is on the [Tiny Bird canvas](https://
 The bird has escaped her open cage and stands with her face pressed to the girl's bedroom wall, sure she's invisible. The girl watches with a small smile and plays along.
 
 This is the first time the series shows the bird from behind, so please look at that view closely. If you approve it, it becomes the reference drawing. Tell me what to change, or say it's final and I'll make it canonical.
+
+**Aaron** · 2026-12-05 00:55 UTC
+
+Please check that all the project files are up to date
+
+**Claude** · 2026-12-05 00:56 UTC
+
+Everything is up to date. The project files match the merged repo, including PRs 9 and 10. The only difference is the GitHub social preview PNG and SVG. They are two exports of the same image and look identical, so there's nothing to fix.
+
+**Aaron** · 2026-12-06 22:16 UTC
+
+New idea for tiny bird: Chores -- bird sits on man's shoulder while he cleans.  To be determined: What exactly is the chore?  Options include, dishes, vacuuming, laundry, and other home activities.  Potential issue with the art: because the bird is scaled larger than life size, sitting on the shoulder might be awkward.
+
+**Claude** · 2026-12-06 22:17 UTC
+
+I wrote up Chores as idea #9 in the series guide. It's ready for you to save from the review card in the thread. I suggested dishes as the simplest scene, vacuuming as the best one to animate, and a tucked-behind-the-neck pose to deal with her size.
+
+**Claude** · 2026-12-06 22:17 UTC
+
+The review card for Chores is showing now. Note that the style guide only has room for one or two more ideas, so after that I'd move the ideas list into its own file.
