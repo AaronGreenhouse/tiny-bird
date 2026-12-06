@@ -9,7 +9,7 @@ items=[("MightyDreams","Mighty dreams.","796d587bbb54c572fa866056fd3d9bb5","78f7
 ("ChiefInspector","Chief inspector.","48c898994df67fe06d9cbd0da6fc3de6","ba8c6b5bf93acd7d83795c7b3297f1d6","8 s","inspecting the man's manuscript, a torn corner in her beak"),
 ("MightyDreamsRevisited","Mighty dreams. (revisited)","4a3d950bf8c304268759645852464a75","60217ba147051dfdb38cd341e5a68e5e","9 s","asleep on the office chair, dreaming she is a bald eagle"),
 ("FluffFactory","Fluff factory.","d283a4c4940f0917859eff4b882a2454","bd39bda63880b61f7b2af6e8a9d2b68a","9.8 s","molting, sneezing in a cloud of tiny feathers"),
-("KitchenTimer","Kitchen timer.","42aff6ba069f9e02242c4196e90abbdb","0722d52dbde4d33428f3adb80e58cd6b","9.8 s","shrieking for the girl after four seconds alone at breakfast"),
+("KitchenTimer","Kitchen timer.","52df4a02deadd813139c248e4b76fc80","d5e2958eaea7307f0737ea7aaf08dba7","9.8 s","shrieking for the girl after four seconds alone at breakfast"),
 ("CleanFreak","Clean freak.","60051ccdbe0c842d21faec542702bd1a","ca633a700663039bd2454dd961d45340","9.6 s","spotless and proud after wiping her saucy beak all over the kitchen table"),
 ("StealthMaster","Stealth master.","54a25a57ea387e89c62d9223c95054a3","65d420b45df6897dce3b72aead1840e3","9 s","dressed as a ninja, face pressed to the wall, pretending not to see the boy waving at her")]
 def page(title,w,h,body):
@@ -45,7 +45,7 @@ return {{}};
 boards={};order=[]
 W=4800;H=1600
 open(R+'Main.dc.html','w').write(page("Tiny bird. Whole flock.",W,H,
- '<img src="/_blob/204b24365225d4d4be6c7d02e45bf11f" alt="Tiny bird. Whole flock. The series title card: the Tiny Bird logo with the cockatiel on her branch perch, and all six family members peeking up at her." style="display: block; width: 4800px; height: 1600px">'))
+ '<img src="/_blob/6f01016dd1e17d50b12cdebaa80b4933" alt="Tiny bird. Whole flock. The series title card: the Tiny Bird logo with the cockatiel on her branch perch, and all six family members peeking up at her." style="display: block; width: 4800px; height: 1600px">'))
 GW=3*2240+2*400
 boards['Main.dc.html']=dict(x=(GW-W)//2,y=0,w=W,h=H,title="Tiny bird. Whole flock. (title card)");order.append('Main.dc.html')
 for i,(k,hl,png,mp4,dur,desc) in enumerate(items):

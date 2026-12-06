@@ -266,7 +266,7 @@ These finished images define the series. Each image is titled by its large headl
 
 ## Series logo
 
-The approved series logo (November 29, 2026) is in `images/logo/` in the project files (`tiny-bird-logo.svg`, `.png`, `.md`) and on the canvas as "Tiny bird. Logo.". Use it as-is wherever the series needs a mark, and build the title card and other branding from it. Don't redraw it: regenerate it with `scripts/logo/final.py`, and read `tiny-bird-logo.md` for the full spec.
+The approved series logo (November 29, 2026; tail moved behind the perch December 6) is in `images/logo/` in the project files (`tiny-bird-logo.svg`, `.png`, `.md`) and on the canvas as "Tiny bird. Logo.". Use it as-is wherever the series needs a mark, and build the title card and other branding from it. Don't redraw it: regenerate it with `scripts/logo/final.py`, and read `tiny-bird-logo.md` for the full spec and the uses to update if it changes.
 
 In short: "Tiny" (terracotta) over "Bird" (slate blue) and the awake bird on a forked branch perch, on a sand sign shaped like a cage.
 

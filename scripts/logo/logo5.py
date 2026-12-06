@@ -1,9 +1,9 @@
-# Take five: "Tiny / Bird" in a square, bird beside it, on a wavy forked branch perch bolted to the border (plain, faint cage bars, or arched top).
+# Take five (final since Nov 29; tail moved behind the perch Dec 6): "Tiny / Bird" in a square, bird beside it, on a wavy forked branch perch bolted to the border (plain, faint cage bars, or arched top).
 import os
 import sys, math
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from outline import text_path
-from birdparts import CREST, BIRD
+from birdparts import CREST, BIRD, TAIL, BODY
 TR=-0.03; TW, BW = 1.981, 1.855
 
 def catmull(pts, n=12):
@@ -71,6 +71,9 @@ def logo(X,Y,S,bg,c1,c2,line,uid,style='plain',faint='#dcc195'):
     def cut_end(cx,cy,w,ang):
         o.append(f'<ellipse cx="{f(cx)}" cy="{f(cy)}" rx="{f(w*0.24)}" ry="{f(w/2)}" transform="rotate({ang:.1f} {f(cx)} {f(cy)})" fill="{CUT}"/>')
         o.append(f'<ellipse cx="{f(cx)}" cy="{f(cy)}" rx="{f(w*0.11)}" ry="{f(w/4)}" transform="rotate({ang:.1f} {f(cx)} {f(cy)})" fill="none" stroke="{RING}" stroke-width="{f(max(1,0.005*S))}"/>')
+    # her tail goes BEHIND the perch: draw it before any wood (the rest of her is drawn last)
+    btf=f'translate({f(bx)} {f(yb+0.022*S)}) scale({-k:.4f} {k:.4f}) translate(-394 -910)'
+    o.append(f'<g transform="{btf}">{TAIL}</g>')
     # side branch of the fork: grows out of the main branch's top and curves up and to the right, tapering
     ft=ytop_at(top,fork)
     B=(fork-0.02*S, ft+0.04*S); C=(fork+0.09*S, ft-0.02*S); E=(fork+0.17*S, ft-0.17*S)
@@ -116,7 +119,7 @@ def logo(X,Y,S,bg,c1,c2,line,uid,style='plain',faint='#dcc195'):
     o.append(f'<path d="M {f(wn)} {f(cy-0.02*S)} L {f(wn-0.025*S)} {f(cy-0.075*S)} L {f(wn+0.01*S)} {f(cy-0.075*S)} L {f(wn+0.025*S)} {f(cy-0.02*S)} Z M {f(wn)} {f(cy+0.02*S)} L {f(wn-0.025*S)} {f(cy+0.075*S)} L {f(wn+0.01*S)} {f(cy+0.075*S)} L {f(wn+0.025*S)} {f(cy+0.02*S)} Z" fill="#b0b6be"/>')
     o.append(f'<rect x="{f(wn-0.008*S)}" y="{f(cy-0.03*S)}" width="{f(0.04*S)}" height="{f(0.06*S)}" rx="{f(0.008*S)}" fill="#c3c8cf"/>')
     # the bird, feet on the branch
-    o.append(f'<g transform="translate({f(bx)} {f(yb+0.022*S)}) scale({-k:.4f} {k:.4f}) translate(-394 -910)">{BIRD}</g>')
+    o.append(f'<g transform="{btf}">{BODY}</g>')
     return '\n'.join(o)
 
 if __name__=='__main__':
