@@ -196,6 +196,13 @@
    "h": 1080,
    "title": "Tiny bird. Stealth master. (animation, 9 s)",
    "is_interactive": true
+  },
+  "PromoHappyHanukkah.dc.html": {
+   "x": 0,
+   "y": 8020,
+   "w": 1080,
+   "h": 1080,
+   "title": "Tiny bird. Happy Hanukkah. (promo)"
   }
  },
  "order": [
@@ -223,8 +230,17 @@
   "CleanFreak.dc.html",
   "CleanFreakAnimation.dc.html",
   "StealthMaster.dc.html",
-  "StealthMasterAnimation.dc.html"
+  "StealthMasterAnimation.dc.html",
+  "PromoHappyHanukkah.dc.html"
  ],
- "notes": {},
+ "notes": {
+  "promos": {
+   "x": 0,
+   "y": 7720,
+   "text": "Promos",
+   "kind": "title1",
+   "maxW": 7520
+  }
+ },
  "designSystems": []
 }
