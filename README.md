@@ -37,7 +37,7 @@ This repo holds everything behind the series: the `cockatiel-series` skill (styl
 
 - **Series canvas:** https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd ("Tiny Bird"), the working canvas with every draft and sheet
 - **Showcase canvas:** https://claude.ai/artifact/WPHE1v9Af1XUcwQsLEcZHc ("Tiny Bird Showcase"), finished work only, for sharing. In a local clone, open [`showcase.html`](showcase.html) for the same layout offline.
-- **History:** bundle made November 27, 2026; family characters added November 28; the older brother, image #9 and its animation added November 29; image #10 added December 1; moved to GitHub December 2, 2026; image #11 added December 4; image #12 and its animation added December 5; the logo corrected (tail behind the perch) December 6.
+- **History:** bundle made November 27, 2026; family characters added November 28; the older brother, image #9 and its animation added November 29; image #10 added December 1; moved to GitHub December 2, 2026; image #11 added December 4; image #12 and its animation added December 5; the logo corrected (tail behind the perch) December 6; the first promo, "Happy Hanukkah", added December 7.
 
 ## How this repo is updated
 
@@ -54,13 +54,14 @@ The full steps are in "GitHub repo" in [`skill/SKILL.md`](skill/SKILL.md).
 | Folder | Contents |
 |---|---|
 | `skill/SKILL.md` | A copy of the `cockatiel-series` skill. The live skill in your account is the master. This copy is a backup and a reference. |
-| `skill/reference/` | The skill's reference files, which the skill reads from here: `drawings.md` (SVG code for the bird, the girl, the man, the mother, the older brother, the sister, the boy and the computer), `settings.md` (home office, girl's room, kitchen, upstairs landing, any room), `canonical-images.md` and `animation.md`. These files are the only copy of that material, so keep them in this project. |
+| `skill/reference/` | The skill's reference files, which the skill reads from here: `drawings.md` (SVG code for the bird, the girl, the man, the mother, the older brother, the sister, the boy and the computer), `settings.md` (home office, girl's room, kitchen, upstairs landing, any room), `canonical-images.md`, `animation.md` and `ideas.md` (the ideas for future images). These files are the only copy of that material, so keep them in this project. |
 | `images/<title>/` | Each canonical image as a PNG (2160 × 2160), an SVG (fonts embedded) and an `.md` description of how it was made and refined. |
 | `animation/` | "Snack burglar", "Chief inspector", "Mighty dreams", "Mighty dreams (revisited)", "Fluff factory", "Senior reviewer", "Total bliss", "Big heart", "Pure dinosaur", "Kitchen timer", "Clean freak" and "Stealth master", each as an MP4 with sound, a silent MP4 and an `-animation.md` description. |
 | `images/family-lineup/` | The approved character lineup as a PNG (3840 × 2160) and an SVG (1920 × 1080, fonts embedded): the man, the mother, the older brother, the girl with the bird, the sister and the boy, to scale. It's a character sheet, not a canonical image. |
 | `images/title-card/` | The series title card, "Tiny bird. Whole flock." (SVG 2400 × 800 with outlined text, PNG 4800 × 1600 and 2400 × 800, `.md`): a web header with the logo and all six people peeking up at the bird. |
 | `images/logo/` | The series logo (SVG, transparent PNG, `.md`): "Tiny / Bird" and the bird on a forked branch perch (her tail passes behind it), on a sand sign shaped like a cage. |
 | `images/social-preview/` | The repository's GitHub social preview (PNG 1280 × 640, SVG, `.md`): the logo hanging by its cord on the light day wall. Upload the PNG in the repo's Settings → General → Social preview. |
+| `promos/<title>/` | Promos: seasonal or promotional images featuring the bird and the logo, kept apart from the numbered canonical images. Each has a PNG (2160 × 2160), an SVG (fonts embedded) and an `.md` description. No caption in the series format and no animation. So far: "Happy Hanukkah". |
 | `images/variants/` | Example outfit sheets (PNG, 1920 × 1080): four looks each for the man, the mother, the older brother, the girl, the sister and the boy, and four accessory moods for the bird. They're examples, not a closed list. |
 | `showcase.html` | A standalone, offline copy of the showcase that opens from a local clone by double-clicking (no server or build step). It uses the repo's own PNGs and MP4s by relative path. Written by `scripts/showcase/local.py`. |
 | `showcase/` | The source of the Tiny Bird Showcase canvas (`canvas.json` and 25 `*.dc.html` artboards): the title card on top, then the twelve animated canonical images in a grid three pairs wide, each with its animation (with sound) beside it. |
@@ -105,6 +106,14 @@ The full steps are in "GitHub repo" in [`skill/SKILL.md`](skill/SKILL.md).
 
 **Title card:** "Tiny bird. Whole flock. (title card)", 2400 × 800, in the canvas's fourth row. Files in `images/title-card/`. Source: `canvas/TitleCard.dc.html`, made by `scripts/titlecard/tc.py`.
 
+## Promos
+
+Promos are fun, standalone images for an occasion (a holiday, an announcement) that feature the bird and the series logo. They're part of the catalog but sit in their own section, apart from the numbered canonical images: they have no "Tiny bird. X Y." headline or subline (only a short greeting, if any), and no animation. On the canvas they're in the "Promos" row below the title card.
+
+| Promo | Setting | Files | Made from |
+|---|---|---|---|
+| Tiny bird. Happy Hanukkah. | Night window, menorah on the sill; she daydreams of the Maccabees | `promos/happy-hanukkah/` | `scripts/promo-hanukkah/scene.py` |
+
 ## The scripts
 
 The scripts were written in Claude's cloud workspace and use absolute paths under `/home/claude/`. To use them again in a new chat:
@@ -145,6 +154,7 @@ How each one runs:
 - **Logo:** `python3 logo/final.py out.svg 400` writes the logo's SVG elements (S = 400, the side of the square holding "Tiny / Bird"). Wrap them in `<svg viewBox="10 34 910 748">`, or render a transparent PNG with `python3 logo/shot_t.py out.svg out.png 910 748 2.3736 "10 34 910 748"` (2160 wide). `logo/logo5.py` draws the sign (`logo(X, Y, S, ..., style='arch')`; `plain` and `faint` are the rejected border options), `logo/outline.py` converts text to Space Grotesk outlines (needs `fonttools`, `brotli` and `uharfbuzz`, and reads `sg700.woff2` from `/home/claude/export/`), and `logo/birdparts.py` is the bird.
 - **Title card:** `PS=1.45 FY=1570 EX=150 MX=410 WX=665 GX=1815 SX=2055 BX=2285 python3 titlecard/tc.py` (also in `titlecard/settings.txt`) writes `titlecard/card.svg`, the inner elements of a 2400 × 800 SVG. It imports `logo()` from `logo/logo5.py` and `person()` from `lineup/scene.py`, so run `restore.sh` first. Render it with `python3 logo/shot_t.py titlecard/card.svg out.png 2400 800 2`.
 - **Social preview:** `python3 social/social.py <path>/images/logo/tiny-bird-logo.svg out.svg`, then `node social/render.js out.svg out.png` (1280 × 640). It places the final logo, unchanged, on the day wall #dfe6ee, hanging by a cord as on the title card.
+- **Happy Hanukkah promo:** `python3 promo-hanukkah/scene.py`, then `cd promo-hanukkah && node render.js out.png 2` (2160 × 2160) and `python3 promo-hanukkah/export_svg.py out.svg`. The defaults reproduce the final image. It reads the final logo straight from `images/logo/tiny-bird-logo.svg` in the project files (set `LOGO` to point elsewhere). `bird(dream, tilt)` draws her as a Maccabee. `promo-hanukkah/build.py <path>/PromoHanukkah.dc.html` writes the canvas artboard.
 - **Mighty dreams animation:** `scripts/anim1/` (restored to `/home/claude/anim1`). It is self-contained: `still_inner.svg` is the still's artwork from `Main.dc.html`. Run `python3 anim1/page.py` once. `python3 anim1/film.py keys 3.7 5.35` draws check frames, `python3 anim1/film.py full video.mp4` renders the video, and `python3 anim1/audio.py` makes `sfx.wav`. Mux with the ffmpeg line below.
 - **Senior reviewer animation:** `scripts/anim2/` (restored to `/home/claude/anim2`). It is self-contained: run `python3 anim2/page.py` once (it cuts the still out of `canvas/ReviewerDay.dc.html`, restored to `/home/claude/canvas/project/`). `python3 anim2/film.py keys 2.3 4.45 4.98` draws check frames, `python3 anim2/film.py full video.mp4` renders the video, and `python3 anim2/audio.py` makes `sfx.wav`. Mux with the ffmpeg line below. With no settings, `ascene.build({})` reproduces the still.
 - **Total bliss animation:** `scripts/anim3/` (restored to `/home/claude/anim3`). It reuses the still's own script, so restore `gen3` too and run `python3 gen3/scritch.py` and `python3 gen3/render.py /tmp/x.png` once (for `gen3/page.html`), then `python3 anim3/page.py` once. `python3 anim3/check.py` confirms the animated scene reproduces the still (0 pixels different). `python3 anim3/film.py keys 1.2 3.8 4.55 6.3 8.9` draws check frames, `python3 anim3/film.py full video.mp4` renders the video, and `python3 anim3/audio.py` makes `sfx.wav`. Mux with the ffmpeg line below.

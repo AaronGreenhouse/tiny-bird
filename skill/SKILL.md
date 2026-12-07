@@ -9,7 +9,7 @@ The series is titled **"Tiny bird"**. Use that name for the series (canvas title
 
 ## Reference files (read them; they are part of this guide)
 
-This guide is split into this file plus four reference files kept in the Tiny Bird project files, in `tiny-bird-project/skill/reference/` (in a cloud session, usually `/mnt/project-files/tiny-bird-project/skill/reference/`). They hold the bulky material: drawing code and full records. Treat them with the same authority as this file.
+This guide is split into this file plus five reference files kept in the Tiny Bird project files, in `tiny-bird-project/skill/reference/` (in a cloud session, usually `/mnt/project-files/tiny-bird-project/skill/reference/`). They hold the bulky material: drawing code and full records. Treat them with the same authority as this file.
 
 | File | What it holds | Read it when |
 |---|---|---|
@@ -17,6 +17,7 @@ This guide is split into this file plus four reference files kept in the Tiny Bi
 | `settings.md` | Full detail of each setting: home office (day and night), the girl's room, the kitchen, any room. | Before drawing a scene in one of those settings. |
 | `canonical-images.md` | The full record of each canonical image: story, caption, exact transforms, room. | Before reworking, animating or following up an image, and to check a new image doesn't contradict one. |
 | `animation.md` | Format, storyboard shape, motion, rendering and the approved sound recipes. | Before planning or rendering an animation. |
+| `ideas.md` | The ideas for future images. | When the person asks for the next image or for ideas. |
 
 If the reference folder can't be found (for example in a chat outside the project), say so and ask the person to add the Tiny Bird bundle; don't improvise the drawings from memory. The bundle's `README.md` explains the scripts and `restore.sh`.
 
@@ -90,6 +91,7 @@ It's fine, and encouraged, to give her small accessories or bits of clothing tha
 - **Rainy:** a tiny raincoat, or an umbrella held in one foot.
 - **Fancy:** a bow tie.
 - **Sneaky or thieving:** a black burglar's domino mask across her eye, with an eyehole so the eye still reads and two little ties fluttering behind her head (canonical image #6).
+- **Heroic (the Maccabees):** a small bronze helmet (#d9b25c, brim #a8823e) with her crest poking through the top, and a terracotta cape (#b5694e) behind her wing (Happy Hanukkah promo).
 - **Stealthy or hiding:** a ninja outfit (canonical image #12): a dark hood with an eye slit showing her white face and eye, crest through the top, a mask over her beak and two long ties behind; a dark wrap top, a red sash UNDER her wing, dark foot wraps. Wing, wing patch and tail stay uncovered. No weapons or throwing stars.
 
 Approved examples are drawn on the bird's "Four moods" sheet on the canvas (`scripts/lineup/variants.py`): reading glasses with a book, a bobble hat with a striped scarf, a party hat with confetti, and a red bow tie. They're examples, not a closed list.
@@ -276,6 +278,18 @@ The approved title card (November 29, 2026), "Tiny bird. Whole flock.", is in `i
 
 In short: the logo hangs from a cord on the day wall while the family peeks up from below, all looking at the bird except the older brother, who turns away in headphones. Caption top-left: "Tiny bird. / Whole flock." If the family changes, update the subline's count.
 
+## Promos
+
+Promos are fun, standalone images for an occasion (a holiday, an announcement) that feature the bird and the logo. They're part of the catalog, in a section of their own, apart from the numbered canonical images.
+
+- No "Tiny bird. X Y." headline or subline. A short greeting is fine (for example "Happy Hanukkah", Space Grotesk 700, centred).
+- Feature the logo unchanged (`images/logo/tiny-bird-logo.svg`), standalone or in the scene (for example hanging from its cord), with clear space all round; its edges must not line up with frames or other edges.
+- Avoid clichéd holiday clutter (piles of props, snow that has nothing to do with it): Aaron found it tacky. Tie the picture to the occasion's real story, for example through a daydream, and dress her to match it.
+- No animation unless asked. Not on the showcase canvas unless asked.
+- Files: `promos/<title>/` (PNG 2160 × 2160, SVG, `.md`), scripts in `scripts/promo-<title>/`, the README's "Promos" section. On the Tiny Bird canvas: the "Promos" row (`title1` note at y 4500, artboards from x 0, y 4800), titled "Tiny bird. (Greeting). (promo)".
+
+Made so far: **Happy Hanukkah** (Dec 7, 2026, `scripts/promo-hanukkah/`): a night window over a quiet street, the logo hanging in the top-left pane, a brass menorah with all nine candles lit on the sill, and her beside it in a bronze helmet and cape, daydreaming she is a Maccabee with shield and raised hammer before the Temple and its lit seven-branched menorah.
+
 ## Showcase canvas
 
 "Tiny Bird Showcase" (https://claude.ai/artifact/WPHE1v9Af1XUcwQsLEcZHc, approved November 30, 2026) is a separate Design canvas that holds only finished work, for sharing the series with others. The working canvas, "Tiny Bird", stays the place for drafts.
@@ -287,18 +301,7 @@ In short: the logo hangs from a cord on the day wall while the family peeks up f
 
 ## Ideas for future images
 
-Scenarios the person wants to make later, drawn from the real bird's habits. They aren't made yet, so nothing here is canonical. When the person asks for the next image or for ideas, start from this list and offer these first. Once one is made and approved, move it to "Canonical images".
-
-1. **Head perch.** She loves to sit on people's heads. She perches proudly on top of someone's head (the girl's or the man's) as if it were the best lookout in the house, while they carry on with their day. Possible touches: her feet nestled in the man's spiky hair or the girl's blonde waves, the person glancing upward, a crown-like pose.
-2. **Sink sprint (best as an animation).** In the bathroom, she runs laps around the edge of the sink, fast and impatient, demanding water. When someone finally turns on the faucet and lifts her to it, she takes one tiny sip and flies off. Story beats: frantic tippy-tap laps (speeding up), the hand turning the tap and a thin stream of water, her lifted to it, one small sip (a tiny "plip" sound), a beat of stillness, then a flap and she's gone, leaving the person holding nothing next to the running tap. This needs a new setting, the bathroom (a sink, faucet, mirror and tiles in the same flat style); add it to `settings.md` once the person approves it.
-3. **Love hurts.** She grooms her people by nibbling on their neck: a real sign of affection and acceptance (she's preening them like a flock mate), but it can pinch. She's on someone's shoulder (the girl's or the man's), eyes closed in loving concentration, beak busy at their neck, with a small heart or two rising from her. The person is mid-wince but trying to smile: one eye squeezed shut, shoulder hunched up toward the nibble, a tiny jagged "ouch" mark near the spot. The joke is the clash between her pure devotion and their gritted-teeth smile. Suggested headline: "Tiny bird. Love hurts." Draw the wince as funny, never as real pain or injury: no blood, no marks on the skin. It also suits a short animation: contented nibbles, a sharper nibble with a flinch, then she nuzzles back in.
-
-4. **Forearm perch.** She likes to sit on the man's forearm while he types. Possible touches: the man at his desk in the home office, typing on as if a parrot on his arm were the most normal thing in the world, his arm a little awkward to keep her level, her watching the screen or the keys.
-5. **Beak grinding (cartoon).** When she's content and drowsy, she grinds her beak: a soft, rhythmic grinding sound real cockatiels make as they settle down to rest. Make it a cartoon (animation) showing her blissful contentment: eyes half closed or happily shut, feathers a little fluffed, lower beak working side to side, with the gentle grinding sound. Setting and characters to be decided with the person.
-6. **Random acts of violence.** Out of nowhere, in the middle of a calm moment, she delivers a sudden little attack: a nip, a lunge or a swipe at someone (or something) for no apparent reason, then goes straight back to looking sweet and innocent. The joke is the unprovoked surprise and her instant return to innocence. Keep it comic, never real pain or injury. Details (who, where, the caption) to be decided with the person.
-7. **Clearing the table.** She tosses pencils, pens and papers off the table for no reason, one by one, a real habit of hers. The joke still needs work: decide with the person what makes it land (for example a person's reaction, her calm satisfaction as each item drops, or one last item she pointedly pushes off while looking at them). Possibly a good animation.
-8. **Geese (the sunroom).** She sits on the sunroom window sill, looking out over the neighborhood. A V of geese flies past outside, honking, and she gets upset and screams back. She is always agitated by the geese: every flock sets her off. The gag isn't decided yet; work it out with the person (for example: she shrieks until they're gone, then fluffs up as if she drove them off; or one goose honks back and she takes it personally). The honking and her answering shriek suit an animation. Needs the new sunroom setting (see "Settings").
-9. **Chores.** She rides on the man's shoulder while he does housework, as if supervising. To decide with the person: which chore (dishes, vacuuming, laundry or another). Dishes reads simplest (kitchen setting plus a sink; he stands in profile, so the perch shows clearly); vacuuming suits an animation (she screams back at it, like the geese); laundry allows a sock-theft gag. Open art problem: at twice life size she may crowd his head. Try her upright, tucked behind his neck with her tail down his back, or a waist-up crop; shrink her only if the person agrees. Reuse the fix for #3. Possible headline: "Tiny bird. Shift supervisor."
+Scenarios the person wants to make later, drawn from the real bird's habits, are listed in `ideas.md` (reference files). None is canonical yet. When the person asks for the next image or for ideas, read that list and offer its ideas first. When one is made and approved, move it to "Canonical images" and take it off the list; add new ideas there.
 
 ## How to make a new image
 

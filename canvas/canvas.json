@@ -197,6 +197,13 @@
       "w": 1080,
       "x": 14760,
       "y": 0
+    },
+    "PromoHanukkah.dc.html": {
+      "h": 1080,
+      "title": "Tiny bird. Happy Hanukkah. (promo)",
+      "w": 1080,
+      "x": 0,
+      "y": 4800
     }
   },
   "createdOnFiles": {
@@ -207,7 +214,15 @@
   "launch": {
     "view": "canvas"
   },
-  "notes": {},
+  "notes": {
+    "promos": {
+      "x": 0,
+      "y": 4500,
+      "text": "Promos",
+      "kind": "title1",
+      "maxW": 2240
+    }
+  },
   "order": [
     "Main.dc.html",
     "ReviewerDay.dc.html",
@@ -236,7 +251,8 @@
     "LogoTakeFour.dc.html",
     "LogoTakeFive.dc.html",
     "Logo.dc.html",
-    "TitleCard.dc.html"
+    "TitleCard.dc.html",
+    "PromoHanukkah.dc.html"
   ],
   "pages": [],
   "title": "Tiny Bird"

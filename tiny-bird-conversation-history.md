@@ -38,7 +38,8 @@ It also includes the earlier "Tiny Bird: Images 1–6" chat, where images #1 to 
 - Image #12: Stealth master (the "Hiding in plain sight" idea) (Dec 4–5)
 - Idea #9: Chores (Dec 6)
 - Fix the logo's tail and perch (Dec 6)
-- Project chat (Nov 27 – Dec 6)
+- Promo: Happy Hanukkah (Dec 6–7)
+- Project chat (Nov 27 – Dec 7)
 
 ## Images 1–6: the "Tiny Bird: Images 1–6" chat (Nov 25–27)
 
@@ -4133,7 +4134,94 @@ Great. I'm replacing the files and updating both canvases now, then I'll open th
 
 *[2026-12-06 22:42 UTC] Claude proposed a skill update (cockatiel-series): the "Series logo" section notes the tail fix and points to the list of the logo's uses in `tiny-bird-logo.md`.*
 
-## Project chat (Nov 27 – Dec 6)
+## Promo: Happy Hanukkah (Dec 6–7)
+
+**Aaron** · 2026-12-06 22:29 UTC
+
+New task.  Let's create a "Happy Hanuakah" promo image featuring the bird.  This isn't a cartoon image, but just a fun image.  It shouldn't have tag line or title.  It should feature the tiny bird logo, either standalone, or integrated into the scene somehow.  I give you complete creative control at first.
+
+_Files delivered in this thread: `promos/happy-hanukkah/tiny-bird-happy-hanukkah.png`, `tiny-bird-happy-hanukkah.svg`, `tiny-bird-happy-hanukkah.md`, `scripts/promo-hanukkah/scene.py`, `scene_v1_snow.py`, `render.js`, `export_svg.py`, `build.py`, `canvas/PromoHanukkah.dc.html`, `canvas/canvas.json`, `restore.sh`, `README.md`, `skill/SKILL.md`, `skill/reference/ideas.md`, `tiny-bird-conversation-history.md`, drafts `tiny-bird-happy-hanukkah-draft.png` to `draft4.png`_
+
+**Claude** · 2026-12-06 22:29 UTC
+
+Reading the style guide and logo files, then drafting a first take on the Hanukkah promo.
+
+**Aaron** · 2026-12-06 22:31 UTC
+
+This promo should be part of the overall catalog, but should be in a separate section.
+
+**Claude** · 2026-12-06 22:31 UTC
+
+Got it. I'll give promos their own section in the catalog (canvas row and bundle folder), separate from the canonical images.
+
+**Claude** · 2026-12-06 22:32 UTC
+
+The first draft is up on the canvas, in a new **Promos** section of its own below the title card: [Tiny bird. Happy Hanukkah. (promo)](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd#artboard-PromoHanukkah). The PNG is attached.
+
+Here's what I went with:
+- **Scene:** a snowy night window on the eighth night. A brass menorah on the sill has all nine candles lit, in blue and white, and their glow is the only light.
+- **The logo:** the real logo, unchanged, hangs from a cord in the window like a shop sign.
+- **The bird:** she wears a blue-and-white knitted scarf and beams at the candles, with three hearts rising. She has a spinning dreidel, gelt and a sugared jelly doughnut beside her, and a little sugar on her beak gives her away.
+- **The text:** "Happy Hanukkah" in the headline font, with "Hanukkah" in gold. That's the only text. It has no headline or subline.
+
+For the catalog, I'll treat promos as a separate class from the numbered canonical images. Once you approve it, the files go in their own `promos/` folder, the README gets a Promos section, and the skill gets a matching section. I'll hold off on the exports until you're happy with it.
+
+**Aaron** · 2026-12-06 22:34 UTC
+
+This is a good start.  I need to pause this because I just realized there is a problem with the tiny bird logo that should be fixed first in a separate thread
+
+**Claude** · 2026-12-06 22:34 UTC
+
+Okay, the promo is paused, and I've asked for a separate thread to fix the logo. The promo uses the logo file as-is, so once it's fixed I can re-render this draft with the new logo in a minute. The scripts are saved in the project files.
+
+**Claude** · 2026-12-06 22:42 UTC
+
+The promo now uses the fixed logo, with the bird's tail behind the branch. I updated the [canvas artboard](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd#artboard-PromoHanukkah) and attached draft 2. Nothing else in the picture changed. Tell me what you'd like to change, or say it's final and I'll export it to the new Promos section.
+
+**Aaron** · 2026-12-07 00:43 UTC
+
+Let's redo the scene.  It's a good try based on typical hanukah imagery.  But, it reads a bit tacky to me.  Let's keep the window, the bird sitting on the window sill, and the menorah.  Remove the dreidel and gelt.  It should be night, but no reason for the scene outside to be snowy (snow is not really connected to hanukah at all).  
+
+The bird should be daydreaming about the Maccabees.  Instead of a scarf, dress the bird in something appropriate to what is shown in the daydream.
+
+**Claude** · 2026-12-07 00:46 UTC
+
+Draft 3 is on the [canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd#artboard-PromoHanukkah), and the PNG is attached.
+
+- **Kept:** the window, the menorah with all nine candles lit, her spot on the sill, and "Happy Hanukkah".
+- **Removed:** the snow, dreidel and gelt. I also took out the doughnut and the hearts, to cut the clutter further. The night outside is now a plain clear sky over the dark street.
+- **The daydream:** she gazes up, heavy-lidded, at a thought bubble. In it she's a Maccabee standing on a rock with a round bronze shield and her hammer raised (the name Maccabee is usually read as "hammer"). Behind her is the Temple, with its seven-branched menorah lit in the doorway, a nod to the oil miracle.
+- **Her outfit:** a small bronze helmet with her crest poking through the top, and a terracotta cape. Her tail and wing patch still show.
+- **The logo:** I moved it to the top left so the bubble has room.
+
+**Aaron** · 2026-12-07 00:50 UTC
+
+Shift the logo so it's borders do not align with the window frame.
+
+**Claude** · 2026-12-07 00:50 UTC
+
+Done. The logo now hangs well inside the top-left pane of glass, with a clear gap on every side, so none of its edges line up with the frame. I shrank it slightly (about 10%) and nudged the bubble right to make room. The [canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd#artboard-PromoHanukkah) is updated, and draft 4 is attached.
+
+**Aaron** · 2026-12-07 00:53 UTC
+
+Perfect.  Finalize.  No animation because this is just a promo
+
+**Claude** · 2026-12-07 00:53 UTC
+
+Great. Exporting the final PNG, SVG and description into a new Promos section now.
+
+**Claude** · 2026-12-07 00:55 UTC
+
+The Happy Hanukkah promo is final and ready for you to merge in [PR 13](https://github.com/AaronGreenhouse/tiny-bird/pull/13). It's the first entry in a new Promos section, with no animation. The final PNG, SVG and description are attached.
+
+To finish:
+1. Save the skill card above. It adds a Promos section to the guide, with the rules from this thread: no series caption, the logo kept clear of frame edges, no holiday clutter, no animation. It also adds the Maccabee outfit.
+2. Merge PR 13.
+3. Add these new and changed files to this project: `promos/happy-hanukkah/` (3 files), `scripts/promo-hanukkah/` (5 files), `canvas/PromoHanukkah.dc.html`, `canvas/canvas.json`, `README.md`, `restore.sh`, `skill/SKILL.md` and `tiny-bird-conversation-history.md`.
+
+*[2026-12-07 00:58 UTC] Claude proposed a skill update (cockatiel-series): a Promos section and the Maccabee outfit, with the ideas list moved to `skill/reference/ideas.md` to keep the skill under its 48 KB cap.*
+
+## Project chat (Nov 27 – Dec 7)
 
 _The project's main conversation, where Aaron asked for each piece of work and Claude (as the project coordinator) started the threads above and summarized results. Messages that only announce a new thread are left out._
 
@@ -4712,3 +4800,15 @@ I'll fix the logo so the tail sits behind the perch, then update everywhere it's
 **Claude** · 2026-12-06 22:37 UTC
 
 The corrected logo is ready for you to check. Her tail feathers now pass behind the branch and her feet still grip the top of it. Once you approve it, I'll update every place the logo is used, including the title card, the social preview, the canvases and Kitchen timer.
+
+**Claude** · 2026-12-06 22:43 UTC
+
+Both pieces of work are done. A few small steps are left for you.
+
+**Done**
+- [Fix the logo's tail and perch](#cmsg_01WyXmyKdqmfB73UufspBnuc2j2CA8V562jZixDWbzFBCL): Every place that uses the logo now shows the corrected version, including the title card, the social preview, Kitchen timer and both canvases. [PR 12](https://github.com/AaronGreenhouse/tiny-bird/pull/12) is ready for you to merge.
+- [Make a Happy Hanukkah promo image](#cmsg_01WyXmyKdqmfB73UufspBnucMC5VL4SmYew721pEspsoYk): Draft 2 is on the canvas with the fixed logo. Tell me what to change, or say it's final.
+
+**Needs you**
+- Re-upload the social preview PNG on GitHub under Settings, General, Social preview.
+- Merge PR 12, then add the 25 changed files it lists to this project.
