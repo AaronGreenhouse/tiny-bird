@@ -43,20 +43,22 @@ html{background:#1d2133}
 body{margin:0;padding:40px;color:#e9e4d8;font:400 15px/1.4 Inter,system-ui,sans-serif}
 main{max-width:2000px;margin:0 auto;background:#262b40;padding:24px;border-radius:6px}
 .title img{display:block;width:100%;height:auto}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 36px;margin-top:28px}
-.pair figure{margin:0}
-.media{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.media img,.media video{display:block;width:100%;aspect-ratio:1/1;height:auto;background:#262b40}
+.grid,.promos{display:grid;grid-template-columns:repeat(4,1fr);gap:28px 28px;margin-top:28px}
+.promos{margin-top:16px}
+figure{margin:0}
+.thumb{display:block}
+.thumb img{display:block;width:100%;aspect-ratio:1/1;height:auto;background:#262b40;transition:opacity .15s}
+.thumb:hover img{opacity:.85}
+.links{margin-top:6px;font-size:14px}
+.links a{margin-right:16px;white-space:nowrap}
 figcaption{margin-top:8px;font:700 17px/1.3 "Space Grotesk",system-ui,sans-serif;color:#f2b632}
 figcaption span{font:400 13px Inter,system-ui,sans-serif;color:#a9acbd;margin-left:6px}
 footer{max-width:2000px;margin:16px auto 0;color:#8a8ea3;font-size:13px}
 a{color:#f2b632}a:hover{color:#ffd27a}
 h2{margin:44px 0 0;font:700 28px/1.2 "Space Grotesk",system-ui,sans-serif;color:#eef1f7}
-.promos{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 36px;margin-top:16px}
-.promos img{display:block;width:100%;aspect-ratio:1/1;height:auto}
-@media (max-width:1400px){.promos{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:1400px){.grid{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:800px){body{padding:12px}.grid{grid-template-columns:1fr}}
+@media (max-width:1400px){.grid,.promos{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:1000px){.grid,.promos{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){body{padding:12px}.grid,.promos{grid-template-columns:1fr}}
 """
 
 
@@ -66,7 +68,7 @@ def esc(s):
 
 def main():
     missing = []
-    pairs = []
+    cards = []
     for slug, headline, length, desc in ITEMS:
         png = f"images/{slug}/tiny-bird-{slug}.png"
         mp4 = f"animation/tiny-bird-{slug}.mp4"
@@ -74,22 +76,21 @@ def main():
             if not os.path.exists(os.path.join(ROOT, p)):
                 missing.append(p)
         title = f"Tiny bird. {headline}"
-        pairs.append(f"""<section class="pair"><figure>
-<div class="media">
-<img src="{esc(png)}" alt="{esc(title)} The cockatiel {esc(desc)}." loading="lazy">
-<video src="{esc(mp4)}" poster="{esc(png)}" controls loop playsinline preload="none" aria-label="{esc(title)} Animated, {esc(length)}, with sound."></video>
-</div>
-<figcaption>{esc(title)}<span>animation, {esc(length)}</span></figcaption>
-</figure></section>""")
+        cards.append(f"""<figure>
+<a class="thumb" href="{esc(png)}"><img src="{esc(png)}" alt="{esc(title)} The cockatiel {esc(desc)}." loading="lazy"></a>
+<figcaption>{esc(title)}</figcaption>
+<div class="links"><a href="{esc(png)}">Full-size image</a><a href="{esc(mp4)}">Animation ({esc(length)}, with sound)</a></div>
+</figure>""")
     promos = []
     for slug, title_tail, desc in PROMOS:
         png = f"promos/{slug}/tiny-bird-{slug}.png"
         if not os.path.exists(os.path.join(ROOT, png)):
             missing.append(png)
         title = f"Tiny bird. {title_tail}"
-        promos.append(f"""<figure style="margin:0">
-<img src="{esc(png)}" alt="{esc(title)} The cockatiel {esc(desc)}." loading="lazy">
+        promos.append(f"""<figure>
+<a class="thumb" href="{esc(png)}"><img src="{esc(png)}" alt="{esc(title)} The cockatiel {esc(desc)}." loading="lazy"></a>
 <figcaption>{esc(title)}<span>promo</span></figcaption>
+<div class="links"><a href="{esc(png)}">Full-size image</a></div>
 </figure>""")
     if not os.path.exists(os.path.join(ROOT, TITLE_CARD)):
         missing.append(TITLE_CARD)
@@ -109,20 +110,20 @@ def main():
 <main>
 <div class="title"><img src="{TITLE_CARD}" alt="{esc(TITLE_ALT)}"></div>
 <div class="grid">
-{chr(10).join(pairs)}
+{chr(10).join(cards)}
 </div>
 <h2>Promos</h2>
 <div class="promos">
 {chr(10).join(promos)}
 </div>
 </main>
-<footer>The Tiny Bird Showcase: {len(ITEMS)} canonical images, each beside its animation (with sound), and {len(PROMOS)} promo. On the web at <a href="https://aarongreenhouse.github.io/tiny-bird/">aarongreenhouse.github.io/tiny-bird</a>; the source, scripts and style guide are in the <a href="https://github.com/AaronGreenhouse/tiny-bird">GitHub repo</a>.</footer>
+<footer>The Tiny Bird Showcase: {len(ITEMS)} canonical images, each with links to the full-size image and its animation (with sound), and {len(PROMOS)} promo. Click a picture to see it full size. On the web at <a href="https://aarongreenhouse.github.io/tiny-bird/">aarongreenhouse.github.io/tiny-bird</a>; the source, scripts and style guide are in the <a href="https://github.com/AaronGreenhouse/tiny-bird">GitHub repo</a>.</footer>
 </body>
 </html>
 """
     with open(OUT, "w", encoding="utf-8") as f:
         f.write(page)
-    print(f"Wrote {OUT} ({len(ITEMS)} pairs)")
+    print(f"Wrote {OUT} ({len(ITEMS)} images, {len(PROMOS)} promos)")
 
 
 if __name__ == "__main__":
