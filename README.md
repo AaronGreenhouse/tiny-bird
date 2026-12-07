@@ -35,9 +35,9 @@ This repo holds everything behind the series: the `cockatiel-series` skill (styl
   </tr>
 </table>
 
-- **Showcase on the web:** https://aarongreenhouse.github.io/tiny-bird/ (GitHub Pages), every canonical image beside its animation, plus the promos
+- **Showcase on the web:** https://aarongreenhouse.github.io/tiny-bird/ (GitHub Pages), a thumbnail of every canonical image with links to the full-size image and its animation, plus the promos
 - **Series canvas:** https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd ("Tiny Bird"), the working canvas with every draft and sheet
-- **Showcase canvas:** https://claude.ai/artifact/WPHE1v9Af1XUcwQsLEcZHc ("Tiny Bird Showcase"), finished work only, for sharing. The same layout is [`showcase.html`](showcase.html), published on GitHub Pages and also viewable offline from a local clone.
+- **Showcase canvas:** https://claude.ai/artifact/WPHE1v9Af1XUcwQsLEcZHc ("Tiny Bird Showcase"), finished work only, for sharing. [`showcase.html`](showcase.html) shows the same work as a page of thumbnails with links, published on GitHub Pages and also viewable offline from a local clone.
 - **History:** bundle made November 27, 2026; family characters added November 28; the older brother, image #9 and its animation added November 29; image #10 added December 1; moved to GitHub December 2, 2026; image #11 added December 4; image #12 and its animation added December 5; the logo corrected (tail behind the perch) December 6; the first promo, "Happy Hanukkah", added December 7; the showcase published on GitHub Pages December 7.
 
 ## How this repo is updated
@@ -64,7 +64,7 @@ The full steps are in "GitHub repo" in [`skill/SKILL.md`](skill/SKILL.md).
 | `images/social-preview/` | The repository's GitHub social preview (PNG 1280 × 640, SVG, `.md`): the logo hanging by its cord on the light day wall. Upload the PNG in the repo's Settings → General → Social preview. |
 | `promos/<title>/` | Promos: seasonal or promotional images featuring the bird and the logo, kept apart from the numbered canonical images. Each has a PNG (2160 × 2160), an SVG (fonts embedded) and an `.md` description. No caption in the series format and no animation. So far: "Happy Hanukkah". |
 | `images/variants/` | Example outfit sheets (PNG, 1920 × 1080): four looks each for the man, the mother, the older brother, the girl, the sister and the boy, and four accessory moods for the bird. They're examples, not a closed list. |
-| `showcase.html` | A standalone, offline copy of the showcase that opens from a local clone by double-clicking (no server or build step). It uses the repo's own PNGs and MP4s by relative path. Written by `scripts/showcase/local.py`. |
+| `showcase.html` | The showcase as a web page: thumbnails of the canonical images and promos, each opening the full-size image, with a link to the animation under each canonical image. It opens from a local clone by double-clicking (no server or build step). It uses the repo's own PNGs and MP4s by relative path. Written by `scripts/showcase/local.py`. |
 | `index.html`, `.nojekyll` | For GitHub Pages: `index.html` sends the site's front page to `showcase.html`, and `.nojekyll` makes Pages serve the files as they are, without a Jekyll build. |
 | `showcase/` | The source of the Tiny Bird Showcase canvas (`canvas.json` and 26 `*.dc.html` artboards): the title card on top, then the twelve animated canonical images in a grid three pairs wide, each with its animation (with sound) beside it, and a "Promos" row below. |
 | `canvas/` | The source of every artboard on the Tiny Bird canvas (`*.dc.html`) and the board layout (`canvas.json`). These are the master copy of images #1 and #2, which were drawn directly as HTML. |
@@ -190,7 +190,7 @@ The artboards show uploaded copies of the PNGs and MP4s by their asset address (
 
 ### Viewing the showcase locally
 
-The `showcase/` files don't render in a local clone, because their `/_blob/` addresses exist only on the online canvas. For a local view, open [`showcase.html`](showcase.html) at the repo root in any browser (double-click it; no server needed). It has the same layout, adapted to the browser window: the title card on top, then the twelve images in series order, each 2160 PNG beside its MP4 with sound (the still as its poster, controls on, looping), three pairs per row (two or one on narrower windows). The headline and animation length sit under each pair.
+The `showcase/` files don't render in a local clone, because their `/_blob/` addresses exist only on the online canvas. For a local view, open [`showcase.html`](showcase.html) at the repo root in any browser (double-click it; no server needed). Its layout differs from the canvas (since December 7, 2026): the title card on top, then the twelve images in series order as thumbnails, four per row (three, two or one on narrower windows). Clicking a thumbnail opens the full-size 2160 PNG. Under each thumbnail are its headline and two links: "Full-size image" (the PNG) and "Animation (<length>, with sound)" (the MP4 with sound, which the browser plays on its own page). The "Promos" section below uses the same thumbnails, with only the image link, since promos have no animation.
 
 `scripts/showcase/local.py` writes it, using the files in `images/` and `animation/` by relative path. To add a new finished image, add a line to `ITEMS` in series order (folder name, headline, animation length, alt text) and run `python3 scripts/showcase/local.py` from the repo. Promos go in `PROMOS` (folder name, title, alt text) and appear in a "Promos" section below the grid, using the PNGs in `promos/`. It stops with a list of any PNG or MP4 that's missing.
 
