@@ -4140,7 +4140,7 @@ Great. I'm replacing the files and updating both canvases now, then I'll open th
 
 New task.  Let's create a "Happy Hanuakah" promo image featuring the bird.  This isn't a cartoon image, but just a fun image.  It shouldn't have tag line or title.  It should feature the tiny bird logo, either standalone, or integrated into the scene somehow.  I give you complete creative control at first.
 
-_Files delivered in this thread: `promos/happy-hanukkah/tiny-bird-happy-hanukkah.png`, `tiny-bird-happy-hanukkah.svg`, `tiny-bird-happy-hanukkah.md`, `scripts/promo-hanukkah/scene.py`, `scene_v1_snow.py`, `render.js`, `export_svg.py`, `build.py`, `canvas/PromoHanukkah.dc.html`, `canvas/canvas.json`, `restore.sh`, `README.md`, `skill/SKILL.md`, `tiny-bird-conversation-history.md`, drafts `tiny-bird-happy-hanukkah-draft.png` to `draft4.png`_
+_Files delivered in this thread: `promos/happy-hanukkah/tiny-bird-happy-hanukkah.png`, `tiny-bird-happy-hanukkah.svg`, `tiny-bird-happy-hanukkah.md`, `scripts/promo-hanukkah/scene.py`, `scene_v1_snow.py`, `render.js`, `export_svg.py`, `build.py`, `canvas/PromoHanukkah.dc.html`, `canvas/canvas.json`, `restore.sh`, `README.md`, `skill/SKILL.md`, `skill/reference/ideas.md`, `tiny-bird-conversation-history.md`, drafts `tiny-bird-happy-hanukkah-draft.png` to `draft4.png`_
 
 **Claude** · 2026-12-06 22:29 UTC
 
@@ -4209,6 +4209,17 @@ Perfect.  Finalize.  No animation because this is just a promo
 **Claude** · 2026-12-07 00:53 UTC
 
 Great. Exporting the final PNG, SVG and description into a new Promos section now.
+
+**Claude** · 2026-12-07 00:55 UTC
+
+The Happy Hanukkah promo is final and ready for you to merge in [PR 13](https://github.com/AaronGreenhouse/tiny-bird/pull/13). It's the first entry in a new Promos section, with no animation. The final PNG, SVG and description are attached.
+
+To finish:
+1. Save the skill card above. It adds a Promos section to the guide, with the rules from this thread: no series caption, the logo kept clear of frame edges, no holiday clutter, no animation. It also adds the Maccabee outfit.
+2. Merge PR 13.
+3. Add these new and changed files to this project: `promos/happy-hanukkah/` (3 files), `scripts/promo-hanukkah/` (5 files), `canvas/PromoHanukkah.dc.html`, `canvas/canvas.json`, `README.md`, `restore.sh`, `skill/SKILL.md` and `tiny-bird-conversation-history.md`.
+
+*[2026-12-07 00:58 UTC] Claude proposed a skill update (cockatiel-series): a Promos section and the Maccabee outfit, with the ideas list moved to `skill/reference/ideas.md` to keep the skill under its 48 KB cap.*
 
 ## Project chat (Nov 27 – Dec 7)
 
