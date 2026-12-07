@@ -12,6 +12,8 @@ items=[("MightyDreams","Mighty dreams.","796d587bbb54c572fa866056fd3d9bb5","78f7
 ("KitchenTimer","Kitchen timer.","52df4a02deadd813139c248e4b76fc80","d5e2958eaea7307f0737ea7aaf08dba7","9.8 s","shrieking for the girl after four seconds alone at breakfast"),
 ("CleanFreak","Clean freak.","60051ccdbe0c842d21faec542702bd1a","ca633a700663039bd2454dd961d45340","9.6 s","spotless and proud after wiping her saucy beak all over the kitchen table"),
 ("StealthMaster","Stealth master.","54a25a57ea387e89c62d9223c95054a3","65d420b45df6897dce3b72aead1840e3","9 s","dressed as a ninja, face pressed to the wall, pretending not to see the boy waving at her")]
+# Promos: (file stem, title after "Tiny bird. ", PNG asset id, alt text after "The cockatiel ")
+promos=[("PromoHappyHanukkah","Happy Hanukkah.","0c88178c740919ca07def720171ee739","sits on a night window sill beside a brass menorah with all nine candles lit, in a bronze helmet and cape, daydreaming that she is a Maccabee before the Temple; the Tiny Bird logo hangs in the window")]
 def page(title,w,h,body):
     return f'''<!doctype html>
 <html lang="en">
@@ -59,5 +61,15 @@ for i,(k,hl,png,mp4,dur,desc) in enumerate(items):
     boards[k+'.dc.html']=dict(x=x,y=y,w=1080,h=1080,title=t)
     boards[k+'Animation.dc.html']=dict(x=x+1160,y=y,w=1080,h=1080,title=f"{t} (animation, {dur})",is_interactive=True)
     order+= [k+'.dc.html',k+'Animation.dc.html']
-idx={"v":3,"createdOnFiles":{"v":1,"at":"2026-11-30T02:20:00Z"},"title":"Tiny Bird Showcase","launch":{"view":"canvas"},"pages":[],"boards":boards,"order":order,"notes":{},"designSystems":[]}
+notes={}
+rows=(len(items)+2)//3
+py=H+360+rows*(1080+360)+300   # promos row, below the canonical grid
+notes["promos"]=dict(x=0,y=py-300,text="Promos",kind="title1",maxW=GW)
+for j,(k,hl,png,desc) in enumerate(promos):
+    t=f"Tiny bird. {hl}"
+    open(R+k+'.dc.html','w').write(page(t+" (promo)",1080,1080,
+     f'<img src="/_blob/{png}" alt="{t} The cockatiel {desc}." style="display: block; width: 1080px; height: 1080px">'))
+    boards[k+'.dc.html']=dict(x=j*1160,y=py,w=1080,h=1080,title=t+" (promo)")
+    order.append(k+'.dc.html')
+idx={"v":3,"createdOnFiles":{"v":1,"at":"2026-11-30T02:20:00Z"},"title":"Tiny Bird Showcase","launch":{"view":"canvas"},"pages":[],"boards":boards,"order":order,"notes":notes,"designSystems":[]}
 json.dump(idx,open(R+'canvas.json','w'),indent=1)

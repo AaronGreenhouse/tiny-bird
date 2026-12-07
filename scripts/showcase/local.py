@@ -26,6 +26,11 @@ ITEMS = [
     ("stealth-master", "Stealth master.", "9 s", "dressed as a ninja, face pressed to the wall, pretending not to see the boy waving at her"),
 ]
 
+# Promos, shown in their own section below the grid: (folder/slug, title after "Tiny bird. ", alt text after "The cockatiel ")
+PROMOS = [
+    ("happy-hanukkah", "Happy Hanukkah.", "sits on a night window sill beside a brass menorah with all nine candles lit, in a bronze helmet and cape, daydreaming that she is a Maccabee before the Temple; the Tiny Bird logo hangs in the window"),
+]
+
 TITLE_CARD = "images/title-card/tiny-bird-whole-flock.png"
 TITLE_ALT = ("Tiny bird. Whole flock. The series title card: the Tiny Bird logo with the "
              "cockatiel on her branch perch, and all six family members peeking up at her.")
@@ -46,6 +51,10 @@ figcaption{margin-top:8px;font:700 17px/1.3 "Space Grotesk",system-ui,sans-serif
 figcaption span{font:400 13px Inter,system-ui,sans-serif;color:#a9acbd;margin-left:6px}
 footer{max-width:2000px;margin:16px auto 0;color:#8a8ea3;font-size:13px}
 a{color:#f2b632}a:hover{color:#ffd27a}
+h2{margin:44px 0 0;font:700 28px/1.2 "Space Grotesk",system-ui,sans-serif;color:#eef1f7}
+.promos{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 36px;margin-top:16px}
+.promos img{display:block;width:100%;aspect-ratio:1/1;height:auto}
+@media (max-width:1400px){.promos{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:1400px){.grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:800px){body{padding:12px}.grid{grid-template-columns:1fr}}
 """
@@ -72,6 +81,16 @@ def main():
 </div>
 <figcaption>{esc(title)}<span>animation, {esc(length)}</span></figcaption>
 </figure></section>""")
+    promos = []
+    for slug, title_tail, desc in PROMOS:
+        png = f"promos/{slug}/tiny-bird-{slug}.png"
+        if not os.path.exists(os.path.join(ROOT, png)):
+            missing.append(png)
+        title = f"Tiny bird. {title_tail}"
+        promos.append(f"""<figure style="margin:0">
+<img src="{esc(png)}" alt="{esc(title)} The cockatiel {esc(desc)}." loading="lazy">
+<figcaption>{esc(title)}<span>promo</span></figcaption>
+</figure>""")
     if not os.path.exists(os.path.join(ROOT, TITLE_CARD)):
         missing.append(TITLE_CARD)
     if missing:
@@ -92,8 +111,12 @@ def main():
 <div class="grid">
 {chr(10).join(pairs)}
 </div>
+<h2>Promos</h2>
+<div class="promos">
+{chr(10).join(promos)}
+</div>
 </main>
-<footer>The Tiny Bird Showcase, offline copy: {len(ITEMS)} canonical images, each beside its animation (with sound). Online: <a href="https://claude.ai/artifact/WPHE1v9Af1XUcwQsLEcZHc">Tiny Bird Showcase</a>.</footer>
+<footer>The Tiny Bird Showcase, offline copy: {len(ITEMS)} canonical images, each beside its animation (with sound), and {len(PROMOS)} promo. Online: <a href="https://claude.ai/artifact/WPHE1v9Af1XUcwQsLEcZHc">Tiny Bird Showcase</a>.</footer>
 </body>
 </html>
 """

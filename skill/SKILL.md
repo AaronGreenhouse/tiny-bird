@@ -285,7 +285,7 @@ Promos are fun, standalone images for an occasion (a holiday, an announcement) t
 - No "Tiny bird. X Y." headline or subline. A short greeting is fine (for example "Happy Hanukkah", Space Grotesk 700, centred).
 - Feature the logo unchanged (`images/logo/tiny-bird-logo.svg`), standalone or in the scene (for example hanging from its cord), with clear space all round; its edges must not line up with frames or other edges.
 - Avoid clichéd holiday clutter (piles of props, snow that has nothing to do with it): Aaron found it tacky. Tie the picture to the occasion's real story, for example through a daydream, and dress her to match it.
-- No animation unless asked. Not on the showcase canvas unless asked.
+- No animation unless asked. On the showcase, promos go in their own "Promos" row below the grid (upload the PNG, add a line to `promos` in `scripts/showcase/build.py` and to `PROMOS` in `local.py`, run both).
 - Files: `promos/<title>/` (PNG 2160 × 2160, SVG, `.md`), scripts in `scripts/promo-<title>/`, the README's "Promos" section. On the Tiny Bird canvas: the "Promos" row (`title1` note at y 4500, artboards from x 0, y 4800), titled "Tiny bird. (Greeting). (promo)".
 
 Made so far: **Happy Hanukkah** (Dec 7, 2026, `scripts/promo-hanukkah/`): a night window over a quiet street, the logo hanging in the top-left pane, a brass menorah with all nine candles lit on the sill, and her beside it in a bronze helmet and cape, daydreaming she is a Maccabee with shield and raised hammer before the Temple and its lit seven-branched menorah.

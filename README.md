@@ -64,7 +64,7 @@ The full steps are in "GitHub repo" in [`skill/SKILL.md`](skill/SKILL.md).
 | `promos/<title>/` | Promos: seasonal or promotional images featuring the bird and the logo, kept apart from the numbered canonical images. Each has a PNG (2160 × 2160), an SVG (fonts embedded) and an `.md` description. No caption in the series format and no animation. So far: "Happy Hanukkah". |
 | `images/variants/` | Example outfit sheets (PNG, 1920 × 1080): four looks each for the man, the mother, the older brother, the girl, the sister and the boy, and four accessory moods for the bird. They're examples, not a closed list. |
 | `showcase.html` | A standalone, offline copy of the showcase that opens from a local clone by double-clicking (no server or build step). It uses the repo's own PNGs and MP4s by relative path. Written by `scripts/showcase/local.py`. |
-| `showcase/` | The source of the Tiny Bird Showcase canvas (`canvas.json` and 25 `*.dc.html` artboards): the title card on top, then the twelve animated canonical images in a grid three pairs wide, each with its animation (with sound) beside it. |
+| `showcase/` | The source of the Tiny Bird Showcase canvas (`canvas.json` and 26 `*.dc.html` artboards): the title card on top, then the twelve animated canonical images in a grid three pairs wide, each with its animation (with sound) beside it, and a "Promos" row below. |
 | `canvas/` | The source of every artboard on the Tiny Bird canvas (`*.dc.html`) and the board layout (`canvas.json`). These are the master copy of images #1 and #2, which were drawn directly as HTML. |
 | `scripts/` | The Python scripts that generate images #3–#12, the animations and the family lineup (see below). |
 | `fonts/` | Space Grotesk 700 and Inter 400 (`.woff2`), which the renderers load for the caption. |
@@ -178,15 +178,15 @@ Images #1 and #2 have no image scripts (their animations, `anim1` and `anim2`, c
 
 ## The showcase canvas
 
-"Tiny Bird Showcase" (https://claude.ai/artifact/WPHE1v9Af1XUcwQsLEcZHc, made November 30, 2026) holds only finished work, for sharing the series. The title card ("Tiny bird. Whole flock.", 4800 × 1600) runs across the top. Below it, the canonical images sit in series order in a grid of pairs, three pairs to a row (twelve pairs since December 5, 2026, when "Stealth master" was added): each image (1080 × 1080, the 2160 PNG) with its animation right beside it (the MP4 with sound, with the still as its poster, controls on, looping). No drafts, sketches, variant sheets, lineups or logo boards go on it.
+"Tiny Bird Showcase" (https://claude.ai/artifact/WPHE1v9Af1XUcwQsLEcZHc, made November 30, 2026) holds only finished work, for sharing the series. The title card ("Tiny bird. Whole flock.", 4800 × 1600) runs across the top. Below it, the canonical images sit in series order in a grid of pairs, three pairs to a row (twelve pairs since December 5, 2026, when "Stealth master" was added): each image (1080 × 1080, the 2160 PNG) with its animation right beside it (the MP4 with sound, with the still as its poster, controls on, looping). Below the grid, a "Promos" row holds the finished promos (images only, no animation), starting with "Happy Hanukkah" (added December 7, 2026). No drafts, sketches, variant sheets, lineups or logo boards go on it.
 
-The artboards show uploaded copies of the PNGs and MP4s by their asset address (`/_blob/<id>`) on that canvas, so the files in `showcase/` only work on it. `scripts/showcase/build.py` writes them: to add a new finished image, upload its PNG and MP4 to the showcase canvas, add a line to `items` with the two new asset ids, and run it (it writes to `/home/claude/showcase/project/`).
+The artboards show uploaded copies of the PNGs and MP4s by their asset address (`/_blob/<id>`) on that canvas, so the files in `showcase/` only work on it. `scripts/showcase/build.py` writes them: to add a new finished image, upload its PNG and MP4 to the showcase canvas, add a line to `items` with the two new asset ids, and run it (it writes to `/home/claude/showcase/project/`). For a new promo, upload just its PNG and add a line to `promos`.
 
 ### Viewing the showcase locally
 
 The `showcase/` files don't render in a local clone, because their `/_blob/` addresses exist only on the online canvas. For a local view, open [`showcase.html`](showcase.html) at the repo root in any browser (double-click it; no server needed). It has the same layout, adapted to the browser window: the title card on top, then the twelve images in series order, each 2160 PNG beside its MP4 with sound (the still as its poster, controls on, looping), three pairs per row (two or one on narrower windows). The headline and animation length sit under each pair.
 
-`scripts/showcase/local.py` writes it, using the files in `images/` and `animation/` by relative path. To add a new finished image, add a line to `ITEMS` in series order (folder name, headline, animation length, alt text) and run `python3 scripts/showcase/local.py` from the repo. It stops with a list of any PNG or MP4 that's missing.
+`scripts/showcase/local.py` writes it, using the files in `images/` and `animation/` by relative path. To add a new finished image, add a line to `ITEMS` in series order (folder name, headline, animation length, alt text) and run `python3 scripts/showcase/local.py` from the repo. Promos go in `PROMOS` (folder name, title, alt text) and appear in a "Promos" section below the grid, using the PNGs in `promos/`. It stops with a list of any PNG or MP4 that's missing.
 
 ## Still to come
 
