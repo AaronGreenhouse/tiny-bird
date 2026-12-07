@@ -90,6 +90,7 @@ It's fine, and encouraged, to give her small accessories or bits of clothing tha
 - **Rainy:** a tiny raincoat, or an umbrella held in one foot.
 - **Fancy:** a bow tie.
 - **Sneaky or thieving:** a black burglar's domino mask across her eye, with an eyehole so the eye still reads and two little ties fluttering behind her head (canonical image #6).
+- **Heroic or historical (the Maccabees):** a small bronze helmet (#d9b25c, brim and cheek guard #a8823e) with her crest poking out through the top, and a terracotta cape (#b5694e) hanging behind her wing so the wing patch and tail still show (the Happy Hanukkah promo). In a dream, add a round bronze shield on her chest and a hammer gripped in one raised wing.
 - **Stealthy or hiding:** a ninja outfit (canonical image #12): a dark hood with an eye slit showing her white face and eye, crest through the top, a mask over her beak and two long ties behind; a dark wrap top, a red sash UNDER her wing, dark foot wraps. Wing, wing patch and tail stay uncovered. No weapons or throwing stars.
 
 Approved examples are drawn on the bird's "Four moods" sheet on the canvas (`scripts/lineup/variants.py`): reading glasses with a book, a bobble hat with a striped scarf, a party hat with confetti, and a red bow tie. They're examples, not a closed list.
@@ -275,6 +276,20 @@ In short: "Tiny" (terracotta) over "Bird" (slate blue) and the awake bird on a f
 The approved title card (November 29, 2026), "Tiny bird. Whole flock.", is in `images/title-card/` in the project files (SVG 2400 × 800 with outlined text, PNG 4800 × 1600 and 2400 × 800, `.md`) and on the canvas as "Tiny bird. Whole flock. (title card)". Use it as the series' web page header. Regenerate it with `scripts/titlecard/tc.py` (settings in `settings.txt`) rather than redrawing it, and read `tiny-bird-whole-flock.md` for the full spec.
 
 In short: the logo hangs from a cord on the day wall while the family peeks up from below, all looking at the bird except the older brother, who turns away in headphones. Caption top-left: "Tiny bird. / Whole flock." If the family changes, update the subline's count.
+
+## Promos
+
+Promos are fun, standalone images for an occasion (a holiday, an announcement) that feature the bird and the series logo. They're part of the catalog, in a section of their own, apart from the numbered canonical images.
+
+- **No caption in the series format:** no "Tiny bird. X Y." headline and no subline. A short greeting is fine (for example "Happy Hanukkah" in Space Grotesk 700, centred).
+- **Feature the logo,** unchanged, read from `images/logo/tiny-bird-logo.svg`: standalone, or worked into the scene (for example hanging from its cord). Keep its edges from lining up with frames or other edges in the scene; give it clear space on every side.
+- **Avoid clichéd holiday clutter** (props piled up for the occasion, snow that has nothing to do with it); Aaron found that tacky. Tie the picture to the occasion's real story instead, for example through a daydream in her cloud bubble, and dress her to match the dream.
+- **No animation** unless the person asks.
+- **Files:** `promos/<title>/` in the bundle (PNG 2160 × 2160, SVG, `.md`), scripts in `scripts/promo-<title>/`, listed in the README's "Promos" section. On the Tiny Bird canvas they go in the "Promos" row (a `title1` note "Promos" at y 4500, artboards from x 0, y 4800, 80 px apart), titled "Tiny bird. <Greeting>. (promo)". Promos don't go on the showcase canvas unless the person asks.
+
+| Promo | In short |
+|---|---|
+| Tiny bird. Happy Hanukkah. (Dec 7, 2026) | Night window onto a quiet street, logo hanging inside the top-left pane, a brass menorah with all nine candles lit on the sill. She sits beside it in a bronze helmet and terracotta cape, daydreaming that she is a Maccabee with shield and raised hammer before the Temple and its lit seven-branched menorah. "Happy Hanukkah" below the sill. Made by `scripts/promo-hanukkah/scene.py`. |
 
 ## Showcase canvas
 
