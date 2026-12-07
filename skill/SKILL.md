@@ -298,6 +298,7 @@ Made so far: **Happy Hanukkah** (Dec 7, 2026, `scripts/promo-hanukkah/`): a nigh
 - Never put drafts, sketches, variant sheets, the family lineup or logo boards on it.
 - When a new image and its animation become final, add them to the showcase as the next pair: upload the PNG and the MP4 with sound to the showcase canvas, add a line to `items` in `scripts/showcase/build.py` with the two new asset ids, run it and publish the new files and `canvas.json`. Then save the updated source to `showcase/` in the bundle.
 - The repo also has an offline copy, `showcase.html` at its root, which opens from a local clone by double-clicking and uses the repo's own PNGs and MP4s by relative path (the `showcase/` files only work on the canvas). `scripts/showcase/local.py` writes it. When a pair is added to the showcase, also add a line to `ITEMS` in `local.py` (folder name, headline, animation length, alt text), run it from the repo and commit the new `showcase.html`.
+- The same `showcase.html` is published on the web with GitHub Pages at https://aarongreenhouse.github.io/tiny-bird/ (since December 7, 2026). Pages serves `main` from the repo root, so merging the PR is all it takes to update the site; there is no workflow. `index.html` at the root redirects to `showcase.html`, and `.nojekyll` stops Jekyll from processing the repo; keep both. The page uses relative paths only, so it works both online and offline, and the repo must stay public for Pages on a free plan.
 
 ## Ideas for future images
 

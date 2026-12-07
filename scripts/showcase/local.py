@@ -116,7 +116,7 @@ def main():
 {chr(10).join(promos)}
 </div>
 </main>
-<footer>The Tiny Bird Showcase, offline copy: {len(ITEMS)} canonical images, each beside its animation (with sound), and {len(PROMOS)} promo. Online: <a href="https://claude.ai/artifact/WPHE1v9Af1XUcwQsLEcZHc">Tiny Bird Showcase</a>.</footer>
+<footer>The Tiny Bird Showcase: {len(ITEMS)} canonical images, each beside its animation (with sound), and {len(PROMOS)} promo. On the web at <a href="https://aarongreenhouse.github.io/tiny-bird/">aarongreenhouse.github.io/tiny-bird</a>; the source, scripts and style guide are in the <a href="https://github.com/AaronGreenhouse/tiny-bird">GitHub repo</a>.</footer>
 </body>
 </html>
 """
