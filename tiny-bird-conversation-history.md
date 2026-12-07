@@ -39,6 +39,7 @@ It also includes the earlier "Tiny Bird: Images 1–6" chat, where images #1 to 
 - Idea #9: Chores (Dec 6)
 - Fix the logo's tail and perch (Dec 6)
 - Promo: Happy Hanukkah (Dec 6–7)
+- Publish the showcase on GitHub Pages (Dec 7)
 - Project chat (Nov 27 – Dec 7)
 
 ## Images 1–6: the "Tiny Bird: Images 1–6" chat (Nov 25–27)
@@ -4233,6 +4234,24 @@ After merging, please also add these to the project: `showcase/canvas.json`, `sh
 
 *[2026-12-07 01:02 UTC] Claude proposed a skill update (cockatiel-series): promos go in the showcase's Promos row.*
 
+## Publish the showcase on GitHub Pages (Dec 7)
+
+**Aaron** · 2026-12-07 01:16 UTC
+
+Let's make showcase.html visible as part of the GitHub docs for my project.
+
+_Files delivered in this thread: `index.html`, `.nojekyll`, `showcase.html`, `scripts/showcase/local.py`, `README.md`_
+
+**Claude** · 2026-12-07 01:24 UTC
+
+The showcase is set up for GitHub Pages in [PR 15](https://github.com/AaronGreenhouse/tiny-bird/pull/15). One step needs you, because I can't change repo settings from here: open [Settings → Pages](https://github.com/AaronGreenhouse/tiny-bird/settings/pages), set Source to "Deploy from a branch", choose `main` and `/ (root)`, and click Save.
+
+Once that's on and the PR is merged, the showcase will be live at https://aarongreenhouse.github.io/tiny-bird/ within a couple of minutes, and the README links to it. I tested the page served from a `/tiny-bird/` path, and every image and video loads.
+
+After merging, please add these to the project: `README.md`, `showcase.html`, `index.html`, `.nojekyll`, `scripts/showcase/local.py` and `tiny-bird-conversation-history.md`. There's also a skill card here to save.
+
+*[2026-12-07 01:24 UTC] Claude proposed a skill update (cockatiel-series).*
+
 ## Project chat (Nov 27 – Dec 7)
 
 _The project's main conversation, where Aaron asked for each piece of work and Claude (as the project coordinator) started the threads above and summarized results. Messages that only announce a new thread are left out._
@@ -4824,3 +4843,53 @@ Both pieces of work are done. A few small steps are left for you.
 **Needs you**
 - Re-upload the social preview PNG on GitHub under Settings, General, Social preview.
 - Merge PR 12, then add the 25 changed files it lists to this project.
+
+**Claude** · 2026-12-07 00:57 UTC
+
+The Happy Hanukkah promo is final, and [PR 13](https://github.com/AaronGreenhouse/tiny-bird/pull/13) is ready for you to merge. The ideas list has moved out of the style guide into skill/reference/ideas.md. Please add that file to the project along with the promo files, or the ideas won't be available here.
+
+**Aaron** · 2026-12-07 00:58 UTC
+
+Please confirm that the project files are correctly updated;.
+
+**Claude** · 2026-12-07 00:58 UTC
+
+Yes, the project files are up to date. The Hanukkah promo (PNG, SVG and description), its scripts, the canvas files, README, restore.sh, the guide, the new ideas file with Chores, the history log and the fixed logo all have today's versions.
+
+**Aaron** · 2026-12-07 01:00 UTC
+
+I forgot where is the main .html file?
+
+**Claude** · 2026-12-07 01:00 UTC
+
+The main page is showcase.html, in the top level of the tiny-bird-project folder. Double-click it to open the showcase offline. If you meant the working canvas with every artboard, it's [Tiny Bird](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd) online, and its source files are in canvas/.
+
+**Aaron** · 2026-12-07 01:01 UTC
+
+is the hanukah promo part of the showcase
+
+**Claude** · 2026-12-07 01:01 UTC
+
+No, the Hanukkah promo isn't in the showcase yet. It's only on the Tiny Bird working canvas. Do you want me to add it to the showcase, both online and in showcase.html, in its own Promos section?
+
+**Aaron** · 2026-12-07 01:01 UTC
+
+yes
+
+**Claude** · 2026-12-07 01:01 UTC
+
+Okay, I'll add the promo to the showcase, both online and offline, in its own Promos section.
+
+**Claude** · 2026-12-07 01:02 UTC
+
+The Hanukkah promo is now in its own Promos row on the [online showcase](https://claude.ai/artifact/WPHE1v9Af1XUcwQsLEcZHc) and in the offline showcase.html. This change is in [PR 14](https://github.com/AaronGreenhouse/tiny-bird/pull/14). There's a skill card in the thread to save.
+
+_Edited: these changes are in PR 14, not PR 13._
+
+**Aaron** · 2026-12-07 01:16 UTC
+
+Let's make showcase.html visible as part of the GitHub docs for my project.
+
+**Claude** · 2026-12-07 01:16 UTC
+
+I'll get the showcase published as a web page on GitHub and linked from the README.
