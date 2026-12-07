@@ -40,6 +40,7 @@ It also includes the earlier "Tiny Bird: Images 1–6" chat, where images #1 to 
 - Fix the logo's tail and perch (Dec 6)
 - Promo: Happy Hanukkah (Dec 6–7)
 - Publish the showcase on GitHub Pages (Dec 7)
+- Showcase page: thumbnails with links (Dec 7)
 - Project chat (Nov 27 – Dec 7)
 
 ## Images 1–6: the "Tiny Bird: Images 1–6" chat (Nov 25–27)
@@ -4252,6 +4253,24 @@ After merging, please add these to the project: `README.md`, `showcase.html`, `i
 
 *[2026-12-07 01:24 UTC] Claude proposed a skill update (cockatiel-series).*
 
+## Showcase page: thumbnails with links (Dec 7)
+
+**Aaron** · 2026-12-07 01:31 UTC
+
+Clicking on a thumbnail in the showcase.html page should bring up the full size image.  In fact, let's chnage the layout so that instead of embedding the animation (as a thumbnail), we have the existing thumbnail image for each cartoon, and then two links under it: one that links to a full size image of the cartoon, and one that links to a full-size of the animation.  if there is no animation (e.g., the promo images) then there is no animation link.
+
+_Files delivered in this thread: `showcase.html`, `scripts/showcase/local.py`, `README.md`, `skill/SKILL.md`_
+
+*[2026-12-07 01:32 UTC] Claude asked whether the online Tiny Bird Showcase canvas should get the same layout; Aaron chose "Only showcase.html".*
+
+**Claude** · 2026-12-07 01:45 UTC
+
+The new showcase layout is in [PR 16](https://github.com/AaronGreenhouse/tiny-bird/pull/16). Each cartoon is now one thumbnail (four per row) that opens the full-size image when clicked, with "Full-size image" and "Animation (9 s, with sound)" links under it. The Hanukkah promo has only the image link. Once you merge, the Pages site updates in a minute or two. I left the online Showcase canvas as it is.
+
+After merging, please add these to the project: `showcase.html`, `scripts/showcase/local.py`, `README.md`, `skill/SKILL.md` and `tiny-bird-conversation-history.md`. There's also a skill card here to save.
+
+*[2026-12-07 01:45 UTC] Claude proposed a skill update (cockatiel-series).*
+
 ## Project chat (Nov 27 – Dec 7)
 
 _The project's main conversation, where Aaron asked for each piece of work and Claude (as the project coordinator) started the threads above and summarized results. Messages that only announce a new thread are left out._
@@ -4893,3 +4912,23 @@ Let's make showcase.html visible as part of the GitHub docs for my project.
 **Claude** · 2026-12-07 01:16 UTC
 
 I'll get the showcase published as a web page on GitHub and linked from the README.
+
+**Claude** · 2026-12-07 01:19 UTC
+
+The showcase is ready to go live on GitHub Pages in [PR 15](https://github.com/AaronGreenhouse/tiny-bird/pull/15). First, turn Pages on: in [Settings → Pages](https://github.com/AaronGreenhouse/tiny-bird/settings/pages), set it to deploy from `main` at the root. Then merge the PR, and the showcase will be at https://aarongreenhouse.github.io/tiny-bird/.
+
+**Aaron** · 2026-12-07 01:23 UTC
+
+Please verify that the project files are consistent with the git files and that everything is up to date.
+
+**Claude** · 2026-12-07 01:23 UTC
+
+Everything matches. The tiny-bird-project folder has the same 302 files as the latest main on GitHub (PR 15 merged), and every one is byte-for-byte identical. That includes the Pages files, the showcase, the promo, the ideas file and the fixed logo. Nothing needs adding.
+
+**Aaron** · 2026-12-07 01:31 UTC
+
+Clicking on a thumbnail in the showcase.html page should bring up the full size image.  In fact, let's chnage the layout so that instead of embedding the animation (as a thumbnail), we have the existing thumbnail image for each cartoon, and then two links under it: one that links to a full size image of the cartoon, and one that links to a full-size of the animation.  if there is no animation (e.g., the promo images) then there is no animation link.
+
+**Claude** · 2026-12-07 01:31 UTC
+
+I'll rework the showcase page to show one thumbnail per cartoon, with links to the full-size image and animation.
