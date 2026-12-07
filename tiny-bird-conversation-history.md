@@ -4221,6 +4221,18 @@ To finish:
 
 *[2026-12-07 00:58 UTC] Claude proposed a skill update (cockatiel-series): a Promos section and the Maccabee outfit, with the ideas list moved to `skill/reference/ideas.md` to keep the skill under its 48 KB cap.*
 
+*[2026-12-07 01:01 UTC] In the project chat, Aaron asked whether the promo was part of the showcase and said yes to adding it.*
+
+**Claude** · 2026-12-07 01:03 UTC
+
+The Hanukkah promo is now on the showcase, in its own **Promos** row below the twelve image-and-animation pairs. It's on the [online showcase](https://claude.ai/artifact/WPHE1v9Af1XUcwQsLEcZHc#artboard-PromoHappyHanukkah) and in the offline `showcase.html` (I checked the offline page in a browser).
+
+The changes are in [PR 13](https://github.com/AaronGreenhouse/tiny-bird/pull/13), together with the earlier promo files. The skill card above updates the promo rule to say promos go in that row.
+
+After merging, please also add these to the project: `showcase/canvas.json`, `showcase/PromoHappyHanukkah.dc.html`, `scripts/showcase/build.py`, `scripts/showcase/local.py` and `showcase.html`. The updated `README.md` and `skill/SKILL.md` replace the copies I listed before.
+
+*[2026-12-07 01:02 UTC] Claude proposed a skill update (cockatiel-series): promos go in the showcase's Promos row.*
+
 ## Project chat (Nov 27 – Dec 7)
 
 _The project's main conversation, where Aaron asked for each piece of work and Claude (as the project coordinator) started the threads above and summarized results. Messages that only announce a new thread are left out._
