@@ -24,6 +24,7 @@ ITEMS = [
     ("kitchen-timer", "Kitchen timer.", "9.8 s", "shrieking for the girl after four seconds alone at breakfast"),
     ("clean-freak", "Clean freak.", "9.6 s", "spotless and proud after wiping her saucy beak all over the kitchen table"),
     ("stealth-master", "Stealth master.", "9 s", "dressed as a ninja, face pressed to the wall, pretending not to see the boy waving at her"),
+    ("living-hat", "Living hat.", "9.2 s", "in a nightcap, fluffed up and fast asleep on top of the girl's head while she reads on her beanbag"),
 ]
 
 # Promos, shown in their own section below the grid: (folder/slug, title after "Tiny bird. ", alt text after "The cockatiel ")

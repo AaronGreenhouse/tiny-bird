@@ -41,7 +41,8 @@ It also includes the earlier "Tiny Bird: Images 1–6" chat, where images #1 to 
 - Promo: Happy Hanukkah (Dec 6–7)
 - Publish the showcase on GitHub Pages (Dec 7)
 - Showcase page: thumbnails with links (Dec 7)
-- Project chat (Nov 27 – Dec 7)
+- Image #13 and animation: Living hat (the "Head perch" idea) (Dec 8)
+- Project chat (Nov 27 – Dec 8)
 
 ## Images 1–6: the "Tiny Bird: Images 1–6" chat (Nov 25–27)
 
@@ -4271,7 +4272,235 @@ After merging, please add these to the project: `showcase.html`, `scripts/showca
 
 *[2026-12-07 01:45 UTC] Claude proposed a skill update (cockatiel-series).*
 
-## Project chat (Nov 27 – Dec 7)
+## Image #13 and animation: Living hat (the "Head perch" idea) (Dec 8)
+
+**Aaron** · 2026-12-08 02:18 UTC
+
+Let's work on "head perch", using the girl.  She is sitting on her bean bag chair (see "big heart") reading a book.  Bird is on her head looking extremely important.
+
+_Files delivered in this thread: `images/living-hat/tiny-bird-living-hat.png`, `tiny-bird-living-hat.svg`, `tiny-bird-living-hat.md`, `animation/tiny-bird-living-hat.mp4`, `tiny-bird-living-hat-silent.mp4`, `tiny-bird-living-hat-animation.md`, `scripts/gen13/`, `scripts/anim13/`, `canvas/HeadPerch.dc.html`, `showcase/LivingHat.dc.html`, `showcase/LivingHatAnimation.dc.html`; drafts in `exports/head-perch/` and `exports/living-hat-animation/`_
+
+**Claude** · 2026-12-08 02:18 UTC
+
+First I'll restore the Big heart scripts to reuse the girl and bean bag, then draft the scene.
+
+**Claude** · 2026-12-08 02:21 UTC
+
+Draft 1 of the head perch image is ready for your review. It's on the [Tiny Bird canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd) as the next artboard after Stealth master, and the PNG is attached.
+
+What I did:
+- **Room:** the girl's room on a sunny day, since the default is daytime and nothing calls for rain. It has the cage, the posters and the purple rug.
+- **The girl:** she sits on the terracotta beanbag from Big heart, built from those same scripts. Her knees are up and she's reading an open green book resting on them. She wears her default matched outfit: slate-blue top, navy jeans, tan belt, shoes and hair clip.
+- **The bird:** she stands on top of the girl's head looking extremely important. Her chest is out, her crest is raised high and her beak is lifted, with a half-lidded eye under a raised brow. A few blonde waves curl over her toes and her tail drapes back over the girl's hair.
+- **Caption I proposed:** "Tiny bird. / Head honcho." with the subline "Best seat in the house. Also the highest." "Head honcho" describes what she is (and puns on the head), which fits the headline rule.
+
+I can also give her a tiny gold crown if you want the "important" to read even louder, or try a different caption.
+
+**Aaron** · 2026-12-08 02:27 UTC
+
+Book looks strange. Hard to tell it is a book.  Bird looks too serious.  I know I said "important" before, but lets try comfortable instead.
+
+**Claude** · 2026-12-08 02:28 UTC
+
+On it: redrawing the book so its cover reads clearly, and settling the bird down into a cozy, content pose.
+
+**Claude** · 2026-12-08 02:29 UTC
+
+Draft 2 is ready, both on the [canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd) and attached.
+
+- **Book:** I replaced the open-page wedge with a plain green hardcover held up on her knees, facing us. It has a spine, a yellow title label and cream pages peeking out at the top, and her hand holds the bottom edge.
+- **Bird:** she's comfortable now. She's fluffed up and sunk into the girl's hair with her feet hidden. Her crest is relaxed, and she has a happy closed eye, a blush and a little smile at the beak.
+- **Caption:** "Important" no longer fit, so I changed it to "Tiny bird. / Living hat." with the subline "The comfiest nest in the house."
+
+**Aaron** · 2026-12-08 02:47 UTC
+
+Book is facing away from the girl, it is opening into the room
+
+**Claude** · 2026-12-08 02:48 UTC
+
+Right, it's backwards. Turning it so the open pages face her and the spine points away.
+
+**Claude** · 2026-12-08 02:48 UTC
+
+Draft 3 is ready with the book turned around (attached, and updated on the [canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd)). The spine now points away from her, toward the room. The open page with its lines of text faces her, and the green cover is the near half's outside. Her hand holds it at the bottom. Nothing else changed.
+
+**Aaron** · 2026-12-08 02:50 UTC
+
+Angle the book more towards the girl's face.
+
+**Claude** · 2026-12-08 02:50 UTC
+
+Tipping the book's top back toward her face now.
+
+**Aaron** · 2026-12-08 02:50 UTC
+
+How can we accessorize the bird in this scene?  Give me some options
+
+**Claude** · 2026-12-08 02:50 UTC
+
+Draft 4 is ready with the book tipped back about 20° more, so the page now faces up toward her eyes (attached, and updated on the [canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd)). Her hand still holds it at the bottom.
+
+**Claude** · 2026-12-08 02:50 UTC
+
+Here are some accessories that fit "comfortable" and "living hat". Each would be one item sized to her, with her crest, face, wing patch and tail still showing:
+
+1. **Nightcap.** A little striped slate-blue and cream cap with a bobble, slumped over to one side with her crest poking out. It's the skill's "sleepy" accessory and reads as pure coziness. This is my pick.
+2. **Tiny knitted scarf.** A loose, chunky mustard (#f2b632) scarf with the ends trailing down over the girl's hair. It's snug and fits December.
+3. **Her own mini reading glasses.** Tiny round glasses pushed down her beak, eyes closed, as if she dozed off "reading along". It's a callback to Senior reviewer and ties her to the book.
+4. **A small blanket.** A scrap of soft plum (#8c6b8f) blanket tucked around her body like a nest lining, so she's literally tucked in on the girl's head.
+5. **A sleep mask.** A tiny terracotta mask pushed up onto her forehead under the crest. It's funny, but it's the riskiest for keeping her face readable.
+
+I'd go with the nightcap, or the nightcap plus the scarf if you want two. Tell me which and I'll draw it.
+
+**Aaron** · 2026-12-08 02:51 UTC
+
+Okay, you just angled the book more to the floor.  It needs to be pivoted in the other direction.
+
+Let's try the blanket
+
+**Claude** · 2026-12-08 02:51 UTC
+
+Got it: pivoting the book the other way, then tucking her into a little blanket.
+
+**Claude** · 2026-12-08 02:52 UTC
+
+Draft 5 is ready (attached, and updated on the [canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd)).
+
+- **Book:** pivoted the other way. The open page now tilts up toward her eyes and the spine leans out into the room.
+- **Blanket:** a small plum blanket draped over her shoulders like a shawl, with a lighter rolled edge at the top and a fold. Her white wing patch and her tail still show below it.
+
+I first tried tucking the blanket around her lower body, but it read as a purple ring on the girl's head, so I went with the shawl.
+
+**Aaron** · 2026-12-08 02:54 UTC
+
+Don't like the blanket.  Let's try a nightcap.
+
+Visible cover of the book still resembles a front cover, but we need back cover visible.
+
+**Claude** · 2026-12-08 02:54 UTC
+
+Swapping the blanket for a nightcap and giving the book a plain back cover with a blurb and barcode.
+
+**Claude** · 2026-12-08 02:54 UTC
+
+Draft 6 is ready (attached, and updated on the [canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd)).
+
+- **Nightcap:** in place of the blanket, a slate-blue cap with cream stripes and a cream band. It slumps over the back of her head and its bobble droops behind her. Her crest sweeps back over it, so the crest stays fully visible.
+- **Book:** the cover we see is now a back cover. It has no title label, just a few lines of blurb and a small white barcode at the bottom.
+
+**Aaron** · 2026-12-08 02:55 UTC
+
+great.  finalize it, and start on an animation.
+
+**Claude** · 2026-12-08 02:55 UTC
+
+Exporting the final files first, then I'll propose animation beats for you to approve.
+
+*[2026-12-08 02:57 UTC] Claude proposed a skill update (cockatiel-series).*
+
+**Claude** · 2026-12-08 02:57 UTC
+
+"Tiny bird. Living hat." is now canonical image #13, and the animation beats below need your OK before I render.
+
+**Please add these new and changed files to the project:**
+- `images/living-hat/`: the PNG (2160 × 2160), the SVG and the `.md`
+- `scripts/gen13/` and `canvas/HeadPerch.dc.html`
+- updated `canvas/canvas.json`, `README.md`, `restore.sh`, `skill/SKILL.md`, `skill/reference/canonical-images.md` and `skill/reference/ideas.md` ("Head perch" is off the list, which renumbers the rest)
+
+I also proposed the skill update in the card above: the #13 row, the nightcap recipe and the reading-book rule.
+
+**Proposed animation beats (about 9 s, with no "Huh?" gag, since the girl is in on it):**
+1. **0–1.5 s:** a quiet start. She reads; the bird dozes on her head, breathing slowly, with the cap's bobble barely swaying.
+2. **1.5–2.5 s:** she turns a page (a papery "fwip"). Her head moves with it, the bird sways and re-grips with two tiny taps, and the bobble swings.
+3. **2.5–4 s:** her head slowly dips as she reads down the page. The bird slides forward a little, opens one sleepy eye, shuffles back up with two tiny steps and fluffs (a soft ruffle).
+4. **4–5.5 s:** still reading, without looking up, she reaches up and gives the bird a little pat, the way you'd straighten a hat. The bird leans into her hand, eye closing into the happy arch, with a contented chirr.
+5. **5.5–7 s:** her hand goes back to the book and the bird sinks deeper into the hair with a tiny sigh, landing exactly on the still.
+6. **7–9 s:** the caption fades in while the scene holds.
+
+Shall I go ahead with these, or change any beat?
+
+*[2026-12-08 02:57 UTC] Aaron set a new rule in the project chat, passed on by the coordinator: "When you show me new skill changes to approve, please provide a diff of what actually changed."*
+
+**Claude** · 2026-12-08 02:57 UTC
+
+Here's the diff for the skill update you just saved. From now on I'll include a diff like this with every skill proposal.
+
+```diff
+@@ Accessories and clothing @@
+-- **Sleepy:** a nightcap.
++- **Sleepy or cozy:** a nightcap (canonical image #13): slate blue (#6b7fa8) with two cream (#eef1f7) stripes and a cream band, slumped over the back of her head, with a cream bobble drooping behind. Redraw her crest over the cap so it stays fully visible.
+
+@@ Settings @@
+-... with a sill she sits on (idea #8). Design it with the person, ...
++... with a sill she sits on (idea #7). Design it with the person, ...
+
+@@ Canonical images @@
+ | 12 | Tiny bird. Stealth master. | Upstairs landing, day | ... Also animated (9 s). |
++| 13 | Tiny bird. Living hat. | Girl's room, day | Fluffed up in a striped nightcap, eyes happily closed, she has settled into the girl's hair on top of her head while the girl reads on her beanbag. Sets how to draw a person reading: the book's spine points away from them and its open pages tilt up toward their eyes. |
+```
+
+The idea number changed because "Head perch" came off the ideas list, which moved the sunroom idea from #8 to #7. The same edits went into the bundle's `skill/SKILL.md` copy.
+
+**Aaron** · 2026-12-08 02:59 UTC
+
+Script looks great,  Let's try it out.
+
+**Claude** · 2026-12-08 02:59 UTC
+
+Starting by making the still's script poseable frame by frame, then I'll check key frames before rendering.
+
+**Claude** · 2026-12-08 03:03 UTC
+
+Animation draft 1 is ready: 9.2 s, attached with sound and as a silent copy. Please have a listen, since I can only check the sound by its levels.
+
+It follows the beats you approved:
+- **0–1.6 s:** she dozes and breathes.
+- **1.6–2.2 s:** a page turn ("fwip"). The page lifts, narrows to an edge and settles. The bird sways, re-grips with two taps, and her bobble swings.
+- **2.4–4.3 s:** the girl's head dips and the bird tips forward toward her forehead. One sleepy eye opens, she takes two tippy-tap steps back up, the eye closes, and she fluffs up with a ruffle.
+- **4.3–6.3 s:** the girl's far hand comes up from behind her head, still without looking up, and pats twice with a soft thump each time. Only the fingers show over the bird's back. The bird leans back into it with a contented chirr, and then the hand goes back to the book.
+- **6.35–7 s:** a tiny breathy sigh as the bird sinks in. It lands exactly on the still at 7.0 s, and the caption fades in from 7.2 s.
+
+**Aaron** · 2026-12-08 03:06 UTC
+
+Shouldn't pet the bird's back.  What is she scratches the bird's forehead
+
+**Claude** · 2026-12-08 03:06 UTC
+
+Good call. Switching the pats to forehead scritches, with her bowing into them as in Total bliss.
+
+**Claude** · 2026-12-08 03:07 UTC
+
+Animation draft 2 is ready (attached, with sound and silent). The pats are now forehead scritches. At about 4.3 s the girl's far hand reaches up behind her head, still without looking up, and its fingertips work the bird's forehead just in front of her crest from 4.9 to 5.7 s, with the soft fingernail-in-feathers sound from Total bliss. The bird bows her head into the scritches with two contented chirrs. Then the hand goes back to the book and everything else plays as before, landing on the still at 7.0 s.
+
+**Aaron** · 2026-12-08 03:11 UTC
+
+Awesome. Finalize the whole thing.
+
+**Claude** · 2026-12-08 03:11 UTC
+
+Saving the final animation files first, then the showcase, skill, history and pull request.
+
+*[2026-12-08 03:12 UTC] Claude proposed a skill update (cockatiel-series).*
+
+**Claude** · 2026-12-08 03:12 UTC
+
+Here's the diff for the skill update I just proposed in the card above. It marks #13 as animated:
+
+```diff
+@@ Canonical images, row 13 @@
+-... Sets how to draw a person reading: the book's spine points away from them and its open pages tilt up toward their eyes. |
++... Sets how to draw a person reading: the book's spine points away from them and its open pages tilt up toward their eyes. Also animated (9.2 s). |
+
+@@ Animations @@
+-A canonical image can be turned into a short animated clip (all twelve canonical images are animated; ...
++A canonical image can be turned into a short animated clip (all thirteen canonical images are animated; ...
+-... The storyboard patterns for each kind of scene (alone, intruder, affection, tender, countdown, pretending) are in `animation.md`.
++... The storyboard patterns for each kind of scene (alone, intruder, affection, tender, countdown, pretending, cozy) are in `animation.md`.
+```
+
+The details are in the reference file `animation.md`, which isn't part of the card: a new "Cozy scenes" storyboard pattern and three motion recipes (riding on a person's head, turning a page, and reaching behind the head to scratch). Still working on the history and the pull request.
+
+## Project chat (Nov 27 – Dec 8)
 
 _The project's main conversation, where Aaron asked for each piece of work and Claude (as the project coordinator) started the threads above and summarized results. Messages that only announce a new thread are left out._
 
@@ -4932,3 +5161,27 @@ Clicking on a thumbnail in the showcase.html page should bring up the full size 
 **Claude** · 2026-12-07 01:31 UTC
 
 I'll rework the showcase page to show one thumbnail per cartoon, with links to the full-size image and animation.
+
+**Claude** · 2026-12-07 01:34 UTC
+
+The new showcase layout is ready in [PR 16](https://github.com/AaronGreenhouse/tiny-bird/pull/16). Each cartoon now has one clickable thumbnail with a full-size image link under it, plus an animation link where there is one, so the promo has only the image link. The online Showcase canvas is unchanged. There's a skill card in the thread to save.
+
+**Aaron** · 2026-12-08 02:18 UTC
+
+Let's work on "head perch", using the girl.  She is sitting on her bean bag chair (see "big heart") reading a book.  Bird is on her head looking extremely important.
+
+**Claude** · 2026-12-08 02:18 UTC
+
+Starting on Head perch with the girl reading on her bean bag and the bird very important on her head.
+
+**Claude** · 2026-12-08 02:21 UTC
+
+The first Head perch draft is on the [Tiny Bird canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd). The girl reads on her terracotta beanbag while the bird stands on her head, chest out and beak up. The proposed caption is "Tiny bird. / Head honcho." A tiny gold crown is an option if you want her to look even more important.
+
+**Aaron** · 2026-12-08 02:57 UTC
+
+New rule: When you show me new skill changes to approve, please provide a diff of what actually changed.
+
+**Claude** · 2026-12-08 02:57 UTC
+
+I added that rule to the project instructions. You'll also get a diff for the Living hat skill update that's waiting for your approval now.

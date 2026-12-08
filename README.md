@@ -12,7 +12,7 @@ The method is simple. When I create a new character or setting, I iterate with C
 
 This parallels writing a program. The skill is the specification and the shared library, each image is built on top of it, and refining the specification once saves rework on every image that follows. I expect this experience to improve how I use Claude Code on other projects.
 
-This repo holds everything behind the series: the `cockatiel-series` skill (style guide and character record), the twelve canonical images and the animations, the canvas source, and the Python scripts that draw it all.
+This repo holds everything behind the series: the `cockatiel-series` skill (style guide and character record), the thirteen canonical images and the animations, the canvas source, and the Python scripts that draw it all.
 
 <table>
   <tr>
@@ -32,13 +32,14 @@ This repo holds everything behind the series: the `cockatiel-series` skill (styl
   <tr>
     <td align="center" width="20%"><a href="images/clean-freak/"><img src="images/clean-freak/tiny-bird-clean-freak.png" width="160" alt="Tiny bird. Clean freak."></a><br><sub>#11. Clean freak</sub></td>
     <td align="center" width="20%"><a href="images/stealth-master/"><img src="images/stealth-master/tiny-bird-stealth-master.png" width="160" alt="Tiny bird. Stealth master."></a><br><sub>#12. Stealth master</sub></td>
+    <td align="center" width="20%"><a href="images/living-hat/"><img src="images/living-hat/tiny-bird-living-hat.png" width="160" alt="Tiny bird. Living hat."></a><br><sub>#13. Living hat</sub></td>
   </tr>
 </table>
 
 - **Showcase on the web:** https://aarongreenhouse.github.io/tiny-bird/ (GitHub Pages), a thumbnail of every canonical image with links to the full-size image and its animation, plus the promos
 - **Series canvas:** https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd ("Tiny Bird"), the working canvas with every draft and sheet
 - **Showcase canvas:** https://claude.ai/artifact/WPHE1v9Af1XUcwQsLEcZHc ("Tiny Bird Showcase"), finished work only, for sharing. [`showcase.html`](showcase.html) shows the same work as a page of thumbnails with links, published on GitHub Pages and also viewable offline from a local clone.
-- **History:** bundle made November 27, 2026; family characters added November 28; the older brother, image #9 and its animation added November 29; image #10 added December 1; moved to GitHub December 2, 2026; image #11 added December 4; image #12 and its animation added December 5; the logo corrected (tail behind the perch) December 6; the first promo, "Happy Hanukkah", added December 7; the showcase published on GitHub Pages December 7.
+- **History:** bundle made November 27, 2026; family characters added November 28; the older brother, image #9 and its animation added November 29; image #10 added December 1; moved to GitHub December 2, 2026; image #11 added December 4; image #12 and its animation added December 5; the logo corrected (tail behind the perch) December 6; the first promo, "Happy Hanukkah", added December 7; the showcase published on GitHub Pages December 7; image #13 and its animation added December 8, 2026.
 
 ## How this repo is updated
 
@@ -57,7 +58,7 @@ The full steps are in "GitHub repo" in [`skill/SKILL.md`](skill/SKILL.md).
 | `skill/SKILL.md` | A copy of the `cockatiel-series` skill. The live skill in your account is the master. This copy is a backup and a reference. |
 | `skill/reference/` | The skill's reference files, which the skill reads from here: `drawings.md` (SVG code for the bird, the girl, the man, the mother, the older brother, the sister, the boy and the computer), `settings.md` (home office, girl's room, kitchen, upstairs landing, any room), `canonical-images.md`, `animation.md` and `ideas.md` (the ideas for future images). These files are the only copy of that material, so keep them in this project. |
 | `images/<title>/` | Each canonical image as a PNG (2160 × 2160), an SVG (fonts embedded) and an `.md` description of how it was made and refined. |
-| `animation/` | "Snack burglar", "Chief inspector", "Mighty dreams", "Mighty dreams (revisited)", "Fluff factory", "Senior reviewer", "Total bliss", "Big heart", "Pure dinosaur", "Kitchen timer", "Clean freak" and "Stealth master", each as an MP4 with sound, a silent MP4 and an `-animation.md` description. |
+| `animation/` | "Snack burglar", "Chief inspector", "Mighty dreams", "Mighty dreams (revisited)", "Fluff factory", "Senior reviewer", "Total bliss", "Big heart", "Pure dinosaur", "Kitchen timer", "Clean freak", "Stealth master" and "Living hat", each as an MP4 with sound, a silent MP4 and an `-animation.md` description. |
 | `images/family-lineup/` | The approved character lineup as a PNG (3840 × 2160) and an SVG (1920 × 1080, fonts embedded): the man, the mother, the older brother, the girl with the bird, the sister and the boy, to scale. It's a character sheet, not a canonical image. |
 | `images/title-card/` | The series title card, "Tiny bird. Whole flock." (SVG 2400 × 800 with outlined text, PNG 4800 × 1600 and 2400 × 800, `.md`): a web header with the logo and all six people peeking up at the bird. |
 | `images/logo/` | The series logo (SVG, transparent PNG, `.md`): "Tiny / Bird" and the bird on a forked branch perch (her tail passes behind it), on a sand sign shaped like a cage. |
@@ -66,9 +67,9 @@ The full steps are in "GitHub repo" in [`skill/SKILL.md`](skill/SKILL.md).
 | `images/variants/` | Example outfit sheets (PNG, 1920 × 1080): four looks each for the man, the mother, the older brother, the girl, the sister and the boy, and four accessory moods for the bird. They're examples, not a closed list. |
 | `showcase.html` | The showcase as a web page: thumbnails of the canonical images and promos, each opening the full-size image, with a link to the animation under each canonical image. It opens from a local clone by double-clicking (no server or build step). It uses the repo's own PNGs and MP4s by relative path. Written by `scripts/showcase/local.py`. |
 | `index.html`, `.nojekyll` | For GitHub Pages: `index.html` sends the site's front page to `showcase.html`, and `.nojekyll` makes Pages serve the files as they are, without a Jekyll build. |
-| `showcase/` | The source of the Tiny Bird Showcase canvas (`canvas.json` and 26 `*.dc.html` artboards): the title card on top, then the twelve animated canonical images in a grid three pairs wide, each with its animation (with sound) beside it, and a "Promos" row below. |
+| `showcase/` | The source of the Tiny Bird Showcase canvas (`canvas.json` and 28 `*.dc.html` artboards): the title card on top, then the thirteen animated canonical images in a grid three pairs wide, each with its animation (with sound) beside it, and a "Promos" row below. |
 | `canvas/` | The source of every artboard on the Tiny Bird canvas (`*.dc.html`) and the board layout (`canvas.json`). These are the master copy of images #1 and #2, which were drawn directly as HTML. |
-| `scripts/` | The Python scripts that generate images #3–#12, the animations and the family lineup (see below). |
+| `scripts/` | The Python scripts that generate images #3–#13, the animations and the family lineup (see below). |
 | `fonts/` | Space Grotesk 700 and Inter 400 (`.woff2`), which the renderers load for the caption. |
 | `restore.sh` | Copies the scripts and fonts back into the folder layout they expect. |
 | `project-instructions.md` | A draft of the instructions to paste into the Claude project. |
@@ -101,6 +102,8 @@ The full steps are in "GitHub repo" in [`skill/SKILL.md`](skill/SKILL.md).
 | 11 (animated) | Clean freak, 9.6 s with sound | Kitchen, lunchtime | `scripts/anim11/` |
 | 12 | Tiny bird. Stealth master. | Upstairs landing, day | `scripts/gen12/scene.py` |
 | 12 (animated) | Stealth master, 9 s with sound | Upstairs landing, day | `scripts/anim12/` |
+| 13 | Tiny bird. Living hat. | Girl's room, day | `scripts/gen13/scene.py` |
+| 13 (animated) | Living hat, 9.2 s with sound | Girl's room, day | `scripts/anim13/` |
 
 **Character sheet:** "Tiny bird. The family. (character lineup)", 1920 × 1080, in the canvas's second row. Source: `canvas/FamilyLineup.dc.html`, made by `scripts/lineup/scene.py`.
 
@@ -121,7 +124,7 @@ Promos are fun, standalone images for an occasion (a holiday, an announcement) t
 The scripts were written in Claude's cloud workspace and use absolute paths under `/home/claude/`. To use them again in a new chat:
 
 1. Clone this repo (or upload the bundle, or just its `scripts/` and `fonts/` folders, to the chat or the project).
-2. Run `sh restore.sh` (or ask Claude to). Wherever the repo sits, it copies everything back to `/home/claude/gen3` to `gen12`, `anim`, `anim1`, `anim7`, `anim8`, `anim9` and `lineup`, and the fonts to `/home/claude/export/`.
+2. Run `sh restore.sh` (or ask Claude to). Wherever the repo sits, it copies everything back to `/home/claude/gen3` to `gen13`, `anim`, `anim1`, `anim7`, `anim8`, `anim9` and `lineup`, and the fonts to `/home/claude/export/`.
 3. Each image's scene script writes `inner.svg` (the artwork) next to itself. Its `render*.py` turns that into a PNG at 2160 × 2160 (Playwright, Chromium), with the caption in HTML.
 
 How each one runs:
@@ -151,6 +154,7 @@ How each one runs:
 - **#10 Kitchen timer:** `python3 gen10/scene.py`, then `python3 gen10/render.py out.png 2` (2160 × 2160) and `python3 gen10/export_svg.py out.svg`. The defaults reproduce the final image. Its kitchen code is copied from `gen6/scene.py` (image #6), so it runs on its own. `gen10/birdfn.py` holds `bird()`, the side-view contact-call pose (lean, head lift, crest up, beak opening and shriek lines are all arguments); `mug()` draws a logo mug (the logo comes from `gen10/logo_inner.svg`, cut from `images/logo/tiny-bird-logo.svg`); `millet()` draws one millet spray. `FX`, `FY` and `S` move the bird; `GX`, `GY` move the girl; `MUGX`, `BCX` and `PLX` move her mug, the bird's mug and the millet plate. `gen10/build.py` writes the canvas artboard (`canvas/WhereDidYouGo.dc.html`).
 - **#11 Clean freak:** `python3 gen11/scene.py`, then `python3 gen11/render.py out.png 2` (2160 × 2160) and `python3 gen11/export_svg.py out.svg`. The defaults reproduce the final image. It reads `person()` from `lineup/scene.py` for the sister, so restore `lineup` too. `POSE=wipe` draws the rejected mid-wipe pose (head down on the table, ghost head, swish arcs), handy for an animation; `FLOWERS=1` adds a jug of flowers. `gen11/build.py` writes the canvas artboard (`canvas/BeakCleaning.dc.html`).
 - **#12 Stealth master:** `python3 gen12/scene.py`, then `cd gen12 && node render.js out.png 2` (2160 × 2160; Node Playwright, with the caption and alt text from `caption.html`) and `python3 gen12/export_svg.py out.svg`. The defaults reproduce the final image. It reads `person()`, `arm()` and the awake bird from `lineup/scene.py`, so restore `lineup` too. `FL`, `WALLX`, `RY` set the floor line, the near wall and the handrail; `BS`, `BLEAN` the bird's scale and lean; `GX`, `GY` the boy. `portrait()` draws one framed school photo (`away=True` mirrors it, as for the older brother). `render.js` writes `body.html`, which `gen12/build.py` wraps into the canvas artboard (`canvas/HidingInPlainSight.dc.html`).
+- **#13 Living hat:** `python3 gen13/scene.py`, then `cd gen13 && node render.js out.png 2` (2160 × 2160; Node Playwright, with the caption and alt text from `caption.html`) and `python3 gen13/export_svg.py out.svg`. The defaults reproduce the final image. It runs on its own: `room.py` is the day room from `gen3/scritch.py`, and the girl and beanbag are copied from `gen4/scene.py`. `GX` moves the girl, `GT` tilts her head, `BR` pivots the book, `BL` and `HR` set the bird's lean and head angle, `TL` lifts her tail. `render.js` writes `body.html`, which `gen13/build.py` wraps into the canvas artboard (`canvas/HeadPerch.dc.html`).
 - **Family lineup:** `python3 lineup/scene.py`, then `python3 lineup/render.py out.png 2` (3840 × 2160) and `python3 lineup/export_svg.py out.svg`. `person(kind, height, head_radius)` draws each character standing, facing right, feet at (0, 0); `arm()` draws the hanging arm. The render uses the system Chrome at `/usr/bin/google-chrome`. To refresh the canvas artboard, put the new `inner.svg` inside the `<svg>` of `canvas/FamilyLineup.dc.html`.
 - **Outfit and accessory sheets:** `python3 lineup/variants.py` writes `var_<kind>.svg` for man, mother, elder (the older brother), girl, sister, brother (the boy) and bird; `python3 lineup/render_var.py <kind> out.png 2` renders one. It reuses `person()` from `lineup/scene.py`. Canvas artboards: `canvas/Variants*.dc.html`.
 - **Logo:** `python3 logo/final.py out.svg 400` writes the logo's SVG elements (S = 400, the side of the square holding "Tiny / Bird"). Wrap them in `<svg viewBox="10 34 910 748">`, or render a transparent PNG with `python3 logo/shot_t.py out.svg out.png 910 748 2.3736 "10 34 910 748"` (2160 wide). `logo/logo5.py` draws the sign (`logo(X, Y, S, ..., style='arch')`; `plain` and `faint` are the rejected border options), `logo/outline.py` converts text to Space Grotesk outlines (needs `fonttools`, `brotli` and `uharfbuzz`, and reads `sg700.woff2` from `/home/claude/export/`), and `logo/birdparts.py` is the bird.
@@ -169,6 +173,7 @@ How each one runs:
 - **Kitchen timer animation:** `scripts/anim10/` (restored to `/home/claude/anim10`). It cuts the still's room out of `gen10/scene.py`, so restore `gen10` too, and run `python3 gen10/scene.py` and `python3 gen10/render.py /tmp/x.png` once (for `gen10/page.html`), then `python3 anim10/page.py` once. `python3 anim10/check.py` confirms `build(STILL)` reproduces the still (0 pixels different), and the clip matches it at 6.1 s. `python3 anim10/film.py keys 0.42 2.3 4.65 5.5 6.1 7.17 7.8 9.7` draws check frames, `python3 anim10/film.py full video.mp4` renders the video, and `python3 anim10/audio.py` makes `sfx.wav` (footsteps, seed crunches, peeps, clock ticks, WHEEEP?!, chirr). Mux with the ffmpeg line below.
 - **Clean freak animation:** `scripts/anim11/` (restored to `/home/claude/anim11`). It executes the still's own code from `gen11/scene.py` in segments, so restore `gen11` and `lineup` too; then run `python3 anim11/page.py` once (it renders the still once if needed). `python3 anim11/check.py` confirms `build(STILL)` reproduces the still (0 pixels different), and `python3 anim11/frames.py` confirms the clip matches it at 7.3 s. `python3 anim11/film.py keys 1.1 1.6 2.5 4.75 5.3 6.4 7.3` draws check frames, `python3 anim11/film.py full video.mp4` renders the video, and `python3 anim11/audio.py` makes `sfx.wav` (fork clinks, tea sips, fwips, toe taps, chirps, tings, "Huh?"). `frames.wipe_pose()` is a reusable per-frame solver that puts her beak on a target point by lean, head turn and a small foot shift. Mux with the ffmpeg line below.
 - **Stealth master animation:** `scripts/anim12/` (restored to `/home/claude/anim12`). It carries the still's own code from `gen12/scene.py` verbatim and redraws only the bird, her tail, the boy and a butterfly, so restore `gen12` and `lineup` too. Python Playwright isn't needed: frames go through Node. Run `node gen12/render.js /tmp/x.png` (from `gen12`) once for `gen12/page.html`, then `python3 anim12/page.py` once. `python3 anim12/ascene.py` confirms `build()` returns the still's SVG text exactly, and `python3 anim12/frames.py` confirms the clip matches the still at 6.9 s. `python3 anim12/dump.py keys 0.7 1.6 2.8 3.5 4.45 5.8` then `node anim12/film.js keys` draws check frames; `python3 anim12/dump.py full` then `node anim12/film.js full video.mp4` renders the video; `python3 anim12/audio.py` makes `sfx.wav` (wave swishes, ruffle, tippy taps, fmp, tiks, "Hmm", tail swishes). Mux with the ffmpeg line below.
+- **Living hat animation:** `scripts/anim13/` (restored to `/home/claude/anim13`). `ascene.py` holds the text of `gen13/scene.py` with the moving parts read from per-frame settings, so restore `gen13` too. Frames go through Node. Run `python3 gen13/scene.py` and `node gen13/render.js /tmp/x.png` (from `gen13`) once, then `python3 anim13/page.py` once. `python3 anim13/ascene.py` confirms `build({})` returns the still's SVG text exactly, and `python3 anim13/frames.py` confirms the clip matches the still at 7.0 s. `python3 anim13/dump.py keys 1.85 3.4 4.05 5.2 6.6` then `node anim13/film.js keys` draws check frames; `python3 anim13/dump.py full` then `node anim13/film.js full video.mp4` renders the video; `python3 anim13/audio.py` makes `sfx.wav` (page turn, taps, ruffle, scritches, chirrs, sigh). Mux with the ffmpeg line below.
 
 **Adding the sound:** each animation's `audio.py` writes `sfx.wav`, which is muxed onto the silent render with ffmpeg:
 
@@ -180,7 +185,7 @@ Images #1 and #2 have no image scripts (their animations, `anim1` and `anim2`, c
 
 ## The showcase canvas
 
-"Tiny Bird Showcase" (https://claude.ai/artifact/WPHE1v9Af1XUcwQsLEcZHc, made November 30, 2026) holds only finished work, for sharing the series. The title card ("Tiny bird. Whole flock.", 4800 × 1600) runs across the top. Below it, the canonical images sit in series order in a grid of pairs, three pairs to a row (twelve pairs since December 5, 2026, when "Stealth master" was added): each image (1080 × 1080, the 2160 PNG) with its animation right beside it (the MP4 with sound, with the still as its poster, controls on, looping). Below the grid, a "Promos" row holds the finished promos (images only, no animation), starting with "Happy Hanukkah" (added December 7, 2026). No drafts, sketches, variant sheets, lineups or logo boards go on it.
+"Tiny Bird Showcase" (https://claude.ai/artifact/WPHE1v9Af1XUcwQsLEcZHc, made November 30, 2026) holds only finished work, for sharing the series. The title card ("Tiny bird. Whole flock.", 4800 × 1600) runs across the top. Below it, the canonical images sit in series order in a grid of pairs, three pairs to a row (thirteen pairs since December 8, 2026, when "Living hat" was added): each image (1080 × 1080, the 2160 PNG) with its animation right beside it (the MP4 with sound, with the still as its poster, controls on, looping). Below the grid, a "Promos" row holds the finished promos (images only, no animation), starting with "Happy Hanukkah" (added December 7, 2026). No drafts, sketches, variant sheets, lineups or logo boards go on it.
 
 The artboards show uploaded copies of the PNGs and MP4s by their asset address (`/_blob/<id>`) on that canvas, so the files in `showcase/` only work on it. `scripts/showcase/build.py` writes them: to add a new finished image, upload its PNG and MP4 to the showcase canvas, add a line to `items` with the two new asset ids, and run it (it writes to `/home/claude/showcase/project/`). For a new promo, upload just its PNG and add a line to `promos`.
 
@@ -190,20 +195,19 @@ The artboards show uploaded copies of the PNGs and MP4s by their asset address (
 
 ### Viewing the showcase locally
 
-The `showcase/` files don't render in a local clone, because their `/_blob/` addresses exist only on the online canvas. For a local view, open [`showcase.html`](showcase.html) at the repo root in any browser (double-click it; no server needed). Its layout differs from the canvas (since December 7, 2026): the title card on top, then the twelve images in series order as thumbnails, four per row (three, two or one on narrower windows). Clicking a thumbnail opens the full-size 2160 PNG. Under each thumbnail are its headline and two links: "Full-size image" (the PNG) and "Animation (<length>, with sound)" (the MP4 with sound, which the browser plays on its own page). The "Promos" section below uses the same thumbnails, with only the image link, since promos have no animation.
+The `showcase/` files don't render in a local clone, because their `/_blob/` addresses exist only on the online canvas. For a local view, open [`showcase.html`](showcase.html) at the repo root in any browser (double-click it; no server needed). Its layout differs from the canvas (since December 7, 2026): the title card on top, then the thirteen images in series order as thumbnails, four per row (three, two or one on narrower windows). Clicking a thumbnail opens the full-size 2160 PNG. Under each thumbnail are its headline and two links: "Full-size image" (the PNG) and "Animation (<length>, with sound)" (the MP4 with sound, which the browser plays on its own page). The "Promos" section below uses the same thumbnails, with only the image link, since promos have no animation.
 
 `scripts/showcase/local.py` writes it, using the files in `images/` and `animation/` by relative path. To add a new finished image, add a line to `ITEMS` in series order (folder name, headline, animation length, alt text) and run `python3 scripts/showcase/local.py` from the repo. Promos go in `PROMOS` (folder name, title, alt text) and appear in a "Promos" section below the grid, using the PNGs in `promos/`. It stops with a list of any PNG or MP4 that's missing.
 
 ## Still to come
 
-The skill's "Ideas for future images" lists nine scenarios not yet made ("Fluff storm" became image #9, "Where'd you go?!" became image #10, "Beak cleaning" became image #11 and "Hiding in plain sight" became image #12):
+The skill's "Ideas for future images" lists eight scenarios not yet made ("Fluff storm" became image #9, "Where'd you go?!" became image #10, "Beak cleaning" became image #11, "Hiding in plain sight" became image #12 and "Head perch" became image #13):
 
-1. Head perch
-2. Sink sprint (best as an animation)
-3. Love hurts
-4. Forearm perch
-5. Beak grinding (cartoon)
-6. Random acts of violence
-7. Clearing the table
-8. Geese (the sunroom)
-9. Chores
+1. Sink sprint (best as an animation)
+2. Love hurts
+3. Forearm perch
+4. Beak grinding (cartoon)
+5. Random acts of violence
+6. Clearing the table
+7. Geese (the sunroom)
+8. Chores

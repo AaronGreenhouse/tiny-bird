@@ -197,9 +197,24 @@
    "title": "Tiny bird. Stealth master. (animation, 9 s)",
    "is_interactive": true
   },
+  "LivingHat.dc.html": {
+   "x": 0,
+   "y": 7720,
+   "w": 1080,
+   "h": 1080,
+   "title": "Tiny bird. Living hat."
+  },
+  "LivingHatAnimation.dc.html": {
+   "x": 1160,
+   "y": 7720,
+   "w": 1080,
+   "h": 1080,
+   "title": "Tiny bird. Living hat. (animation, 9.2 s)",
+   "is_interactive": true
+  },
   "PromoHappyHanukkah.dc.html": {
    "x": 0,
-   "y": 8020,
+   "y": 9460,
    "w": 1080,
    "h": 1080,
    "title": "Tiny bird. Happy Hanukkah. (promo)"
@@ -231,12 +246,14 @@
   "CleanFreakAnimation.dc.html",
   "StealthMaster.dc.html",
   "StealthMasterAnimation.dc.html",
+  "LivingHat.dc.html",
+  "LivingHatAnimation.dc.html",
   "PromoHappyHanukkah.dc.html"
  ],
  "notes": {
   "promos": {
    "x": 0,
-   "y": 7720,
+   "y": 9160,
    "text": "Promos",
    "kind": "title1",
    "maxW": 7520
