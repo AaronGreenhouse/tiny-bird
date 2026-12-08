@@ -204,6 +204,13 @@
       "w": 1080,
       "x": 0,
       "y": 4800
+    },
+    "HeadPerch.dc.html": {
+      "h": 1080,
+      "title": "Tiny bird. Living hat.",
+      "w": 1080,
+      "x": 15920,
+      "y": 0
     }
   },
   "createdOnFiles": {
@@ -237,6 +244,7 @@
     "WhereDidYouGo.dc.html",
     "BeakCleaning.dc.html",
     "HidingInPlainSight.dc.html",
+    "HeadPerch.dc.html",
     "FamilyLineup.dc.html",
     "VariantsMan.dc.html",
     "VariantsMother.dc.html",
