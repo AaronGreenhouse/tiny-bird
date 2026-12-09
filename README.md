@@ -201,7 +201,7 @@ The `showcase/` files don't render in a local clone, because their `/_blob/` add
 
 ## Still to come
 
-The skill's "Ideas for future images" lists ten scenarios not yet made ("Fluff storm" became image #9, "Where'd you go?!" became image #10, "Beak cleaning" became image #11, "Hiding in plain sight" became image #12 and "Head perch" became image #13):
+The skill's "Ideas for future images" lists eleven scenarios not yet made ("Fluff storm" became image #9, "Where'd you go?!" became image #10, "Beak cleaning" became image #11, "Hiding in plain sight" became image #12 and "Head perch" became image #13):
 
 1. Sink sprint (best as an animation)
 2. Love hurts
@@ -213,3 +213,4 @@ The skill's "Ideas for future images" lists ten scenarios not yet made ("Fluff s
 8. Chores
 9. Crumb detective
 10. Fluffy potato
+11. Morning zoomies
