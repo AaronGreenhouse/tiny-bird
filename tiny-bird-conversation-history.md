@@ -42,7 +42,8 @@ It also includes the earlier "Tiny Bird: Images 1–6" chat, where images #1 to 
 - Publish the showcase on GitHub Pages (Dec 7)
 - Showcase page: thumbnails with links (Dec 7)
 - Image #13 and animation: Living hat (the "Head perch" idea) (Dec 8)
-- Project chat (Nov 27 – Dec 8)
+- Ideas #9 and #10: Crumb detective and Fluffy potato (Dec 9)
+- Project chat (Nov 27 – Dec 9)
 
 ## Images 1–6: the "Tiny Bird: Images 1–6" chat (Nov 25–27)
 
@@ -4500,7 +4501,27 @@ Here's the diff for the skill update I just proposed in the card above. It marks
 
 The details are in the reference file `animation.md`, which isn't part of the card: a new "Cozy scenes" storyboard pattern and three motion recipes (riding on a person's head, turning a page, and reaching behind the head to scratch). Still working on the history and the pull request.
 
-## Project chat (Nov 27 – Dec 8)
+## Ideas #9 and #10: Crumb detective and Fluffy potato (Dec 9)
+
+**Aaron** · 2026-12-09 03:15 UTC
+
+two new ideas for cartoons:
+
+Tiny bird.  Crumb detective.  Bird wonders the floor (or tabletop) pecking at tiny crumbs.  Wears a Sherlock Holmes outfit with magnifying glass.
+
+Tiny bird.  Fluffy potato.  Compares bird to a potato.
+
+_Files delivered in this thread: `skill/reference/ideas.md`, `README.md`, `tiny-bird-conversation-history.md`, and [pull request #18](https://github.com/AaronGreenhouse/tiny-bird/pull/18)_
+
+**Claude** · 2026-12-09 03:22 UTC
+
+Crumb detective and Fluffy potato are now ideas #9 and #10, and [PR 18](https://github.com/AaronGreenhouse/tiny-bird/pull/18) is ready for you to merge. The ideas list lives in `skill/reference/ideas.md` now, not in the skill file itself, so there's no skill card to save this time. The diff is below.
+
+Crumb detective has her in a deerstalker cap with a magnifying glass, pecking crumbs. The cap sits under her crest, so her signature look stays visible. Fluffy potato keeps her real shape, plump and fluffed, never a plain ball. For each one, the setting and the gag are left for us to decide when we draw it.
+
+After merging, add the updated `skill/reference/ideas.md`, `README.md` and `tiny-bird-conversation-history.md` to the project.
+
+## Project chat (Nov 27 – Dec 9)
 
 _The project's main conversation, where Aaron asked for each piece of work and Claude (as the project coordinator) started the threads above and summarized results. Messages that only announce a new thread are left out._
 
@@ -5185,3 +5206,19 @@ New rule: When you show me new skill changes to approve, please provide a diff o
 **Claude** · 2026-12-08 02:57 UTC
 
 I added that rule to the project instructions. You'll also get a diff for the Living hat skill update that's waiting for your approval now.
+
+**Claude** · 2026-12-08 03:15 UTC
+
+Living hat is finished, both the image and its 9.2-second animation, and [PR 17](https://github.com/AaronGreenhouse/tiny-bird/pull/17) is ready for you to review and merge. Remember to add the new animation, script and showcase files to the project.
+
+**Aaron** · 2026-12-09 03:15 UTC
+
+two new ideas for cartoons:
+
+Tiny bird.  Crumb detective.  Bird wonders the floor (or tabletop) pecking at tiny crumbs.  Wears a Sherlock Holmes outfit with magnifying glass.
+
+Tiny bird.  Fluffy potato.  Compares bird to a potato.
+
+**Claude** · 2026-12-09 03:15 UTC
+
+I'm adding Crumb detective and Fluffy potato to the ideas list.
