@@ -43,6 +43,7 @@ It also includes the earlier "Tiny Bird: Images 1–6" chat, where images #1 to 
 - Showcase page: thumbnails with links (Dec 7)
 - Image #13 and animation: Living hat (the "Head perch" idea) (Dec 8)
 - Ideas #9 and #10: Crumb detective and Fluffy potato (Dec 9)
+- Idea #11: Morning zoomies (Dec 9)
 - Project chat (Nov 27 – Dec 9)
 
 ## Images 1–6: the "Tiny Bird: Images 1–6" chat (Nov 25–27)
@@ -4521,6 +4522,26 @@ Crumb detective has her in a deerstalker cap with a magnifying glass, pecking cr
 
 After merging, add the updated `skill/reference/ideas.md`, `README.md` and `tiny-bird-conversation-history.md` to the project.
 
+## Idea #11: Morning zoomies (Dec 9)
+
+**Aaron** · 2026-12-09 14:18 UTC
+
+New ideas: 
+
+* morning zoomies
+
+_Files delivered in this thread: `skill/reference/ideas.md`, `README.md`, `tiny-bird-conversation-history.md`, and [pull request #19](https://github.com/AaronGreenhouse/tiny-bird/pull/19)_
+
+**Claude** · 2026-12-09 14:25 UTC
+
+Morning zoomies is now idea #11, and [PR 19](https://github.com/AaronGreenhouse/tiny-bird/pull/19) is ready for you to merge. I wrote it as her first-thing-in-the-morning burst of energy: frantic flapping on her perch, laps along the cage top, crest straight up and loud chatter, while a person is still half asleep with a mug. The possible headline is "Tiny bird. Morning person." The setting and how to show speed are left for us to decide when we draw it. The ideas list lives in `skill/reference/ideas.md`, so there's no skill card to save. This is the diff:
+
+```diff
++11. **Morning zoomies.** First thing in the morning, the moment the cage cover comes off or the shade goes up, she bursts with energy: ... Possible headline: "Tiny bird. Morning person." ...
+```
+
+After merging, add the updated `skill/reference/ideas.md`, `README.md` and `tiny-bird-conversation-history.md` to the project.
+
 ## Project chat (Nov 27 – Dec 9)
 
 _The project's main conversation, where Aaron asked for each piece of work and Claude (as the project coordinator) started the threads above and summarized results. Messages that only announce a new thread are left out._
@@ -5222,3 +5243,17 @@ Tiny bird.  Fluffy potato.  Compares bird to a potato.
 **Claude** · 2026-12-09 03:15 UTC
 
 I'm adding Crumb detective and Fluffy potato to the ideas list.
+
+**Claude** · 2026-12-09 03:17 UTC
+
+Crumb detective and Fluffy potato are now ideas 9 and 10, and [PR 18](https://github.com/AaronGreenhouse/tiny-bird/pull/18) is ready for you to merge. The ideas list now lives in its own file, so there's no skill card to save this time. After you merge, add the updated `skill/reference/ideas.md`, `README.md` and `tiny-bird-conversation-history.md` to the project.
+
+**Aaron** · 2026-12-09 14:18 UTC
+
+New ideas: 
+
+* morning zoomies
+
+**Claude** · 2026-12-09 14:18 UTC
+
+I'm adding Morning zoomies to the ideas list.
