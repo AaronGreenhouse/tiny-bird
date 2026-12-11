@@ -25,6 +25,7 @@ ITEMS = [
     ("clean-freak", "Clean freak.", "9.6 s", "spotless and proud after wiping her saucy beak all over the kitchen table"),
     ("stealth-master", "Stealth master.", "9 s", "dressed as a ninja, face pressed to the wall, pretending not to see the boy waving at her"),
     ("living-hat", "Living hat.", "9.2 s", "in a nightcap, fluffed up and fast asleep on top of the girl's head while she reads on her beanbag"),
+    ("crumb-detective", "Crumb detective.", "9.5 s", "in a deerstalker under the kitchen table, holding a magnifying glass over the crumb she is about to eat, while the man's and the girl's legs show at lunch"),
 ]
 
 # Promos, shown in their own section below the grid: (folder/slug, title after "Tiny bird. ", alt text after "The cockatiel ")

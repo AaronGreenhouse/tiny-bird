@@ -44,7 +44,8 @@ It also includes the earlier "Tiny Bird: Images 1–6" chat, where images #1 to 
 - Image #13 and animation: Living hat (the "Head perch" idea) (Dec 8)
 - Ideas #9 and #10: Crumb detective and Fluffy potato (Dec 9)
 - Idea #11: Morning zoomies (Dec 9)
-- Project chat (Nov 27 – Dec 9)
+- Image #14 and animation: Crumb detective (Dec 10–11)
+- Project chat (Nov 27 – Dec 11)
 
 ## Images 1–6: the "Tiny Bird: Images 1–6" chat (Nov 25–27)
 
@@ -4542,7 +4543,280 @@ Morning zoomies is now idea #11, and [PR 19](https://github.com/AaronGreenhouse/
 
 After merging, add the updated `skill/reference/ideas.md`, `README.md` and `tiny-bird-conversation-history.md` to the project.
 
-## Project chat (Nov 27 – Dec 9)
+## Image #14 and animation: Crumb detective (Dec 10–11)
+
+**Aaron** · 2026-12-11 00:24 UTC
+
+Let's work on "Crumb Detective".  Let's try a floor scene first as that is the most realistic, but I'm concerned it might look weird.  Want to make it clear she is under the kitchen table, so we should see a table leg, and the legs of the man and the girl.  Obviously we need some crumbs on the floor to be detecting.
+
+_Files delivered in this thread: `images/crumb-detective/tiny-bird-crumb-detective.png`, `tiny-bird-crumb-detective.svg`, `tiny-bird-crumb-detective.md`, `animation/tiny-bird-crumb-detective.mp4`, `tiny-bird-crumb-detective-silent.mp4`, `tiny-bird-crumb-detective-animation.md`, `scripts/gen14/`, `scripts/anim14/`, `canvas/CrumbDetective.dc.html`, drafts 1–9 and the movie draft_
+
+**Claude** · 2026-12-11 00:24 UTC
+
+First I'll check the skill and the idea notes, then sketch a low under-the-table draft for you to react to.
+
+**Claude** · 2026-12-11 00:34 UTC
+
+Draft 1 of the floor scene is up. It's on the [Tiny Bird canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd) as "Tiny bird. Crumb detective.", next to Living hat.
+
+**How I handled the "might look weird" worry.** The camera sits low, about 48 cm off the floor, near her eye level, so it reads as her point of view. Nearer things are drawn bigger and lower in the frame. That gives you:
+- the underside of the tabletop across the top, with a table leg close to the camera on the left
+- the man's legs coming in from the left on his chair (navy trousers)
+- the girl's legs on the far side in slate-blue jeans and tan shoes, so they're a bit smaller
+- the counter base and the sliding door to the backyard far behind
+
+She's at the series' usual size, so standing she's about as tall as the man's knee. I set her a little further back than the table leg so she doesn't fill the frame.
+
+**Her.** She's wearing a tweed deerstalker with her crest poking out the top, and holding a magnifying glass up to her eye with one foot. Her eye shows big through the lens. A trail of crumbs leads off toward the girl's shoes.
+
+**Caption.** "Tiny bird. / Crumb detective." with "Every crumb is a clue." I widened the caption box a little so "Crumb detective." fits on one line.
+
+Things I'd like your eye on:
+- Does the low camera read naturally, or would you like it higher (less underside, more floor)?
+- The legs: right size and placement?
+- The magnified-eye gag: keep it, or have her peer down at a crumb instead?
+
+**Aaron** · 2026-12-11 02:00 UTC
+
+Let's address the bird first: Hold the magnifying glass with a wing.  She already holds a hammer with her wing in the hanukah promo.    She should be leaning even more forward because she's actually about to peck at the crumbs.
+
+**Claude** · 2026-12-11 02:00 UTC
+
+On it. I'll check how the Hanukkah promo draws her wing holding the hammer, then redo her pose.
+
+**Aaron** · 2026-12-11 02:01 UTC
+
+Change the tagline "Every crumb is a clue, and they are delicious"
+
+**Claude** · 2026-12-11 02:02 UTC
+
+Draft 2 is on the [canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd), and the PNG is attached.
+
+- **Wing:** her near wing now swings forward and holds the magnifying glass's handle in its tip, the way she holds the hammer in the Hanukkah promo. Her feet are both back on the floor.
+- **Lean:** she's tipped far forward with her head down. Her beak is right above a crumb, about to peck, and her tail lifts up behind her.
+- **Tagline:** now "Every crumb is a clue, and they are delicious."
+
+I nudged her deerstalker back so it stays on top of her head in this pose, and swept her crest back a little so it still points up. Next, the room and the legs, whenever you're ready.
+
+**Aaron** · 2026-12-11 02:09 UTC
+
+bird's legs look funny, they attach to her tail.  Magnifying glass gag is a classic, but I feel it interferes with the pecking.  Maybe hold the glass out front over a crumb?  Peek should be open slightly to indicate she is about to eat a crumb.  I don't like using crumb twice, try to find a replacement for the tagline
+
+**Claude** · 2026-12-11 02:09 UTC
+
+Got it. I'm reworking her legs, glass and beak now, and I'll bring a new tagline with the draft.
+
+**Claude** · 2026-12-11 02:10 UTC
+
+Draft 3 is on the [canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd), and the PNG is attached.
+
+- **Legs:** they now come out from under her belly, not her tail.
+- **Glass:** she holds it out in front with her wing tip, over the next crumb, which shows big through the lens. Her eye is free again.
+- **Beak:** slightly open, right over the crumb she's about to eat.
+- **Tagline:** "The evidence is delicious."
+
+Other taglines without "crumb", if you'd like to swap:
+- "No clue goes uneaten."
+- "Case closed. Mouth open."
+- "She always eats the evidence."
+
+**Aaron** · 2026-12-11 02:35 UTC
+
+Tagline is great.  Have the magnifying glass over the crumb right in front/ below her.  Looks like she is stretching awkwardly now.  Scatter the crumbs more, they do not need to lead to the girl.  maybe zoom out a bit, don't see so see so much of the underside of the table.
+
+**Claude** · 2026-12-11 02:36 UTC
+
+Thanks! Next I'll pull the camera back and up a little and make her pose more compact. Draft coming.
+
+**Claude** · 2026-12-11 02:37 UTC
+
+Draft 4 is on the [canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd), and the PNG is attached.
+
+- **Glass:** it's right under her open beak now, over the crumb she's about to eat, which shows big through the lens.
+- **Pose:** more compact. She's crouched lower and leaning less, so her head comes down over the crumb instead of reaching out for it.
+- **Crumbs:** scattered all over the floor, no trail.
+- **Camera:** pulled back and raised a little. The tabletop's underside is now a narrow band at the top, about half as deep as before.
+
+One trade-off: with the camera higher, the floor fills the bottom two-thirds of the picture, and the legs and the yard sit higher and look smaller. If that feels too empty, I can bring her a bit closer to the camera.
+
+**Aaron** · 2026-12-11 14:26 UTC
+
+Getting much closer to what I envisioned.  Some comments: You have crumbs on the front left table leg, and a crumb on the leg of the girl.  The crumb being magnified doesn't really look like it's any bigger than the other crumbs.
+
+**Claude** · 2026-12-11 14:26 UTC
+
+Fixing those now: I'll stop crumbs from landing on the legs and make the crumb in the lens clearly bigger.
+
+**Claude** · 2026-12-11 14:26 UTC
+
+Draft 5 is on the [canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd), and the PNG is attached.
+
+- **Crumbs on the legs:** fixed. Crumbs that are farther away than a table leg, chair or person are now drawn behind them, so none sit on the table leg or the girl's leg.
+- **Magnified crumb:** the lens is a bit bigger, and the crumb inside it is now enlarged about four times, so it nearly fills the glass. Next to the loose crumbs on the floor, it clearly looks magnified.
+
+**Aaron** · 2026-12-11 14:33 UTC
+
+Ok, we need to see that the bird has eaten some of the crumbs.  So maybe next to her put some very small dust-like crumbs, and maybe have a few on her beak.
+
+**Claude** · 2026-12-11 14:33 UTC
+
+Adding a scatter of fine crumb dust around her feet and a few crumbs stuck to her beak now.
+
+**Claude** · 2026-12-11 14:34 UTC
+
+Draft 6 is on the [canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd), and the PNG is attached.
+
+- **Dust:** a scatter of very small crumb dust on the floor around her feet and under the glass, where she's already eaten.
+- **Beak:** five tiny crumbs are stuck to her upper and lower beak.
+
+**Aaron** · 2026-12-11 14:37 UTC
+
+Okay bird is great, but the man's and the girl's legs seem very far away.
+
+**Claude** · 2026-12-11 14:37 UTC
+
+Moving both of them closer to the camera now.
+
+**Claude** · 2026-12-11 14:38 UTC
+
+Draft 7 is on the [canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd), and the PNG is attached. The man and the girl now sit much closer to the camera, so their legs are larger and lower in the frame:
+
+- **The man's legs** are just behind her, with his shoe tucked behind her back.
+- **The girl's tan shoe** now points right at the bird's head, and her chair runs off the right edge.
+
+The bird and the rest of the scene are unchanged.
+
+**Aaron** · 2026-12-11 14:38 UTC
+
+Nice.  Okay, there is a lot of brown because of the floor and table underside.  Any suggestions for spicing things up?
+
+**Claude** · 2026-12-11 14:38 UTC
+
+A few ideas, roughly in order of impact:
+
+1. **A rug under the table.** A round or rectangular rug in sage, terracotta and cream would break up the floor, and the crumbs would pop against it. Its edge could run behind her, so the caption stays on plain floor.
+2. **Sunlight from the sliding door.** Two or three long, pale sun patches slanting across the floor toward her, in the series' usual soft #fff3d6. That adds warmth and makes it feel like lunchtime.
+3. **Colour on the chairs.** Seat cushions on both chairs (terracotta for the man, sage for the girl) and brighter socks for the girl.
+4. **A little floor clutter.** A dropped paper napkin, or a pea or blueberry that rolled under (both are safe for her), as small spots of colour. These could also be red herrings for the detective.
+5. **Less tabletop.** Trim the underside band a bit more, or lighten it slightly so it reads as wood in shadow and not as a dark slab.
+
+I'd go with 1 and 2 together. The rug gives colour where the brown is heaviest, and the sun adds light without clutter. Want me to try that?
+
+**Aaron** · 2026-12-11 14:40 UTC
+
+Let's try 2 and 4
+
+**Claude** · 2026-12-11 14:40 UTC
+
+Adding sun patches from the door and a few spots of colour on the floor now.
+
+**Claude** · 2026-12-11 14:41 UTC
+
+Draft 8 is on the [canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd), and the PNG is attached.
+
+- **Sunlight:** two long, pale sun patches slant in from the sliding door, one under her and one past the girl's shoe. They stop short of the caption, so the text still sits on plain floor.
+- **Floor clutter:** a dropped white paper napkin with a terracotta stripe near the girl's chair, a green pea at the bottom left and a blueberry just left of the caption.
+
+If the sun feels too strong or too faint, it's one setting to adjust.
+
+**Aaron** · 2026-12-11 14:42 UTC
+
+I like 1, but not 4. Remove 4 and try 5
+
+**Claude** · 2026-12-11 14:42 UTC
+
+I'm reading "1" as the sun patches, the first of the two you tried, so those stay. Removing the clutter and trimming the tabletop now.
+
+**Claude** · 2026-12-11 14:42 UTC
+
+Draft 9 is on the [canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd), and the PNG is attached.
+
+- **Clutter:** the napkin, pea and blueberry are gone. The sun patches stay.
+- **Tabletop:** the underside is a lighter, warmer wood so it reads as wood in shadow, not a dark slab. The band is a little shallower, and the rail along the far edge is thinner. That opens up more of the yard through the door.
+
+If you'd like the underside thinner still, I can push it further.
+
+**Aaron** · 2026-12-11 14:45 UTC
+
+Ok that's finalize this one and make a movie
+
+**Claude** · 2026-12-11 14:45 UTC
+
+Great! I'll export the final files first, then send you the movie's beats to approve before I animate.
+
+**Claude** · 2026-12-11 14:46 UTC
+
+Can you approve or tweak these beats for the movie? It's about 9.5 seconds, and it lands on the still at about 7 seconds:
+
+1. **Lunch above (0–1.5 s):** fork clinks from the man's plate, and the girl's foot swings gently. She's crouched under the table, sweeping the glass slowly across the floor.
+2. **Pecking (1.5–4 s):** three crumbs, one after another. She lines up the glass, then peck, a tiny "tik", and the crumb is gone in a puff of dust. Each one goes a bit faster, and the dust around her feet builds up.
+3. **Something drops (4–5.5 s):** a crumb tumbles down past the man's knee and lands with a soft "pat" just ahead of her. Her crest flicks up and the glass snaps toward it.
+4. **On the case (5.5–7 s):** she scuttles over with tippy-taps, puts the glass over the new crumb and opens her beak. That's the still.
+5. **Caption (7.5–9.5 s):** the headline and subline fade in while she holds, with a last little crunch.
+
+Neither person ever notices her, so there's no "Huh?" gag. The only movement from them is the man's fork sounds and the girl's swinging foot.
+
+The final image files are ready in `images/crumb-detective/`. I'll update the skill and do the rest of the bookkeeping once the movie is approved, so it's all in one pass.
+
+**Aaron** · 2026-12-11 14:48 UTC
+
+Approved
+
+**Claude** · 2026-12-11 14:50 UTC
+
+The movie draft is ready (9.5 s), with sound, attached along with a silent copy. Please have a listen.
+
+It follows the approved beats:
+- **0–1.25 s:** she shuffles in, sweeping the glass over the floor.
+- **1.25–3.8 s:** she inspects three crumbs and pecks each one, with a "tik" and a crunch. Each peck leaves a puff of dust, and the dust builds up around her.
+- **4.05 s:** a crumb drops and lands with a soft "pat". Her crest flicks up with a curious "prrp?" and the glass swings toward it.
+- **5–6.5 s:** tippy-taps over to it.
+- **7.0 s:** the glass settles over it and her beak opens. This frame matches the still exactly.
+- **7.35 s:** the caption fades in, with a contented chirr.
+
+The man's fork clinks throughout, and the girl's foot swings.
+
+Two small changes from the plan:
+- The crumb drops past the girl's knee, not the man's. His knee is too far left for it to land in front of her.
+- She doesn't actually crunch at the end, so the movie still ends on the still. The last sound is a soft chirr instead.
+
+**Aaron** · 2026-12-11 14:54 UTC
+
+This is great.  finalize it all
+
+**Claude** · 2026-12-11 14:55 UTC
+
+Thanks! First I'll save the movie files and scripts to the bundle. Then the skill, showcase, history and pull request.
+
+*[2026-12-11 14:59 UTC] Claude proposed a skill update (cockatiel-series).*
+
+**Claude** · 2026-12-11 15:00 UTC
+
+Crumb detective is final, both the image and its 9.5-second movie, and [PR 20](https://github.com/AaronGreenhouse/tiny-bird/pull/20) is ready for you to review and merge. Please also save the skill update card above. This is exactly what it changes in `SKILL.md`:
+
+```diff
++- **Detective:** a tweed deerstalker (#c9a45c with #a8823e check lines, peaks and tied-up ear flaps) set back on her head with the crest through the top, and a magnifying glass (navy rim #3d4463, pale glass, white glint) held in her wing tip by its handle, like the Maccabee's hammer (canonical image #14). Hold the glass out over what she's inspecting, not up to her eye, and show it magnified about four times inside the lens.
+
++- **Under the kitchen table (floor level, from "Crumb detective"):** a camera about 60 cm off the floor, with everything placed by depth so nearer things are bigger and lower. A band of the tabletop's underside across the top, a table leg near the camera, only the legs of the people at the table on their chairs, the sliding door and counter base far behind, a wood floor with crumbs and pale sun patches from the door. Keep the people close (their legs large); far away they look lost. Details in `settings.md`.
+
++| 14 | Tiny bird. Crumb detective. | Kitchen, lunchtime (under the table, floor level) | In a deerstalker, she works the floor under the table, holding a magnifying glass in her wing tip over the crumb under her open beak; crumb dust around her and crumbs on her beak show she's eaten plenty. Only the man's and the girl's legs show. First floor-level image and first detective outfit. Also animated (9.5 s). |
+
+-(all thirteen canonical images are animated; ...
++(all fourteen canonical images are animated; ...
+-(alone, intruder, affection, tender, countdown, pretending, cozy)
++(alone, intruder, affection, tender, countdown, pretending, cozy, detective)
+```
+
+The reference files (`canonical-images.md`, `settings.md`, `animation.md`, `ideas.md`) were updated directly. They add the #14 record, the under-the-table setting, a "detective scenes" storyboard pattern, pecking and magnifying-glass motion notes, the new sound recipes, and remove Crumb detective from the ideas list. The pair is also on the [showcase canvas](https://claude.ai/artifact/WPHE1v9Af1XUcwQsLEcZHc) and in `showcase.html`.
+
+After you merge, please add these to the project:
+- `images/crumb-detective/` (PNG, SVG, .md)
+- `animation/tiny-bird-crumb-detective.mp4`, `-silent.mp4`, `-animation.md`
+- `scripts/gen14/`, `scripts/anim14/`, and the updated `scripts/showcase/`
+- `canvas/CrumbDetective.dc.html`, `canvas/canvas.json` and the `showcase/` files
+- `README.md`, `restore.sh`, `showcase.html`, `skill/SKILL.md`, `skill/reference/`, and `tiny-bird-conversation-history.md`
+
+## Project chat (Nov 27 – Dec 11)
 
 _The project's main conversation, where Aaron asked for each piece of work and Claude (as the project coordinator) started the threads above and summarized results. Messages that only announce a new thread are left out._
 
@@ -5257,3 +5531,19 @@ New ideas:
 **Claude** · 2026-12-09 14:18 UTC
 
 I'm adding Morning zoomies to the ideas list.
+
+**Claude** · 2026-12-09 14:19 UTC
+
+Morning zoomies is now idea 11, pitched as "Tiny bird. Morning person." with her flapping and racing laps while a sleepy person holds a mug. [PR 19](https://github.com/AaronGreenhouse/tiny-bird/pull/19) is ready for you to merge. After that, add the updated `skill/reference/ideas.md`, `README.md` and `tiny-bird-conversation-history.md` to the project.
+
+**Aaron** · 2026-12-11 00:24 UTC
+
+Let's work on "Crumb Detective".  Let's try a floor scene first as that is the most realistic, but I'm concerned it might look weird.  Want to make it clear she is under the kitchen table, so we should see a table leg, and the legs of the man and the girl.  Obviously we need some crumbs on the floor to be detecting.
+
+**Claude** · 2026-12-11 00:24 UTC
+
+Starting on Crumb detective with a floor-level view under the kitchen table.
+
+**Claude** · 2026-12-11 00:34 UTC
+
+The first Crumb detective draft is on the [Tiny Bird canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd). It uses a low camera at her eye level under the table, with a table leg, the man's and girl's legs, and a crumb trail, and she's wearing a deerstalker and holding a magnifying glass. Three things need your call: should the camera be higher, are the legs the right size, and should she keep the big-eye-through-the-lens gag or peer at a crumb instead?

@@ -212,6 +212,21 @@
    "title": "Tiny bird. Living hat. (animation, 9.2 s)",
    "is_interactive": true
   },
+  "CrumbDetective.dc.html": {
+   "x": 2640,
+   "y": 7720,
+   "w": 1080,
+   "h": 1080,
+   "title": "Tiny bird. Crumb detective."
+  },
+  "CrumbDetectiveAnimation.dc.html": {
+   "x": 3800,
+   "y": 7720,
+   "w": 1080,
+   "h": 1080,
+   "title": "Tiny bird. Crumb detective. (animation, 9.5 s)",
+   "is_interactive": true
+  },
   "PromoHappyHanukkah.dc.html": {
    "x": 0,
    "y": 9460,
@@ -248,6 +263,8 @@
   "StealthMasterAnimation.dc.html",
   "LivingHat.dc.html",
   "LivingHatAnimation.dc.html",
+  "CrumbDetective.dc.html",
+  "CrumbDetectiveAnimation.dc.html",
   "PromoHappyHanukkah.dc.html"
  ],
  "notes": {

@@ -59,6 +59,8 @@ Where the family eats, and where she burgles snacks. First used in "Tiny bird. S
 - **Someone on the far side of the table (from "Clean freak"):** they sit behind the tabletop in side view, upper body above it. The table has no cloth, so their legs and chair must show underneath: knees forward of the hips (scaled to their height), shins hanging straight down like the man's, feet a little higher than a near-side sitter's because they are farther back, and the chair's back post behind them. Place them so their feet stay left of the caption.
 - **Caption:** the bottom-right sits on the plain floor under the table. Keep table legs, plank lines and anyone's feet out of it.
 
+- **Under the table (floor level, from "Crumb detective"):** the camera sits low (about 60 cm) under the table, and everything is placed by depth so nearer things are bigger and lower. The tabletop's underside is a band across the top (lighter wood #a07a56, so it reads as wood in shadow, not a dark slab; keep it shallow), with one table leg near the camera. Only the people's legs show, seated in side view on their chairs: keep them fairly close (d 1.4–1.65) or they look far away. Far behind: the counter's base cabinets and the bottom of the sliding door (lawn, picket fence, trees). Pale sun patches slant across the floor from the door. Floor crumbs go under anything that stands in front of them. Scripts: `scripts/gen14/scene.py` (`fy`, `hy`, `sx`, `leg()`).
+
 ## The upstairs landing (from "Stealth master")
 
 The landing at the top of the stairs on the second floor, where the hallway starts. First used in "Tiny bird. Stealth master." (canonical image #12, December 2026). Layout reference: `scripts/gen12/scene.py`.

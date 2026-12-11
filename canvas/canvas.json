@@ -211,6 +211,13 @@
       "w": 1080,
       "x": 15920,
       "y": 0
+    },
+    "CrumbDetective.dc.html": {
+      "h": 1080,
+      "title": "Tiny bird. Crumb detective.",
+      "w": 1080,
+      "x": 17080,
+      "y": 0
     }
   },
   "createdOnFiles": {
@@ -245,6 +252,7 @@
     "BeakCleaning.dc.html",
     "HidingInPlainSight.dc.html",
     "HeadPerch.dc.html",
+    "CrumbDetective.dc.html",
     "FamilyLineup.dc.html",
     "VariantsMan.dc.html",
     "VariantsMother.dc.html",
