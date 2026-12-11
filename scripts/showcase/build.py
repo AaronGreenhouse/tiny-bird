@@ -12,7 +12,8 @@ items=[("MightyDreams","Mighty dreams.","796d587bbb54c572fa866056fd3d9bb5","78f7
 ("KitchenTimer","Kitchen timer.","52df4a02deadd813139c248e4b76fc80","d5e2958eaea7307f0737ea7aaf08dba7","9.8 s","shrieking for the girl after four seconds alone at breakfast"),
 ("CleanFreak","Clean freak.","60051ccdbe0c842d21faec542702bd1a","ca633a700663039bd2454dd961d45340","9.6 s","spotless and proud after wiping her saucy beak all over the kitchen table"),
 ("StealthMaster","Stealth master.","54a25a57ea387e89c62d9223c95054a3","65d420b45df6897dce3b72aead1840e3","9 s","dressed as a ninja, face pressed to the wall, pretending not to see the boy waving at her"),
-("LivingHat","Living hat.","181d430dc50f98c68e6c961a085caf87","ce8ae00fdacee0a0a393d8d16eb2efb8","9.2 s","in a nightcap, fluffed up and fast asleep on top of the girl's head while she reads")]
+("LivingHat","Living hat.","181d430dc50f98c68e6c961a085caf87","ce8ae00fdacee0a0a393d8d16eb2efb8","9.2 s","in a nightcap, fluffed up and fast asleep on top of the girl's head while she reads"),
+("CrumbDetective","Crumb detective.","fd37352d31613dd17500a410c6584b97","b6c69e9b24b1e0f64282169f41cdc28e","9.5 s","in a deerstalker under the kitchen table, holding a magnifying glass over the crumb she is about to eat")]
 # Promos: (file stem, title after "Tiny bird. ", PNG asset id, alt text after "The cockatiel ")
 promos=[("PromoHappyHanukkah","Happy Hanukkah.","0c88178c740919ca07def720171ee739","sits on a night window sill beside a brass menorah with all nine candles lit, in a bronze helmet and cape, daydreaming that she is a Maccabee before the Temple; the Tiny Bird logo hangs in the window")]
 def page(title,w,h,body):

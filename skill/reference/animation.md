@@ -2,7 +2,7 @@
 
 Part of the `cockatiel-series` skill ("Tiny bird" series). How a canonical still becomes a short animated clip: format, storyboard, motion, rendering and sound. Read all of it before planning an animation.
 
-A canonical image can be turned into a short animated clip (so far "Snack burglar", "Chief inspector", "Mighty dreams", "Mighty dreams (revisited)", "Fluff factory", "Senior reviewer", "Big heart", "Pure dinosaur", "Kitchen timer", "Clean freak", "Stealth master" and "Living hat"). The animation reuses the still's exact drawing, so it looks identical, just moving.
+A canonical image can be turned into a short animated clip (so far "Snack burglar", "Chief inspector", "Mighty dreams", "Mighty dreams (revisited)", "Fluff factory", "Senior reviewer", "Big heart", "Pure dinosaur", "Kitchen timer", "Clean freak", "Stealth master", "Living hat" and "Crumb detective"). The animation reuses the still's exact drawing, so it looks identical, just moving.
 
 ## Format
 
@@ -40,6 +40,8 @@ Propose the beats in one short list before rendering. The pattern that worked:
 **Pretending scenes** ("Stealth master"): when the person knows exactly where she is and she pretends not to know about them, skip the "Huh?" gag; the joke runs the other way. The pattern that worked: the person tries to get her attention from the start (waving); she gives herself away at once (a startle, a glance back, eyes snapped front), then commits to the bit (tiptoes into hiding, face pressed to the wall); the person tries harder (leans in, waves bigger); she can't resist one slow peek and snaps back, pressing harder; the person gives up (a disappointed "Hmm"); then a part of her she can't control gives her away (her tail wagging behind the rail). Keep the person wordless apart from that one sound: Aaron rejected spoken "Hi!"s and a chuckle.
 
 **Cozy scenes** ("Living hat"): when the still is pure comfort and the person is in on it, there's no joke at anyone's expense and no "Huh?" gag. The comedy is small and physical, from the person carrying on with their own activity underneath her. The pattern that worked: a quiet start (she dozes, breathing); the person's activity jostles her (a page turn: she sways and re-grips); she slips a little, opens one sleepy eye and shuffles back; a fluff-up; the person, without looking up, gives her some affection she leans into (forehead scritches, never pats on the back); then a tiny sigh as she sinks in and lands on the still.
+
+**Detective scenes** ("Crumb detective"): when she's alone and busy at her own little job while people carry on above her, show the job as a rhythm that speeds up (inspect, peck, gone: three times, each faster), then give her a new find that drops in from the people's world (a crumb falling from the table). She reacts (crest flick, a curious "prrp?"), hurries to it and lands on the still. The people never notice her; their only motion and sound are their own steady activity (fork clinks, a swinging foot), so there's no "Huh?" gag.
 
 **When the still catches a peak moment** (the sneeze in "Fluff factory"), build the clip so that moment lands exactly on the still: start from a clean, calm scene, then let everything reach its place in the still at that instant.
 
@@ -80,6 +82,8 @@ Keep the camera still: no zooms or pans, so it reads like the illustration comin
 - **Riding on a person's head (from "Living hat"):** draw her inside the person's head group and counter-rotate her by the head's tilt, so she stays upright while the head moves. Then add her own reactions on top: a damped wobble around her feet when the head jolts (about ±7°), tipping forward and sliding toward the forehead when the head dips, and small steps back to the top.
 - **Turning a page (from "Living hat"):** a page of the open book lifts off the page facing the reader, narrows to an edge mid-turn (its width follows |cos(πf)|), rises a little, and lands on the other half behind the cover. Draw it between the facing page and the other half, so it covers the facing page first and slips behind the cover at the end. Keep its printed lines on it while it's on the reader's side. Sound: a papery flutter whose band sweeps up and back, plus a soft flap.
 - **Reaching behind the head (from "Living hat"):** to touch a bird on top of a person's head without crossing their face, bring the far arm behind the torso, then up with the elbow out past the back of their hair. Draw the arm behind everything and only the hand in front of the bird. Track the target through every transform, so the hand stays on her as she moves. For scritches, show the back of the hand with three fingertips wiggling (about 6 Hz) and let her bow her head about 24° into it. Aaron rejected pats on her back.
+- **Pecking (from "Crumb detective"):** tip her whole body down (lean +14°, head +16°, crouch lower), beak opening and closing over the dip; the food vanishes at the bottom in a small puff (seven dust specks flying out and fading over 0.4 s). Sound: a tiny "tik" of beak on the floor, then a dry crunch.
+- **A magnifying glass (from "Crumb detective"):** have the lens magnify the floor group under it, so everything passing under the glass shows larger, and let her wing tip follow its handle. Keep loose crumbs from changing shape between frames: pick the hidden ones by a fixed position and give each moving crumb its own random seed.
 - **A hand from off-frame:** when only part of a person is needed (an intruder), slide their hand and sleeve in from the frame edge, seen from the back of the hand with the thumb on top, at about 1.5× the size you'd first guess so it reads clearly. Yank it back out on the punchline.
 
 General lessons from "Clean freak" (apply them to every animation):
@@ -198,6 +202,15 @@ The approved sounds from "Stealth master" (recipes in `scripts/anim12/audio.py`)
 - **Tik (her eye snapping front):** 40 ms: a 2.9 kHz sine decaying at 180/s plus a click high-passed at 3 kHz.
 - **Tail swishes:** 0.13 s rustles of 1.2–5.5 kHz noise, one per half wag.
 - **Also used:** the tippy taps, the head-bump "fmp" (her face meeting the wall) and a 0.18 s feather ruffle (1.5–6 kHz) for a startle. Mix: the "Hmm" loudest, then the taps, then the swishes and tiks; 0.3 s fade-in, 0.8 s fade-out, final peak 0.89.
+
+The approved sounds from "Crumb detective" (recipes in `scripts/anim14/audio.py`):
+
+- **Muffled fork clinks (heard from under the table):** the "Clean freak" clink, low-passed at 5 kHz.
+- **Tik (beak on the floor):** 40 ms: a 2.4 kHz sine decaying at 180/s plus a 2.5–8 kHz click.
+- **Crunch (eating a crumb):** 0.16 s of nine dry crackles (12 ms bursts of 1.8–7 kHz noise), right after the tik.
+- **Pat (a crumb landing):** 60 ms of 400–2500 Hz noise plus a 520 Hz thud; a quieter one on the bounce.
+- **"prrp?" (curious):** the peep recipe, 0.22 s from 2.5 kHz rising 0.9 kHz, with a 38 Hz trill.
+- **Mix:** the "prrp?" and the closing chirr loudest, the clinks, tiks and crunches crisp, the taps light. 0.3 s fade-in, 0.8 s fade-out, final peak 0.89.
 
 **Rendering without Python Playwright** (cloud sessions): `anim12/dump.py` writes each frame's SVG and caption opacity to a JSON-lines file, and `anim12/film.js` renders it with Node Playwright and pipes the JPEGs into ffmpeg. The same split works for any animation.
 
