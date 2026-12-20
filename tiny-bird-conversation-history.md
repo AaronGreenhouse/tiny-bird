@@ -45,6 +45,7 @@ It also includes the earlier "Tiny Bird: Images 1–6" chat, where images #1 to 
 - Ideas #9 and #10: Crumb detective and Fluffy potato (Dec 9)
 - Idea #11: Morning zoomies (Dec 9)
 - Image #14 and animation: Crumb detective (Dec 10–11)
+- Image #15 and animation: Fluffy potato (Dec 17–20)
 - Image #16: Flock leader (the flock daydream idea) (Dec 20)
 - Project chat (Nov 27 – Dec 20)
 
@@ -4816,6 +4817,165 @@ After you merge, please add these to the project:
 - `scripts/gen14/`, `scripts/anim14/`, and the updated `scripts/showcase/`
 - `canvas/CrumbDetective.dc.html`, `canvas/canvas.json` and the `showcase/` files
 - `README.md`, `restore.sh`, `showcase.html`, `skill/SKILL.md`, `skill/reference/`, and `tiny-bird-conversation-history.md`
+
+## Image #15 and animation: Fluffy potato (Dec 17–20)
+
+**Aaron** · 2026-12-17 15:04 UTC
+
+Let's work on fluffy potato
+
+_Files delivered in this thread: `tiny-bird-fluffy-potato-draft.png`, `tiny-bird-fluffy-potato-draft2.png`, `tiny-bird-fluffy-potato-draft3.png`, `tiny-bird-fluffy-potato.png`, `tiny-bird-fluffy-potato.svg`, `tiny-bird-fluffy-potato.md`, `tiny-bird-fluffy-potato.mp4`, `tiny-bird-fluffy-potato-silent.mp4`, `tiny-bird-fluffy-potato-animation.md`, `tiny-bird-fluffy-potato-final-hand.png`, `scripts/gen15/`, `scripts/anim15/`, `canvas/FluffyPotato.dc.html`, `showcase/FluffyPotato*.dc.html`_
+
+**Claude** · 2026-12-17 15:04 UTC
+
+I'll pull the Fluffy potato idea from the series skill and sketch a first draft.
+
+*[2026-12-17 15:04 UTC] Claude posted a decision card: "Pick the setup for "Fluffy potato"". Options: (1) In a bowl of potatoes (recommended), (2) Side by side on the worktop, (3) One in each of the girl's hands. Aaron chose (1) "In a bowl of potatoes".*
+
+**Claude** · 2026-12-17 15:05 UTC
+
+Bowl of potatoes it is. I'm drawing her fluffed up among the potatoes on the kitchen worktop, with the girl reaching in and doing a double take. I'll post a draft when it's on the canvas.
+
+**Claude** · 2026-12-17 15:09 UTC
+
+Draft 1 of "Tiny bird. Fluffy potato." is on the [Tiny Bird canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd), to the right of Crumb detective.
+
+It's a close-up of the kitchen counter around 5:30. She's fluffed up and plump among the potatoes in a cream bowl, eyes happily shut, with her tail resting over the pile. The girl has been peeling potatoes for dinner. She reaches in for the next one and freezes with her eyes wide and a "?" over her head.
+
+Subline: "One of these is not for dinner."
+
+Some things you might want changed:
+- Plumper: she could be rounder still, or sit lower in the pile so more of her is hidden.
+- The "?" could come out so the girl's face tells it alone.
+- Her outfit is sage green with navy jeans and tan accents.
+
+**Aaron** · 2026-12-20 18:52 UTC
+
+Actually new idea to incorporate.  The bird actually loves to eat potato, especially Fried potatoes.
+
+**Claude** · 2026-12-20 18:52 UTC
+
+Nice. I'll add a pan of fried potatoes and give her a stolen one in her beak, then post draft 2.
+
+**Claude** · 2026-12-20 18:53 UTC
+
+Draft 2 is up: I replaced draft 1's artboard on the [Tiny Bird canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd).
+
+The peeled potatoes are gone. A frying pan of golden fried potato wedges now sits steaming on the worktop. She's still fluffed up and hiding in the bowl of raw potatoes, but she has a stolen fried wedge hanging from her beak. The girl freezes mid-reach.
+
+New subline: "She likes hers fried."
+
+Draft 1 is still saved in case you prefer that version.
+
+**Aaron** · 2026-12-20 18:54 UTC
+
+Nice.  The wall above the potatoes seems bare.  What can we add that would be consistent with other kitchen scenes
+
+**Claude** · 2026-12-20 18:54 UTC
+
+The kitchen walls in the other pictures only have the clock. What fills the space is the worktop props leaning against the wall, which change from picture to picture. These options would stay in character:
+
+1. **Wooden cutting board leaning on the wall** behind the bowl, like in "Clean freak". It's tall, so it fills the space without stealing focus.
+2. **Terracotta utensil crock** with wooden spoons and a spatula. The spatula ties in with the frying pan.
+3. **"Snack burglar" canisters** (tan, terracotta and green, with wooden lids), maybe with a small bag of potatoes slumped beside them.
+4. **Move the clock left** so it hangs above the bowl instead of over the pan.
+
+My pick is 1 and 2 together, set just behind and to the left of the bowl, with the clock where it is. Upper cabinets or a shelf would add something new to the kitchen setting, so I'd leave those out. Want me to go ahead with that?
+
+**Aaron** · 2026-12-20 18:55 UTC
+
+1 and 2
+
+**Claude** · 2026-12-20 18:55 UTC
+
+On it. I'm adding the board and the crock behind the bowl now.
+
+**Aaron** · 2026-12-20 18:55 UTC
+
+lets put a trivet under the pan
+
+**Claude** · 2026-12-20 18:56 UTC
+
+Draft 3 is on the [Tiny Bird canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd).
+
+- A dark wooden cutting board leans on the wall behind the left side of the bowl. I made it darker than the "Clean freak" board, because the tan version blended into the potatoes.
+- A terracotta utensil crock holds two wooden spoons and a slate spatula, behind the pan.
+- The pan now sits on a round cork trivet.
+
+The steam moved a little left so it stays clear of the crock.
+
+**Aaron** · 2026-12-20 18:57 UTC
+
+great.  finalize and move on to a movie
+
+**Claude** · 2026-12-20 18:57 UTC
+
+Exporting the final files first, then I'll send you the animation beats.
+
+**Claude** · 2026-12-20 18:59 UTC
+
+The image is final. The PNG, SVG and .md are in `images/fluffy-potato/` and the scripts are in `scripts/gen15/`. I've also added the record to the reference files, a "counter close-up" note to the kitchen setting, and taken "Fluffy potato" off the ideas list.
+
+Here are the animation beats I'm building now (about 9.5 s). Tell me if you'd change any:
+
+1. **Sizzle (0–1 s).** The pan sizzles and the girl faces away to the left, humming as she cooks. The bird sits fluffed in the bowl with her eyes shut, just another potato.
+2. **Heist (1–4 s).** One eye opens, her crest flicks up and she turns toward the pan. She hops out of the bowl onto the worktop with tippy taps, plucks a fried wedge ("crunch") and hops back in.
+3. **Potato mode (4–5.5 s).** She wriggles down, fluffs up with a rustle and shuts her eyes, wedge in beak. It's the still's pose.
+4. **Huh? (5.5–7 s).** The girl turns around and reaches into the bowl without looking. She looks down, freezes, and the "?" and "Huh?" appear. That's the still.
+5. **Finish (7–8 s).** Right in front of her, the bird slurps the wedge in, crunch crunch, gulp, then gives a happy chirr.
+6. **Caption (8–9.5 s).** The caption fades in.
+
+**Claude** · 2026-12-20 19:04 UTC
+
+Please watch and listen to the first cut of the animation (9.6 s). The sound is synthesized, so tell me if anything sounds off.
+
+It follows the beats: the girl hums with her back turned while the pan sizzles. The bird opens an eye, hops out and plucks a wedge, then hops back and fluffs up. The girl turns and reaches in by feel. The bird's contented chirr gives her away, so she looks down: "?" and "Huh?" land on the still at 6.9 s. Then the bird crunches the wedge down, gulps, chirrs, and the caption fades in.
+
+I've saved it to `animation/` with a silent copy. Once you're happy with it, I'll finish the description, README and skill update and open the pull request.
+
+**Aaron** · 2026-12-20 19:06 UTC
+
+Nice.  But I just realize the girl's hand looks funny in the cartoons nd thus the final part of the animation.
+
+**Claude** · 2026-12-20 19:06 UTC
+
+Agreed. I'm redrawing her hand so it reads clearly, then I'll update the still and the animation.
+
+**Claude** · 2026-12-20 19:08 UTC
+
+I've fixed the girl's hand in both the still and the animation. The old mitten shape with the raised thumb is gone. Her hand now uses the approved hand from "Pure dinosaur": seen from the back, thumb on top, four fingers, tipped down toward the potatoes. When it hangs at her side in the animation, it points down along her arm.
+
+The canvas artboard, the PNG and SVG, and both MP4s are updated. The animation's timing and sound haven't changed.
+
+**Aaron** · 2026-12-20 19:10 UTC
+
+Great.  This one's done
+
+**Claude** · 2026-12-20 19:11 UTC
+
+Wrapping up now: showcase, skill update, history and the pull request.
+
+*[2026-12-20 19:15 UTC] Claude proposed a skill update (cockatiel-series).*
+
+**Claude** · 2026-12-20 19:15 UTC
+
+My first skill card was refused because it was too large, so I've posted a new one. It's a full rewrite that also includes the Flock leader thread's changes, so it's safe to save whichever card comes first.
+
+Here are my three changes:
+
+```diff
+ Settings:
++- **Kitchen counter close-up (from "Fluffy potato"):** the counter at about 1.3× zoom: wall and clock above, blue worktop, cream drawers and doors below with the caption on the wide right-hand door; props stand against the wall. Details in `settings.md`.
+
+ Canonical images:
++| 15 | Tiny bird. Fluffy potato. | Kitchen counter, late afternoon (close-up) | Fluffed up like a potato in a bowl of potatoes, a stolen fried wedge hanging from her beak (she loves potato, especially fried), as the girl, cooking, reaches in and freezes. First counter close-up. Also animated (9.6 s). |
+
+ Animations:
+-A canonical image can be turned into a short animated clip (all fourteen canonical images are animated; the list is in `animation.md`).
++A canonical image can be turned into a short animated clip (the list is in `animation.md`).
+```
+
+I'm working on the history and the pull request now.
 
 ## Image #16: Flock leader (the flock daydream idea) (Dec 20)
 

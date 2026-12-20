@@ -219,6 +219,13 @@
       "x": 17080,
       "y": 0
     },
+    "FluffyPotato.dc.html": {
+      "h": 1080,
+      "title": "Tiny bird. Fluffy potato.",
+      "w": 1080,
+      "x": 18240,
+      "y": 0
+    },
     "FlockMentality.dc.html": {
       "h": 1080,
       "title": "Tiny bird. Flock leader.",
@@ -260,6 +267,7 @@
     "HidingInPlainSight.dc.html",
     "HeadPerch.dc.html",
     "CrumbDetective.dc.html",
+    "FluffyPotato.dc.html",
     "FlockMentality.dc.html",
     "FamilyLineup.dc.html",
     "VariantsMan.dc.html",
