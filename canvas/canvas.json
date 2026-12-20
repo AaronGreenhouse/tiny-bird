@@ -232,6 +232,34 @@
       "w": 1080,
       "x": 19400,
       "y": 0
+    },
+    "PromoNewYear.dc.html": {
+      "h": 1080,
+      "title": "Tiny bird. Happy New Year. (promo, take one)",
+      "w": 1080,
+      "x": 2320,
+      "y": 4800
+    },
+    "PromoNewYear2.dc.html": {
+      "h": 1080,
+      "title": "Tiny bird. Happy New Year. (promo, take two)",
+      "w": 1080,
+      "x": 3480,
+      "y": 4800
+    },
+    "PromoNewYear3.dc.html": {
+      "h": 1080,
+      "title": "Tiny bird. Happy New Year. (promo, take three)",
+      "w": 1080,
+      "x": 4640,
+      "y": 4800
+    },
+    "PromoHappyNewYear.dc.html": {
+      "h": 1080,
+      "title": "Tiny bird. Happy New Year. (promo)",
+      "w": 1080,
+      "x": 1160,
+      "y": 4800
     }
   },
   "createdOnFiles": {
@@ -284,7 +312,11 @@
     "LogoTakeFive.dc.html",
     "Logo.dc.html",
     "TitleCard.dc.html",
-    "PromoHanukkah.dc.html"
+    "PromoHanukkah.dc.html",
+    "PromoHappyNewYear.dc.html",
+    "PromoNewYear.dc.html",
+    "PromoNewYear2.dc.html",
+    "PromoNewYear3.dc.html"
   ],
   "pages": [],
   "title": "Tiny Bird"

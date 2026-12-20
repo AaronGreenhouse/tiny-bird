@@ -47,6 +47,7 @@ It also includes the earlier "Tiny Bird: Images 1–6" chat, where images #1 to 
 - Image #14 and animation: Crumb detective (Dec 10–11)
 - Image #15 and animation: Fluffy potato (Dec 17–20)
 - Image #16 and animation: Flock leader (the flock daydream idea) (Dec 20)
+- Promo: Happy New Year (Dec 20)
 - Project chat (Nov 27 – Dec 20)
 
 ## Images 1–6: the "Tiny Bird: Images 1–6" chat (Nov 25–27)
@@ -5124,6 +5125,132 @@ Finalizing now: the animation files, the showcase, the docs, the skill update an
 
 *[2026-12-20 19:24 UTC] Claude proposed a skill update (cockatiel-series).*
 
+## Promo: Happy New Year (Dec 20)
+
+**Aaron** · 2026-12-20 21:34 UTC
+
+let's do a new years promo card
+
+_Files delivered in this thread: `promos/happy-new-year/tiny-bird-happy-new-year.png`, `tiny-bird-happy-new-year.svg`, `tiny-bird-happy-new-year.md`, `scripts/promo-new-year/scene.py`, `birdparty.py`, `build.py`, `export_svg.py`, `render.js`, `scene_v1_clock.py`, `scene_v2_garden.py`, `scene_v3_bored.py`, `canvas/PromoHappyNewYear.dc.html`, `PromoNewYear.dc.html`, `PromoNewYear2.dc.html`, `PromoNewYear3.dc.html`, `canvas/canvas.json`, `showcase/PromoHappyNewYear.dc.html`, `showcase/canvas.json`, `scripts/showcase/build.py`, `scripts/showcase/local.py`, `showcase.html`, `README.md`, `restore.sh`, `skill/SKILL.md`, `skill/reference/showcase-and-promos.md`, `tiny-bird-conversation-history.md`_
+
+**Claude** · 2026-12-20 21:34 UTC
+
+I'll read the promo rules and the Hanukkah promo, then sketch a first New Year draft.
+
+**Claude** · 2026-12-20 21:37 UTC
+
+The first draft of the New Year promo is ready. I added it to the Tiny Bird canvas in the Promos row, next to Happy Hanukkah.
+
+It's midnight on New Year's Eve. She's in a party hat, perched on top of a big wall clock with both hands on twelve. Her eyes are squeezed shut and she's blowing a party horn at the window, where fireworks are going off over the three houses across the street. A little confetti comes out of the horn, and the logo hangs from its cord in the top left. "Happy New Year" sits underneath, with "New Year" in gold.
+
+To keep the holiday clutter down like you asked on Hanukkah, there's no champagne and no balloons. The clock, which also nods to "Kitchen timer", stands in for the countdown. I left out a year number so the card works every year, but I can add "2027" if you'd like.
+
+[Draft PNG](/mnt/project-files/exports/new-year-promo/tiny-bird-happy-new-year-draft.png) · [Canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd)
+
+**Aaron** · 2026-12-20 22:34 UTC
+
+This is great, and I like that you put fireworks in it, but let's try something with the whole family.  yes, let's also use 2027 explicitly
+
+**Claude** · 2026-12-20 22:34 UTC
+
+On it: I'll pull the whole family from the lineup drawings into a midnight fireworks scene, with 2027 in the greeting.
+
+**Claude** · 2026-12-20 22:36 UTC
+
+Take two is up, with the whole family. I added it to the canvas next to the first draft.
+
+It's midnight in the back garden. The man, the mother, the girl, the sister and the boy stand in a row on the lawn, heads tipped up toward the fireworks over the houses across the way. The bird rides on top of the girl's head ("Living hat" style) in her party hat, blowing her horn at the sky. The older brother stays true to form: he's in headphones at the far left, facing the other way. The logo hangs from the porch eave, and the greeting now reads "Happy New Year **2027**", with 2027 in gold.
+
+At this scale she's fairly small next to the family. If she should stand out more, I can push the family further back.
+
+[Draft 2 PNG](/mnt/project-files/exports/new-year-promo/tiny-bird-happy-new-year-draft2.png) · [Canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd)
+
+**Aaron** · 2026-12-20 22:39 UTC
+
+I was thinking something indoors.  Party scene, family only visible from the torso up.
+
+**Claude** · 2026-12-20 22:39 UTC
+
+Got it. I'm moving the party indoors to a living room at midnight, with the family cropped at the waist behind a table.
+
+**Claude** · 2026-12-20 22:40 UTC
+
+Take three is ready: an indoor party at midnight. I added it to the canvas next to the other two.
+
+The family is cut off at the waist by the party table, and everyone turns toward the middle and smiles down at the bird. The man and the mother are on the left, and the girl, the boy and the sister are on the right. The bird stands on the table in her party hat, blowing her horn at the girl as confetti flies. The older brother is at the far left in headphones, facing away. Behind them, fireworks go off in the window, the wall clock reads midnight and the logo hangs from its cord. "Happy New Year 2027" is on the front of the table.
+
+[Draft 3 PNG](/mnt/project-files/exports/new-year-promo/tiny-bird-happy-new-year-draft3.png) · [Canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd)
+
+**Aaron** · 2026-12-20 22:42 UTC
+
+better, but why does the family look bored.  They should be partying too
+
+**Claude** · 2026-12-20 22:42 UTC
+
+Fair point. I'm giving them party hats, raised glasses, cheering arms and open grins.
+
+**Claude** · 2026-12-20 22:44 UTC
+
+Take four has the family partying. I added it to the canvas next to take three.
+
+Everyone except the older brother now wears a striped party hat, each in a different colour, and has an open grin. The man, the mother and the sister raise glasses of something sparkling, the girl throws her arm up, and the boy blows a yellow party horn of his own. The older brother still ignores it all in his headphones.
+
+[Draft 4 PNG](/mnt/project-files/exports/new-year-promo/tiny-bird-happy-new-year-draft4.png) · [Canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd)
+
+**Aaron** · 2026-12-20 22:49 UTC
+
+Better.  The mouths of the man, woman, and oldest son are falling of the faces.
+
+**Claude** · 2026-12-20 22:49 UTC
+
+Good catch. Their mouths sit past the edge of the round head, so I'm adding a chin and moving the mouths onto it.
+
+**Claude** · 2026-12-20 22:50 UTC
+
+The mouths are fixed, and I updated take four on the canvas. The man, the mother and the girl now have a small rounded chin, with the grin drawn on it instead of hanging past the edge of the round head. The older brother gets the same chin with his stubble over it, and his calm smile sits on it.
+
+Nothing else in the picture changed.
+
+The same slip is in the family lineup drawings, where the man's and the older brother's smiles sit just outside the head circle. It shows less there because the heads aren't tipped. If you'd like, I can fix the lineup and add the chin to the skill's drawing rules.
+
+[Draft 5 PNG](/mnt/project-files/exports/new-year-promo/tiny-bird-happy-new-year-draft5.png) · [Canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd)
+
+**Aaron** · 2026-12-20 22:50 UTC
+
+Somehow that looks worse
+
+**Claude** · 2026-12-20 22:50 UTC
+
+Agreed, the chins read as pouches. I'll drop them and move the mouths inside the face, where the boy's grin already sits.
+
+**Claude** · 2026-12-20 22:51 UTC
+
+I took the chins out and moved every mouth inside the face, in the same spot as the boy's grin, which already looked right. The man, the mother and the girl have open grins there, and the older brother's calm smile sits there too. I updated take four on the canvas.
+
+[Draft 6 PNG](/mnt/project-files/exports/new-year-promo/tiny-bird-happy-new-year-draft6.png) · [Canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd)
+
+**Aaron** · 2026-12-20 22:52 UTC
+
+Please check the alignment of the party hats.  Oldest son should have one too
+
+**Claude** · 2026-12-20 22:52 UTC
+
+Checking each hat up close now. I'll seat them squarely on the heads and give the older brother one.
+
+**Claude** · 2026-12-20 22:53 UTC
+
+The hats are fixed, and I updated take four on the canvas. The old hats were tipped and set off to one side. Each hat now sits level and centred on top of the head, with its point straight above the middle of the head, so it tips with the head. Each person's hat is set to their hair height, and on the mother, the girl and the sister it's nudged back over the crown so it doesn't perch on the fringe.
+
+The older brother has a plum party hat on over his headphone band. He's still facing away from the party.
+
+[Draft 7 PNG](/mnt/project-files/exports/new-year-promo/tiny-bird-happy-new-year-draft7.png) · [Canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd)
+
+**Aaron** · 2026-12-20 22:53 UTC
+
+final
+
+*[2026-12-20 22:55 UTC] Claude finalised the promo (PNG, SVG, description, canvas, showcase and docs), opened a pull request and proposed a skill update (cockatiel-series).*
+
 ## Project chat (Nov 27 – Dec 20)
 
 _The project's main conversation, where Aaron asked for each piece of work and Claude (as the project coordinator) started the threads above and summarized results. Messages that only announce a new thread are left out._
@@ -5887,3 +6014,31 @@ New cartoon idea: The bird is pecking in a flower pot full of wood chips.  This 
 **Claude** · 2026-12-20 18:51 UTC
 
 I'm adding the wood chip flock daydream to the ideas list.
+
+**Claude** · 2026-12-20 19:38 UTC
+
+Flock leader and Fluffy potato are both finished and merged, with their stills, animations and skill updates. Don't forget to add their new files to the project.
+
+**Aaron** · 2026-12-20 19:38 UTC
+
+please confirm all project files are up to date and match the git repo
+
+**Claude** · 2026-12-20 19:38 UTC
+
+I'm checking the project files against the repo's main branch.
+
+**Claude** · 2026-12-20 19:39 UTC
+
+Confirmed: all 388 project files are identical to `main` on GitHub, which ends with the Flock leader animation merge, and no PRs are open. This doesn't cover the tiny-bird-project folder on your computer. I can compare that too if you'd like.
+
+**Aaron** · 2026-12-20 21:34 UTC
+
+let's do a new years promo card
+
+**Claude** · 2026-12-20 21:34 UTC
+
+I'm starting on the New Year promo card.
+
+**Claude** · 2026-12-20 21:37 UTC
+
+The first New Year promo draft is ready. She's in a party hat on top of a wall clock at midnight, blowing a horn at fireworks outside the window, with "Happy New Year" underneath. I left the year off so it works every year. Want "2027" added?

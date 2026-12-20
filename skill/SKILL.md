@@ -290,7 +290,7 @@ In short: the logo hangs from a cord on the day wall while the family peeks up f
 
 ## Promos
 
-Promos are fun, standalone images for an occasion (a holiday, an announcement) that feature the bird and the logo, in a catalog section of their own, apart from the numbered canonical images: no "Tiny bird. X Y." headline, the logo unchanged, no clichéd holiday clutter and no animation unless asked. The full rules, files and canvas placement, and the promos made so far (Happy Hanukkah), are in `showcase-and-promos.md`.
+Promos are fun, standalone images for an occasion (a holiday, an announcement) that feature the bird and the logo, in a catalog section of their own, apart from the numbered canonical images: no "Tiny bird. X Y." headline, the logo unchanged, no clichéd holiday clutter and no animation unless asked. The full rules, files and canvas placement, and the promos made so far (Happy Hanukkah, Happy New Year), are in `showcase-and-promos.md`.
 
 ## Showcase canvas
 
