@@ -2,7 +2,7 @@
 
 Part of the `cockatiel-series` skill ("Tiny bird" series). How a canonical still becomes a short animated clip: format, storyboard, motion, rendering and sound. Read all of it before planning an animation.
 
-A canonical image can be turned into a short animated clip (so far "Snack burglar", "Chief inspector", "Mighty dreams", "Mighty dreams (revisited)", "Fluff factory", "Senior reviewer", "Big heart", "Pure dinosaur", "Kitchen timer", "Clean freak", "Stealth master", "Living hat", "Crumb detective" and "Fluffy potato"). The animation reuses the still's exact drawing, so it looks identical, just moving.
+A canonical image can be turned into a short animated clip (so far "Snack burglar", "Chief inspector", "Mighty dreams", "Mighty dreams (revisited)", "Fluff factory", "Senior reviewer", "Big heart", "Pure dinosaur", "Kitchen timer", "Clean freak", "Stealth master", "Living hat", "Crumb detective", "Fluffy potato" and "Flock leader"). The animation reuses the still's exact drawing, so it looks identical, just moving.
 
 ## Format
 
@@ -44,6 +44,8 @@ Propose the beats in one short list before rendering. The pattern that worked:
 **Detective scenes** ("Crumb detective"): when she's alone and busy at her own little job while people carry on above her, show the job as a rhythm that speeds up (inspect, peck, gone: three times, each faster), then give her a new find that drops in from the people's world (a crumb falling from the table). She reacts (crest flick, a curious "prrp?"), hurries to it and lands on the still. The people never notice her; their only motion and sound are their own steady activity (fork clinks, a swinging foot), so there's no "Huh?" gag.
 
 **Heist scenes** ("Fluffy potato"): when she steals something and hides in plain sight, run the "Huh?" gag around the heist. The pattern that worked: the person busy with their back turned and eyes shut (humming at the stove); she wakes, turns, hops out, takes the loot and hops back; she settles into her disguise (wriggle, fluff up, eyes shut); the person turns back and reaches in by feel; her own contented chirr gives her away ("?", "Huh?", the still); then she finishes the loot right in front of them (crunch, crunch, gulp, chirr).
+
+**Daydream flock scenes** ("Flock leader"): when she daydreams about her flock while doing the same thing for real, the dream echoes her exactly, as in "Mighty dreams": one pecking track drives both the real bird and the dream bird, so every dip, head lift and call happens on the same beat. The rest of the flock must not be coordinated: give each member their own tempo (periods 0.5–1.3 s with jitter) and phase, with pauses to look around. The pattern that worked: she pecks for real, the bubble opens on the flock already foraging, flock calls go back and forth (a family member whistles, both birds lift their heads and answer "peep!"), then her commanding "chir-RUP!" lifts every head to her at once (except the older brother's) before all settle into the still.
 
 **When the still catches a peak moment** (the sneeze in "Fluff factory"), build the clip so that moment lands exactly on the still: start from a clean, calm scene, then let everything reach its place in the still at that instant.
 
@@ -87,6 +89,7 @@ Keep the camera still: no zooms or pans, so it reads like the illustration comin
 - **Pecking (from "Crumb detective"):** tip her whole body down (lean +14°, head +16°, crouch lower), beak opening and closing over the dip; the food vanishes at the bottom in a small puff (seven dust specks flying out and fading over 0.4 s). Sound: a tiny "tik" of beak on the floor, then a dry crunch.
 - **A magnifying glass (from "Crumb detective"):** have the lens magnify the floor group under it, so everything passing under the glass shows larger, and let her wing tip follow its handle. Keep loose crumbs from changing shape between frames: pick the hidden ones by a fixed position and give each moving crumb its own random seed.
 - **Hopping in and out of a container (from "Fluffy potato"):** an arc about 90 px high over 0.45 s, feet tucked mid-air, drawn between the container's back and front layers while inside and in front of the container once clear of the rim. Blend her between the fluffed and normal shapes number by number (`PUFF`), and swing a tail that rests across a pile back to about 40° while she stands, so it never pokes through the surface.
+- **Flock calls (from "Flock leader"):** the caller lifts their head (pecking stops), opens their mouth (a dark ellipse on a human head, or her open beak) for about 0.28 s, and two small pale sound arcs fade in and out in front of the mouth. The one answering lifts their head about 0.15 s before calling back. When she lifts her head under a thought bubble, move the trail circles with her head (the nearest one fully, the others 60% and 25%) so they never cover her face.
 - **A hand from off-frame:** when only part of a person is needed (an intruder), slide their hand and sleeve in from the frame edge, seen from the back of the hand with the thumb on top, at about 1.5× the size you'd first guess so it reads clearly. Yank it back out on the punchline. Use the same hand (`hand()` in `scripts/anim5/ascene.py`; `HAND` in `scripts/gen15/scene.py`) for any person's reaching or hanging hand, scaled to them (0.62 for the girl at scale 1.3) and turned along the forearm: a home-made mitten with a raised thumb looked odd ("Fluffy potato").
 
 General lessons from "Clean freak" (apply them to every animation):
@@ -221,6 +224,13 @@ The approved sounds from "Fluffy potato" (recipes in `scripts/anim15/audio.py`):
 - **Humming (a person, eyes shut):** a ten-note tune in the closed-mouth `voice()` from "Stealth master" (nasal murmur at 300 Hz), low-passed at 2.5 kHz, RMS about 0.12.
 - **"Huh?" for the girl:** the approved recipe pitched up (190 → 310 Hz, formants 700, 1250, 2600 Hz).
 - **Landing in potatoes:** the head-bump "fmp" plus a low 170–210 Hz knock of potatoes shifting. Also used: feather ruffles, wing whooshes, tippy taps, the "tik", crunches, a gulp and chirrs.
+
+The approved sounds from "Flock leader" (recipes in `scripts/anim16/audio.py`):
+
+- **Chip peck (pecking wood chips):** a woody "tik" (1.9 kHz sine decaying at 160/s plus a click high-passed at 2.2 kHz), then a 0.16 s rustle of seven 12 ms crackles (0.9–5 kHz). Chips landing: 20 ms ticks.
+- **Flock contact whistle ("wee-oo"):** 0.34 s; the pitch rises about 32% and falls back below the start, 28 Hz vibrato, 2nd and 3rd harmonics. Pitched for each person: the man 1.55 kHz, the mother 2.15, the boy 2.4 (0.24 s), the girl 2.65. Softer than her peeps (she's the star).
+- **Garden birds (an outdoor dream):** very quiet 90 ms chirps at 3.8–4.7 kHz, often in pairs. Soft 1.5–6 kHz grass pecks for a flock.
+- **Also used:** the bubble bloops and puff, the "peep!", the "chir-RUP!", a feathery rustle when many heads lift, and the contented chirr. Mix: the "chir-RUP!" loudest, then her peeps, then the whistles; 0.3 s fade-in, 0.8 s fade-out, final peak 0.89.
 
 **Rendering without Python Playwright** (cloud sessions): `anim12/dump.py` writes each frame's SVG and caption opacity to a JSON-lines file, and `anim12/film.js` renders it with Node Playwright and pipes the JPEGs into ffmpeg. The same split works for any animation.
 

@@ -46,7 +46,7 @@ It also includes the earlier "Tiny Bird: Images 1–6" chat, where images #1 to 
 - Idea #11: Morning zoomies (Dec 9)
 - Image #14 and animation: Crumb detective (Dec 10–11)
 - Image #15 and animation: Fluffy potato (Dec 17–20)
-- Image #16: Flock leader (the flock daydream idea) (Dec 20)
+- Image #16 and animation: Flock leader (the flock daydream idea) (Dec 20)
 - Project chat (Nov 27 – Dec 20)
 
 ## Images 1–6: the "Tiny Bird: Images 1–6" chat (Nov 25–27)
@@ -4977,13 +4977,13 @@ Here are my three changes:
 
 I'm working on the history and the pull request now.
 
-## Image #16: Flock leader (the flock daydream idea) (Dec 20)
+## Image #16 and animation: Flock leader (the flock daydream idea) (Dec 20)
 
 **Aaron** · 2026-12-20 18:51 UTC
 
 New cartoon idea: The bird is pecking in a flower pot full of wood chips.  This pot is on a plant stand.  We need to be able to see the wood chips.  Bird is happy, eyes closed, daydreaming.  The dream is the bird pecking at the grass outside with her flock.  The catch is that her flock is the family.  We see them pecking in the grass too, but they are cockatiel bodies with their human heads.
 
-_Files delivered in this thread: `tiny-bird-flock-mentality-draft.png`, `tiny-bird-flock-leader-draft2.png`, `tiny-bird-flock-leader.png`, `tiny-bird-flock-leader.svg`, `tiny-bird-flock-leader.md`, `scripts/gen16/`, `canvas/FlockMentality.dc.html`, `skill/reference/showcase-and-promos.md`_
+_Files delivered in this thread: `tiny-bird-flock-mentality-draft.png`, `tiny-bird-flock-leader-draft2.png`, `tiny-bird-flock-leader.png`, `tiny-bird-flock-leader.svg`, `tiny-bird-flock-leader.md`, `scripts/gen16/`, `canvas/FlockMentality.dc.html`, `skill/reference/showcase-and-promos.md`, `tiny-bird-flock-leader-draft.mp4`, `tiny-bird-flock-leader-silent-draft.mp4`, `tiny-bird-flock-leader.mp4`, `tiny-bird-flock-leader-silent.mp4`, `tiny-bird-flock-leader-animation.md`, `scripts/anim16/`, `showcase/FlockLeader.dc.html`, `showcase/FlockLeaderAnimation.dc.html`, `showcase.html`_
 
 **Claude** · 2026-12-20 18:51 UTC
 
@@ -5038,6 +5038,91 @@ final.
 Making it canonical now. I'll export the PNG, SVG and description, then update the skill, the README and the repo.
 
 *[2026-12-20 19:08 UTC] Claude proposed a skill update (cockatiel-series).*
+
+**Claude** · 2026-12-20 19:10 UTC
+
+"Tiny bird. Flock leader." is now canonical image #16, and [PR 21](https://github.com/AaronGreenhouse/tiny-bird/pull/21) is ready for you to merge. I'm watching it.
+
+**Skill update (the card above):** the skill was already over the 48 KB limit for updates, so my first proposal was refused. To make room, the new one moves the Promos and Showcase canvas sections into a new reference file, `skill/reference/showcase-and-promos.md`. Here's exactly what changes in SKILL.md:
+
+```diff
+-This guide is split into this file plus five reference files ...
++This guide is split into this file plus six reference files ...
+ | `ideas.md` | The ideas for future images. | ... |
++| `showcase-and-promos.md` | The rules for promos and for the showcase canvas, the offline `showcase.html` and its GitHub Pages site. | Before making a promo, and when adding finished work to the showcase. |
+ - **Detective:** ...
++- **Leader or in charge:** a small gold crown (#f2b632, band #d9a030, a red #c9473a jewel, three ball-tipped points) on top of her head, with her crest poking up through it (canonical image #16).
++- The family as her flock (from canonical image #16): her own body with a person's head from the lineup in place of hers; pecking poses tipped 50–56° forward, the head low on the chest, turned 35–45° down, 1.25× her head size; long hair shortened; the older brother still faces away (headphones suit him). Reuse `pecker()` in `scripts/gen16/scene.py`.
+ | 14 | Tiny bird. Crumb detective. | ... |
++| 16 | Tiny bird. Flock leader. | Any room, day (plant stand) | ...the family, as cockatiels with their own human heads. She wears a little gold crown in the dream. ... |
+ ## Promos
+-(the full Promos rules and "Made so far", 9 lines)
++Promos ... in a catalog section of their own: no "Tiny bird. X Y." headline, the logo unchanged, no clichéd holiday clutter and no animation unless asked. The full rules ... are in `showcase-and-promos.md`.
+ ## Showcase canvas
+-(the full Showcase canvas rules, 6 lines)
++"Tiny Bird Showcase" holds only finished work ... Never put drafts on it. When a new image and its animation become final, add them as the next pair, following `showcase-and-promos.md`.
+```
+
+None of the moved text is lost. It's all in the new reference file, which also has the newer rule from the bundle copy that promos go in their own "Promos" row on the showcase.
+
+**Please add these to the project:**
+- `images/flock-leader/` (PNG, SVG and .md)
+- `scripts/gen16/`
+- `canvas/FlockMentality.dc.html` and `canvas/canvas.json`
+- `skill/reference/showcase-and-promos.md`
+- The updated `canonical-images.md`, `settings.md` (the plant stand), `skill/SKILL.md`, `README.md`, `restore.sh` and `tiny-bird-conversation-history.md`
+
+Fluffy potato (#15) is still in progress and isn't on main yet. Whichever of the two PRs merges second will need a small merge.
+
+There's no animation yet. A natural one would be her pecking chips, the dream flock pecking in time with her, and the crown tipping as she finishes. Just say if you'd like it.
+
+**Aaron** · 2026-12-20 19:12 UTC
+
+I agree.  Some notes: movement of bird should be synchronized with the movement of the dream bird like in Mighty dreams.  Pecking of the flock should not be cooderinated.  There should be some flock calls back and forth.
+
+**Claude** · 2026-12-20 19:12 UTC
+
+Got it. I'm reading the animation notes, then I'll send you the beats to approve before I render.
+
+**Claude** · 2026-12-20 19:12 UTC
+
+Here are the beats I'd use for the Flock leader animation (about 9.5 s). I'm starting the build now, so tell me if you'd change anything.
+
+1. **0–1.2 s, the pot:** she pecks happily in the wood chips with her eyes closed. Each peck is a dry chip rustle, and a chip flicks up now and then.
+2. **1.2–2.4 s, the daydream opens:** the three trail circles pop in (bloops) and the bubble opens on the sunny lawn. The flock is already there, pecking, with soft garden birdsong.
+3. **2.4–6.8 s, two flocks at once:** the dream bird pecks in exact sync with the real bird, every dip and head lift, as in Mighty dreams. The family peck out of step, each at their own tempo with pauses, and now and then one lifts their head to look around. The older brother just keeps pecking in his headphones.
+4. **Flock calls back and forth:** the man lifts his head and gives a low contact call, and she answers with a "peep!". The real bird lifts her head and peeps at the same moment, beak open. Then the girl calls (higher), and both birds answer again. The boy and the mother trade a quick call too. Each family member's call is a cockatiel whistle pitched to suit their voice.
+5. **6.8–7.8 s, the payoff:** she gives one commanding "chir-RUP!", and her crest and crown bob. The whole flock lifts their heads at once to look at her, except the older brother. Then they all go back to pecking, settling into the still's poses.
+6. **7.8–9.5 s:** the caption fades in while everyone keeps pecking gently.
+
+**Claude** · 2026-12-20 19:16 UTC
+
+Draft 1 of the Flock leader animation is ready (9.5 s). Please listen with sound on, since I can't hear the synthesized sounds myself.
+
+- **Synced pecking:** the dream bird copies every dip and head lift of the real bird, using the same track as in Mighty dreams.
+- **The family:** each one pecks at their own tempo, and the sister, mother, man and boy each stop now and then to look around. The older brother pecks fast and steadily the whole time.
+- **Flock calls:** the man whistles a low call (his mouth opens, with little sound arcs) and both birds answer "peep!". Then the girl calls higher and they answer again, and the mother and the boy trade calls.
+- **The payoff:** at 6.9 s she gives a "chir-RUP!" with a crest-and-crown bob. Every head but the older brother's lifts to her. Then everyone settles into the still with a contented chirr, and the caption fades in.
+
+The last frame matches the still pixel for pixel. What should I change?
+
+**Claude** · 2026-12-20 19:18 UTC
+
+Please don't save my skill card in this thread, the one from 19:08. You already saved the Fluffy potato skill card, and it includes all my Flock leader changes along with #15, so it's complete. Saving mine now would drop the #15 row. You can dismiss it.
+
+**Claude** · 2026-12-20 19:20 UTC
+
+PR 21 is merged, so Flock leader (#16) is on main now. I'll open a second PR for the animation once you're happy with it.
+
+**Aaron** · 2026-12-20 19:21 UTC
+
+all good.  finalize everything
+
+**Claude** · 2026-12-20 19:21 UTC
+
+Finalizing now: the animation files, the showcase, the docs, the skill update and a PR.
+
+*[2026-12-20 19:24 UTC] Claude proposed a skill update (cockatiel-series).*
 
 ## Project chat (Nov 27 – Dec 20)
 
