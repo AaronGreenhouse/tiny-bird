@@ -9,7 +9,7 @@ The series is titled **"Tiny bird"**. Use that name for the series (canvas title
 
 ## Reference files (read them; they are part of this guide)
 
-This guide is split into this file plus five reference files kept in the Tiny Bird project files, in `tiny-bird-project/skill/reference/` (in a cloud session, usually `/mnt/project-files/tiny-bird-project/skill/reference/`). They hold the bulky material: drawing code and full records. Treat them with the same authority as this file.
+This guide is split into this file plus six reference files kept in the Tiny Bird project files, in `tiny-bird-project/skill/reference/` (in a cloud session, usually `/mnt/project-files/tiny-bird-project/skill/reference/`). They hold the bulky material: drawing code and full records. Treat them with the same authority as this file.
 
 | File | What it holds | Read it when |
 |---|---|---|
@@ -18,6 +18,7 @@ This guide is split into this file plus five reference files kept in the Tiny Bi
 | `canonical-images.md` | The full record of each canonical image: story, caption, exact transforms, room. | Before reworking, animating or following up an image, and to check a new image doesn't contradict one. |
 | `animation.md` | Format, storyboard shape, motion, rendering and the approved sound recipes. | Before planning or rendering an animation. |
 | `ideas.md` | The ideas for future images. | When the person asks for the next image or for ideas. |
+| `showcase-and-promos.md` | The rules for promos and for the showcase canvas, the offline `showcase.html` and its GitHub Pages site. | Before making a promo, and when adding finished work to the showcase. |
 
 If the reference folder can't be found (for example in a chat outside the project), say so and ask the person to add the Tiny Bird bundle; don't improvise the drawings from memory. The bundle's `README.md` explains the scripts and `restore.sh`.
 
@@ -94,6 +95,7 @@ It's fine, and encouraged, to give her small accessories or bits of clothing tha
 - **Heroic (the Maccabees):** a small bronze helmet (#d9b25c, brim #a8823e) with her crest poking through the top, and a terracotta cape (#b5694e) behind her wing (Happy Hanukkah promo).
 - **Stealthy or hiding:** a ninja outfit (canonical image #12): a dark hood with an eye slit showing her white face and eye, crest through the top, a mask over her beak and two long ties behind; a dark wrap top, a red sash UNDER her wing, dark foot wraps. Wing, wing patch and tail stay uncovered. No weapons or throwing stars.
 - **Detective:** a tweed deerstalker (#c9a45c with #a8823e check lines, peaks and tied-up ear flaps) set back on her head with the crest through the top, and a magnifying glass (navy rim #3d4463, pale glass, white glint) held in her wing tip by its handle, like the Maccabee's hammer (canonical image #14). Hold the glass out over what she's inspecting, not up to her eye, and show it magnified about four times inside the lens.
+- **Leader or in charge:** a small gold crown (#f2b632, band #d9a030, a red #c9473a jewel, three ball-tipped points) on top of her head, with her crest poking up through it (canonical image #16).
 
 Approved examples are drawn on the bird's "Four moods" sheet on the canvas (`scripts/lineup/variants.py`): reading glasses with a book, a bobble hat with a striped scarf, a party hat with confetti, and a red bow tie. They're examples, not a closed list.
 
@@ -117,6 +119,7 @@ Rules:
 - Shaking: two pale ghost copies of her body, head and crest (#eef1f7 at about 38%), offset to either side and slightly tilted, plus nested arcs (#3d4463) beside her body.
 - Sneezing: eye squeezed shut as a dark ">" chevron pointing at the beak, head jerked forward and down, beak open, and a jagged yellow burst ("ACHOO!") with a pointer aimed at her beak, styled like the shriek burst.
 - Birds are dinosaurs: when a scene calls for it, cast her shadow on the wall as a flat T. rex silhouette in a darker wall tone (#93a5b8 on the day wall) wearing her three crest feathers, and/or hang a framed Archaeopteryx fossil print (dark wood frame #5b4636, cream print #e9e2d2, sandy-brown skeleton #a8823e).
+- The family as her flock (from canonical image #16): when she imagines her people as cockatiels, draw her own body (tail, body, wing and patch, feet) with a person's head from the family lineup in place of hers. In pecking poses, tip the body 50–56° forward and set the head forward and low on the chest, turned about 35–45° down, at about 1.25 times her own head size so faces read. Shorten long hair so it drapes over the back without hiding the body. The older brother still faces away from her (headphones suit him). Reuse `pecker()` in `scripts/gen16/scene.py`.
 
 ## Recurring characters
 
@@ -269,6 +272,7 @@ These finished images define the series. Each image is titled by its large headl
 | 12 | Tiny bird. Stealth master. | Upstairs landing, day | Dressed as a ninja, she sits on the balustrade's handrail with her face pressed to the wall at its end, pretending not to see the boy, who waves at her. The children's school photos hang on the wall; the older brother's faces away. First image on the landing and with the ninja outfit. Also animated (9 s). |
 | 13 | Tiny bird. Living hat. | Girl's room, day | Fluffed up in a striped nightcap, eyes happily closed, she has settled into the girl's hair on top of her head while the girl reads on her beanbag. Sets how to draw a person reading: the book's spine points away from them and its open pages tilt up toward their eyes. Also animated (9.2 s). |
 | 14 | Tiny bird. Crumb detective. | Kitchen, lunchtime (under the table, floor level) | In a deerstalker, she works the floor under the table, holding a magnifying glass in her wing tip over the crumb under her open beak; crumb dust around her and crumbs on her beak show she's eaten plenty. Only the man's and the girl's legs show. First floor-level image and first detective outfit. Also animated (9.5 s). |
+| 16 | Tiny bird. Flock leader. | Any room, day (plant stand) | Eyes happily closed, she forages in a plant-stand pot of wood chips, daydreaming that she leads her flock across a lawn: the family, as cockatiels with their own human heads. She wears a little gold crown in the dream. First image of the family as cockatiels. |
 
 ## Series logo
 
@@ -284,25 +288,11 @@ In short: the logo hangs from a cord on the day wall while the family peeks up f
 
 ## Promos
 
-Promos are fun, standalone images for an occasion (a holiday, an announcement) that feature the bird and the logo. They're part of the catalog, in a section of their own, apart from the numbered canonical images.
-
-- No "Tiny bird. X Y." headline or subline. A short greeting is fine (for example "Happy Hanukkah", Space Grotesk 700, centred).
-- Feature the logo unchanged (`images/logo/tiny-bird-logo.svg`), standalone or in the scene (for example hanging from its cord), with clear space all round; its edges must not line up with frames or other edges.
-- Avoid clichéd holiday clutter (piles of props, snow that has nothing to do with it): Aaron found it tacky. Tie the picture to the occasion's real story, for example through a daydream, and dress her to match it.
-- No animation unless asked. On the showcase, promos go in their own "Promos" row below the grid (upload the PNG, add a line to `promos` in `scripts/showcase/build.py` and to `PROMOS` in `local.py`, run both).
-- Files: `promos/<title>/` (PNG 2160 × 2160, SVG, `.md`), scripts in `scripts/promo-<title>/`, the README's "Promos" section. On the Tiny Bird canvas: the "Promos" row (`title1` note at y 4500, artboards from x 0, y 4800), titled "Tiny bird. (Greeting). (promo)".
-
-Made so far: **Happy Hanukkah** (Dec 7, 2026, `scripts/promo-hanukkah/`): a night window over a quiet street, the logo hanging in the top-left pane, a brass menorah with all nine candles lit on the sill, and her beside it in a bronze helmet and cape, daydreaming she is a Maccabee with shield and raised hammer before the Temple and its lit seven-branched menorah.
+Promos are fun, standalone images for an occasion (a holiday, an announcement) that feature the bird and the logo, in a catalog section of their own, apart from the numbered canonical images: no "Tiny bird. X Y." headline, the logo unchanged, no clichéd holiday clutter and no animation unless asked. The full rules, files and canvas placement, and the promos made so far (Happy Hanukkah), are in `showcase-and-promos.md`.
 
 ## Showcase canvas
 
-"Tiny Bird Showcase" (https://claude.ai/artifact/WPHE1v9Af1XUcwQsLEcZHc, approved November 30, 2026) is a separate Design canvas that holds only finished work, for sharing the series with others. The working canvas, "Tiny Bird", stays the place for drafts.
-
-- Layout: the title card (4800 × 1600) runs across the top. Below it the canonical images sit in series order in a grid of pairs, three pairs per row. Each pair is the image (1080 × 1080, showing the 2160 PNG) with its animation right beside it (the MP4 with sound, the still as its poster, controls on, looping). Artboards are titled by the headline, and the animation's as "<headline> (animation, <length>)".
-- Never put drafts, sketches, variant sheets, the family lineup or logo boards on it.
-- When a new image and its animation become final, add them to the showcase as the next pair: upload the PNG and the MP4 with sound to the showcase canvas, add a line to `items` in `scripts/showcase/build.py` with the two new asset ids, run it and publish the new files and `canvas.json`. Then save the updated source to `showcase/` in the bundle.
-- The repo also has an offline copy, `showcase.html` at its root, which opens from a local clone by double-clicking and uses the repo's own PNGs and MP4s by relative path (the `showcase/` files only work on the canvas). `scripts/showcase/local.py` writes it. Its layout differs from the canvas: no embedded videos, but one thumbnail per image (four per row) that opens the full-size PNG when clicked, with two links under it, "Full-size image" and "Animation (<length>, with sound)" (the MP4 with sound); promos get only the image link. When a pair is added to the showcase, also add a line to `ITEMS` in `local.py` (folder name, headline, animation length, alt text), run it from the repo and commit the new `showcase.html`.
-- The same `showcase.html` is published on the web with GitHub Pages at https://aarongreenhouse.github.io/tiny-bird/ (since December 7, 2026). Pages serves `main` from the repo root, so merging the PR is all it takes to update the site; there is no workflow. `index.html` at the root redirects to `showcase.html`, and `.nojekyll` stops Jekyll from processing the repo; keep both. The page uses relative paths only, so it works both online and offline, and the repo must stay public for Pages on a free plan.
+"Tiny Bird Showcase" (https://claude.ai/artifact/WPHE1v9Af1XUcwQsLEcZHc) holds only finished work, for sharing: the title card on top, then each canonical image paired with its animation. The repo's `showcase.html` is the offline and GitHub Pages copy (https://aarongreenhouse.github.io/tiny-bird/). Never put drafts on it. When a new image and its animation become final, add them as the next pair, following `showcase-and-promos.md`.
 
 ## Ideas for future images
 

@@ -82,3 +82,4 @@ When the focus is the bird on the floor and the room doesn't matter, use a plain
 - a cardboard box (#c9a45c, flaps #b8954f / #d8b878, dark inside #4a3420), which she may claim and guard;
 - colourful paper confetti, never grey, because grey reads as feathers;
 - her toys: a cream sola ball made of holed discs, a cork, and a small rubber clog chew toy with holes and a heel strap (no brand logo).
+- a plant stand (from "Flock leader"): a round wooden top (#6b5240 / #4a3a30) on three tapered legs with a cross rail, holding a terracotta pot (#b5694e, rim #c9673f) heaped with wood chips she forages in (small rounded chips in #c9a45c, #a8823e, #8a6a48, #d8b878, #b88a5a, #7a5a3e, clipped to the pot's opening so they read from slightly above), with a small leafy plant at the back and a few flicked-out chips on the stand and the floor.
