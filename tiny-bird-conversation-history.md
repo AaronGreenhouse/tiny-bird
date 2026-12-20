@@ -45,7 +45,8 @@ It also includes the earlier "Tiny Bird: Images 1–6" chat, where images #1 to 
 - Ideas #9 and #10: Crumb detective and Fluffy potato (Dec 9)
 - Idea #11: Morning zoomies (Dec 9)
 - Image #14 and animation: Crumb detective (Dec 10–11)
-- Project chat (Nov 27 – Dec 11)
+- Image #16: Flock leader (the flock daydream idea) (Dec 20)
+- Project chat (Nov 27 – Dec 20)
 
 ## Images 1–6: the "Tiny Bird: Images 1–6" chat (Nov 25–27)
 
@@ -4816,7 +4817,69 @@ After you merge, please add these to the project:
 - `canvas/CrumbDetective.dc.html`, `canvas/canvas.json` and the `showcase/` files
 - `README.md`, `restore.sh`, `showcase.html`, `skill/SKILL.md`, `skill/reference/`, and `tiny-bird-conversation-history.md`
 
-## Project chat (Nov 27 – Dec 11)
+## Image #16: Flock leader (the flock daydream idea) (Dec 20)
+
+**Aaron** · 2026-12-20 18:51 UTC
+
+New cartoon idea: The bird is pecking in a flower pot full of wood chips.  This pot is on a plant stand.  We need to be able to see the wood chips.  Bird is happy, eyes closed, daydreaming.  The dream is the bird pecking at the grass outside with her flock.  The catch is that her flock is the family.  We see them pecking in the grass too, but they are cockatiel bodies with their human heads.
+
+_Files delivered in this thread: `tiny-bird-flock-mentality-draft.png`, `tiny-bird-flock-leader-draft2.png`, `tiny-bird-flock-leader.png`, `tiny-bird-flock-leader.svg`, `tiny-bird-flock-leader.md`, `scripts/gen16/`, `canvas/FlockMentality.dc.html`, `skill/reference/showcase-and-promos.md`_
+
+**Claude** · 2026-12-20 18:51 UTC
+
+I'll write the flock daydream idea up for the skill's ideas list and show you the diff to approve.
+
+**Claude** · 2026-12-20 18:57 UTC
+
+The first draft of the flock daydream is ready, and I've added it to the [Tiny Bird canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd) as "Tiny bird. Flock mentality. (draft)", to the right of Fluffy potato. I read your idea as a new image to make now, so I drew it rather than only adding it to the ideas list.
+
+- **Real world:** she stands on the rim of a terracotta pot on a wooden plant stand, leaning in with her beak in the wood chips. Her eyes are happily closed and she's blushing. The pot is heaped with chips you can see clearly, and a few she has flicked out lie on the stand and the floor.
+- **Daydream:** she's on a sunny backyard lawn, pecking with her flock. They all have cockatiel bodies and their own human heads: the man, the mother (with her glasses), the girl (nose to nose with her), the sister and the boy. Per the rule for him, the older brother pecks off on his own facing away from her, with headphones on.
+- **Caption I propose:** "Tiny bird. / Flock mentality." with the subline "In her mind, the whole family has feathers."
+
+What would you like changed? Once you're happy with it, I'll make it canonical.
+
+**Aaron** · 2026-12-20 19:00 UTC
+
+This is great.  Other options for "Flock mentality"?  yes, "mentality" is a noun and fits the rules I have given, but it still seems to not match the other titles"
+
+**Claude** · 2026-12-20 19:00 UTC
+
+You're right. The others are punchy role or character nouns, like "Snack burglar." and "Chief inspector.", and "mentality" sounds like an abstract idea. Here are some that fit the set better:
+
+1. **Bird brain.** In her head, everyone is a bird. It's a playful double meaning and my pick. It also works with the current subline.
+2. **Flock leader.** She casts herself as the one in charge of her human flock.
+3. **Wishful thinker.** It names the daydream, and it's gentle and a little wistful.
+4. **Family bird.** This one is simple and warm, but less of a joke.
+5. **Big dreamer.** It echoes "Mighty dreams.", which may be too close to image #1.
+
+Which one should I use? I'll swap it onto the canvas draft.
+
+**Aaron** · 2026-12-20 19:02 UTC
+
+I like "flock leader".  Can we accessorize the dream bird in some way to reflect the leader role?
+
+**Claude** · 2026-12-20 19:02 UTC
+
+Yes. I'm trying a tiny gold crown on the dream bird, with her crest poking through it.
+
+**Claude** · 2026-12-20 19:02 UTC
+
+The dream bird now wears a small gold crown with a red jewel, and her crest pokes up through the middle. The caption is now "Tiny bird. / Flock leader." I've updated the [canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd) draft to match.
+
+I kept the subline as "In her mind, the whole family has feathers." If you'd like it to point at the leader idea, an option is "Her flock has human heads. She's in charge." Tell me if you'd like that, or any other changes. Once it's right, I'll make it canonical.
+
+**Aaron** · 2026-12-20 19:04 UTC
+
+final.
+
+**Claude** · 2026-12-20 19:04 UTC
+
+Making it canonical now. I'll export the PNG, SVG and description, then update the skill, the README and the repo.
+
+*[2026-12-20 19:08 UTC] Claude proposed a skill update (cockatiel-series).*
+
+## Project chat (Nov 27 – Dec 20)
 
 _The project's main conversation, where Aaron asked for each piece of work and Claude (as the project coordinator) started the threads above and summarized results. Messages that only announce a new thread are left out._
 
@@ -5547,3 +5610,35 @@ Starting on Crumb detective with a floor-level view under the kitchen table.
 **Claude** · 2026-12-11 00:34 UTC
 
 The first Crumb detective draft is on the [Tiny Bird canvas](https://claude.ai/artifact/WbHpfc9RzNBEofa3NAAidd). It uses a low camera at her eye level under the table, with a table leg, the man's and girl's legs, and a crumb trail, and she's wearing a deerstalker and holding a magnifying glass. Three things need your call: should the camera be higher, are the legs the right size, and should she keep the big-eye-through-the-lens gag or peer at a crumb instead?
+
+**Aaron** · 2026-12-11 15:03 UTC
+
+Are the crumb detective files added to the project?
+
+**Claude** · 2026-12-11 15:04 UTC
+
+Yes, they're all in the project's tiny-bird-project folder. That includes the PNG, SVG and description, both movies with the animation notes, and the gen14 and anim14 scripts. Nothing is missing.
+
+**Aaron** · 2026-12-17 15:04 UTC
+
+Let's work on fluffy potato
+
+**Claude** · 2026-12-17 15:04 UTC
+
+Starting on the Fluffy potato image now.
+
+**Claude** · 2026-12-17 15:04 UTC
+
+Before drawing, the Fluffy potato image needs a choice of how the bird and the potatoes are arranged.
+
+**Claude** · 2026-12-17 15:09 UTC
+
+The first draft of Fluffy potato is ready on the canvas. She's puffed up asleep in a bowl of potatoes, and the girl freezes mid-peel with the subline "One of these is not for dinner." The options now are to make her rounder or sink her lower in the pile, or to drop the "?" over the girl's head.
+
+**Aaron** · 2026-12-20 18:51 UTC
+
+New cartoon idea: The bird is pecking in a flower pot full of wood chips.  This pot is on a plant stand.  We need to be able to see the wood chips.  Bird is happy, eyes closed, daydreaming.  The dream is the bird pecking at the grass outside with her flock.  The catch is that her flock is the family.  We see them pecking in the grass too, but they are cockatiel bodies with their human heads.
+
+**Claude** · 2026-12-20 18:51 UTC
+
+I'm adding the wood chip flock daydream to the ideas list.
