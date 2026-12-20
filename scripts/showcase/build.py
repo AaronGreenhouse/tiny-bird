@@ -17,7 +17,8 @@ items=[("MightyDreams","Mighty dreams.","796d587bbb54c572fa866056fd3d9bb5","78f7
 ("FluffyPotato","Fluffy potato.","b90fe6d9b54a0975fc88798e53ee9aa8","99ca181c5a033fe4e543aab95808e0cf","9.6 s","fluffed up like a potato in a bowl of potatoes, a stolen fried potato wedge hanging from her beak, as the girl reaches in"),
 ("FlockLeader","Flock leader.","1109fad3070de31921108e361c37053a","b4dbbb14e66c822f02a94d6576b192ca","9.5 s","pecking in a pot of wood chips, daydreaming that she leads her flock across a lawn: the family, as cockatiels with their own human heads")]
 # Promos: (file stem, title after "Tiny bird. ", PNG asset id, alt text after "The cockatiel ")
-promos=[("PromoHappyHanukkah","Happy Hanukkah.","0c88178c740919ca07def720171ee739","sits on a night window sill beside a brass menorah with all nine candles lit, in a bronze helmet and cape, daydreaming that she is a Maccabee before the Temple; the Tiny Bird logo hangs in the window")]
+promos=[("PromoHappyHanukkah","Happy Hanukkah.","0c88178c740919ca07def720171ee739","sits on a night window sill beside a brass menorah with all nine candles lit, in a bronze helmet and cape, daydreaming that she is a Maccabee before the Temple; the Tiny Bird logo hangs in the window"),
+("PromoHappyNewYear","Happy New Year.","29cdec46c3d934c9193f75654131cc2d","stands on the party table at midnight in a party hat, blowing a party horn, while the family in party hats cheers and raises glasses around her (the older brother, in headphones, faces away); fireworks burst in the window and the Tiny Bird logo hangs from a cord")]
 def page(title,w,h,body):
     return f'''<!doctype html>
 <html lang="en">

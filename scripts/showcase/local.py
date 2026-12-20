@@ -33,6 +33,7 @@ ITEMS = [
 # Promos, shown in their own section below the grid: (folder/slug, title after "Tiny bird. ", alt text after "The cockatiel ")
 PROMOS = [
     ("happy-hanukkah", "Happy Hanukkah.", "sits on a night window sill beside a brass menorah with all nine candles lit, in a bronze helmet and cape, daydreaming that she is a Maccabee before the Temple; the Tiny Bird logo hangs in the window"),
+    ("happy-new-year", "Happy New Year.", "stands on the party table at midnight in a party hat, blowing a party horn, while the family in party hats cheers and raises glasses around her (the older brother, in headphones, faces away); fireworks burst in the window and the Tiny Bird logo hangs from a cord"),
 ]
 
 TITLE_CARD = "images/title-card/tiny-bird-whole-flock.png"
@@ -121,7 +122,7 @@ def main():
 {chr(10).join(promos)}
 </div>
 </main>
-<footer>The Tiny Bird Showcase: {len(ITEMS)} canonical images, each with links to the full-size image and its animation (with sound), and {len(PROMOS)} promo. Click a picture to see it full size. On the web at <a href="https://aarongreenhouse.github.io/tiny-bird/">aarongreenhouse.github.io/tiny-bird</a>; the source, scripts and style guide are in the <a href="https://github.com/AaronGreenhouse/tiny-bird">GitHub repo</a>.</footer>
+<footer>The Tiny Bird Showcase: {len(ITEMS)} canonical images, each with links to the full-size image and its animation (with sound), and {len(PROMOS)} promo{'' if len(PROMOS) == 1 else 's'}. Click a picture to see it full size. On the web at <a href="https://aarongreenhouse.github.io/tiny-bird/">aarongreenhouse.github.io/tiny-bird</a>; the source, scripts and style guide are in the <a href="https://github.com/AaronGreenhouse/tiny-bird">GitHub repo</a>.</footer>
 </body>
 </html>
 """

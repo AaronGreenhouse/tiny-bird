@@ -263,6 +263,13 @@
    "w": 1080,
    "h": 1080,
    "title": "Tiny bird. Happy Hanukkah. (promo)"
+  },
+  "PromoHappyNewYear.dc.html": {
+   "x": 1160,
+   "y": 10900,
+   "w": 1080,
+   "h": 1080,
+   "title": "Tiny bird. Happy New Year. (promo)"
   }
  },
  "order": [
@@ -299,7 +306,8 @@
   "FluffyPotatoAnimation.dc.html",
   "FlockLeader.dc.html",
   "FlockLeaderAnimation.dc.html",
-  "PromoHappyHanukkah.dc.html"
+  "PromoHappyHanukkah.dc.html",
+  "PromoHappyNewYear.dc.html"
  ],
  "notes": {
   "promos": {
