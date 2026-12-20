@@ -227,6 +227,21 @@
    "title": "Tiny bird. Crumb detective. (animation, 9.5 s)",
    "is_interactive": true
   },
+  "FluffyPotato.dc.html": {
+   "x": 5280,
+   "y": 7720,
+   "w": 1080,
+   "h": 1080,
+   "title": "Tiny bird. Fluffy potato."
+  },
+  "FluffyPotatoAnimation.dc.html": {
+   "x": 6440,
+   "y": 7720,
+   "w": 1080,
+   "h": 1080,
+   "title": "Tiny bird. Fluffy potato. (animation, 9.6 s)",
+   "is_interactive": true
+  },
   "PromoHappyHanukkah.dc.html": {
    "x": 0,
    "y": 9460,
@@ -265,6 +280,8 @@
   "LivingHatAnimation.dc.html",
   "CrumbDetective.dc.html",
   "CrumbDetectiveAnimation.dc.html",
+  "FluffyPotato.dc.html",
+  "FluffyPotatoAnimation.dc.html",
   "PromoHappyHanukkah.dc.html"
  ],
  "notes": {

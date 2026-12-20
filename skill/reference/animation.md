@@ -2,7 +2,7 @@
 
 Part of the `cockatiel-series` skill ("Tiny bird" series). How a canonical still becomes a short animated clip: format, storyboard, motion, rendering and sound. Read all of it before planning an animation.
 
-A canonical image can be turned into a short animated clip (so far "Snack burglar", "Chief inspector", "Mighty dreams", "Mighty dreams (revisited)", "Fluff factory", "Senior reviewer", "Big heart", "Pure dinosaur", "Kitchen timer", "Clean freak", "Stealth master", "Living hat" and "Crumb detective"). The animation reuses the still's exact drawing, so it looks identical, just moving.
+A canonical image can be turned into a short animated clip (so far "Snack burglar", "Chief inspector", "Mighty dreams", "Mighty dreams (revisited)", "Fluff factory", "Senior reviewer", "Big heart", "Pure dinosaur", "Kitchen timer", "Clean freak", "Stealth master", "Living hat", "Crumb detective" and "Fluffy potato"). The animation reuses the still's exact drawing, so it looks identical, just moving.
 
 ## Format
 
@@ -42,6 +42,8 @@ Propose the beats in one short list before rendering. The pattern that worked:
 **Cozy scenes** ("Living hat"): when the still is pure comfort and the person is in on it, there's no joke at anyone's expense and no "Huh?" gag. The comedy is small and physical, from the person carrying on with their own activity underneath her. The pattern that worked: a quiet start (she dozes, breathing); the person's activity jostles her (a page turn: she sways and re-grips); she slips a little, opens one sleepy eye and shuffles back; a fluff-up; the person, without looking up, gives her some affection she leans into (forehead scritches, never pats on the back); then a tiny sigh as she sinks in and lands on the still.
 
 **Detective scenes** ("Crumb detective"): when she's alone and busy at her own little job while people carry on above her, show the job as a rhythm that speeds up (inspect, peck, gone: three times, each faster), then give her a new find that drops in from the people's world (a crumb falling from the table). She reacts (crest flick, a curious "prrp?"), hurries to it and lands on the still. The people never notice her; their only motion and sound are their own steady activity (fork clinks, a swinging foot), so there's no "Huh?" gag.
+
+**Heist scenes** ("Fluffy potato"): when she steals something and hides in plain sight, run the "Huh?" gag around the heist. The pattern that worked: the person busy with their back turned and eyes shut (humming at the stove); she wakes, turns, hops out, takes the loot and hops back; she settles into her disguise (wriggle, fluff up, eyes shut); the person turns back and reaches in by feel; her own contented chirr gives her away ("?", "Huh?", the still); then she finishes the loot right in front of them (crunch, crunch, gulp, chirr).
 
 **When the still catches a peak moment** (the sneeze in "Fluff factory"), build the clip so that moment lands exactly on the still: start from a clean, calm scene, then let everything reach its place in the still at that instant.
 
@@ -84,7 +86,8 @@ Keep the camera still: no zooms or pans, so it reads like the illustration comin
 - **Reaching behind the head (from "Living hat"):** to touch a bird on top of a person's head without crossing their face, bring the far arm behind the torso, then up with the elbow out past the back of their hair. Draw the arm behind everything and only the hand in front of the bird. Track the target through every transform, so the hand stays on her as she moves. For scritches, show the back of the hand with three fingertips wiggling (about 6 Hz) and let her bow her head about 24° into it. Aaron rejected pats on her back.
 - **Pecking (from "Crumb detective"):** tip her whole body down (lean +14°, head +16°, crouch lower), beak opening and closing over the dip; the food vanishes at the bottom in a small puff (seven dust specks flying out and fading over 0.4 s). Sound: a tiny "tik" of beak on the floor, then a dry crunch.
 - **A magnifying glass (from "Crumb detective"):** have the lens magnify the floor group under it, so everything passing under the glass shows larger, and let her wing tip follow its handle. Keep loose crumbs from changing shape between frames: pick the hidden ones by a fixed position and give each moving crumb its own random seed.
-- **A hand from off-frame:** when only part of a person is needed (an intruder), slide their hand and sleeve in from the frame edge, seen from the back of the hand with the thumb on top, at about 1.5× the size you'd first guess so it reads clearly. Yank it back out on the punchline.
+- **Hopping in and out of a container (from "Fluffy potato"):** an arc about 90 px high over 0.45 s, feet tucked mid-air, drawn between the container's back and front layers while inside and in front of the container once clear of the rim. Blend her between the fluffed and normal shapes number by number (`PUFF`), and swing a tail that rests across a pile back to about 40° while she stands, so it never pokes through the surface.
+- **A hand from off-frame:** when only part of a person is needed (an intruder), slide their hand and sleeve in from the frame edge, seen from the back of the hand with the thumb on top, at about 1.5× the size you'd first guess so it reads clearly. Yank it back out on the punchline. Use the same hand (`hand()` in `scripts/anim5/ascene.py`; `HAND` in `scripts/gen15/scene.py`) for any person's reaching or hanging hand, scaled to them (0.62 for the girl at scale 1.3) and turned along the forearm: a home-made mitten with a raised thumb looked odd ("Fluffy potato").
 
 General lessons from "Clean freak" (apply them to every animation):
 
@@ -211,6 +214,13 @@ The approved sounds from "Crumb detective" (recipes in `scripts/anim14/audio.py`
 - **Pat (a crumb landing):** 60 ms of 400–2500 Hz noise plus a 520 Hz thud; a quieter one on the bounce.
 - **"prrp?" (curious):** the peep recipe, 0.22 s from 2.5 kHz rising 0.9 kHz, with a 38 Hz trill.
 - **Mix:** the "prrp?" and the closing chirr loudest, the clinks, tiks and crunches crisp, the taps light. 0.3 s fade-in, 0.8 s fade-out, final peak 0.89.
+
+The approved sounds from "Fluffy potato" (recipes in `scripts/anim15/audio.py`):
+
+- **Sizzle (a pan frying):** a hiss of 2.5–9 kHz noise swelling gently at 0.37 Hz plus about 900 tiny 1–4 ms crackles (1.8–9 kHz); a quiet bed. A short spit of it when something is taken from the pan.
+- **Humming (a person, eyes shut):** a ten-note tune in the closed-mouth `voice()` from "Stealth master" (nasal murmur at 300 Hz), low-passed at 2.5 kHz, RMS about 0.12.
+- **"Huh?" for the girl:** the approved recipe pitched up (190 → 310 Hz, formants 700, 1250, 2600 Hz).
+- **Landing in potatoes:** the head-bump "fmp" plus a low 170–210 Hz knock of potatoes shifting. Also used: feather ruffles, wing whooshes, tippy taps, the "tik", crunches, a gulp and chirrs.
 
 **Rendering without Python Playwright** (cloud sessions): `anim12/dump.py` writes each frame's SVG and caption opacity to a JSON-lines file, and `anim12/film.js` renders it with Node Playwright and pipes the JPEGs into ffmpeg. The same split works for any animation.
 
