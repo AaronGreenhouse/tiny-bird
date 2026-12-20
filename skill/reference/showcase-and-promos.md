@@ -14,6 +14,14 @@ Promos are fun, standalone images for an occasion (a holiday, an announcement) t
 
 Made so far: **Happy Hanukkah** (Dec 7, 2026, `scripts/promo-hanukkah/`): a night window over a quiet street, the logo hanging in the top-left pane, a brass menorah with all nine candles lit on the sill, and her beside it in a bronze helmet and cape, daydreaming she is a Maccabee with shield and raised hammer before the Temple and its lit seven-branched menorah.
 
+**Happy New Year** (Dec 20, 2026, `scripts/promo-new-year/`): an indoor party at midnight. The family, waist up behind the party table, all in striped party hats with open grins, cheers round her: the man, the mother and the sister raise flutes, the girl throws an arm up, the boy blows a party horn, and the older brother, in headphones and his own hat, faces away. She stands on the table in her party hat, blowing a red-and-white horn amid confetti; fireworks in the window, the wall clock on twelve, the logo on a cord. Greeting "Happy New Year 2027" (the year in gold) on the table front.
+
+Lessons from the New Year promo:
+- When the family is in a party or celebration, they join in: give each person something to do (a raised glass, a cheering arm, a party horn) and an open grin. Standing still with closed smiles reads as bored.
+- Name the year explicitly in a New Year greeting.
+- A person's mouth must sit inside the head circle, where the boy's grin sits (about x 26 to 46, y 24 in the man's r 54 head frame). Don't add a chin bump to carry it: it reads as a pouch.
+- Party hats go inside the head group, base level and centred over the head centre, just into the hair (man −66, older brother −60, boy −52, the girlish heads −54 nudged back 10), so they sit square and tip with the head. Everyone wears one, the older brother included. `hat()` and the party-mode wrappers in `scripts/promo-new-year/scene.py` do this.
+
 ## Showcase canvas
 
 "Tiny Bird Showcase" (https://claude.ai/artifact/WPHE1v9Af1XUcwQsLEcZHc, approved November 30, 2026) is a separate Design canvas that holds only finished work, for sharing the series with others. The working canvas, "Tiny Bird", stays the place for drafts.
